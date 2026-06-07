@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers static-assets config — serves the built React SPA.
+  // No Worker script: this is an assets-only deployment.
+  "name": "worldcup2026",
+  "compatibility_date": "2024-11-01",
+  "assets": {
+    "directory": "./client/dist",
+    "not_found_handling": "single-page-application"
+  }
+}
