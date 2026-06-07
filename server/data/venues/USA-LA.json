@@ -1,0 +1,12 @@
+{
+  "id": "USA-LA",
+  "name": "SoFi Stadium",
+  "city": "Los Angeles",
+  "country": "USA",
+  "capacity": 70240,
+  "surface": "natural_grass",
+  "altitude_m": 33,
+  "avg_temp_c": 24,
+  "roof_closed": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/SoFi_Stadium_2023.jpg/330px-SoFi_Stadium_2023.jpg"
+}

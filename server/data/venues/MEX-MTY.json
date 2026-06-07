@@ -1,0 +1,12 @@
+{
+  "id": "MEX-MTY",
+  "name": "Estadio BBVA",
+  "city": "Monterrey",
+  "country": "MEX",
+  "capacity": 53500,
+  "surface": "natural_grass",
+  "altitude_m": 500,
+  "avg_temp_c": 30,
+  "roof_closed": false,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Mexico_Guadalupe_Monterrey_Estadio_BBVA_Bancomer_fifa_world_cup_2026_6.JPG/960px-Mexico_Guadalupe_Monterrey_Estadio_BBVA_Bancomer_fifa_world_cup_2026_6.JPG"
+}

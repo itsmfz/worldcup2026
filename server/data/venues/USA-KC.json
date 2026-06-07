@@ -1,0 +1,12 @@
+{
+  "id": "USA-KC",
+  "name": "Arrowhead Stadium",
+  "city": "Kansas City",
+  "country": "USA",
+  "capacity": 76416,
+  "surface": "natural_grass",
+  "altitude_m": 274,
+  "avg_temp_c": 28,
+  "roof_closed": false,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Aerial_view_of_Arrowhead_Stadium_08-31-2013.jpg/960px-Aerial_view_of_Arrowhead_Stadium_08-31-2013.jpg"
+}

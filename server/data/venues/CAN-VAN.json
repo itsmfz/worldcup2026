@@ -1,0 +1,12 @@
+{
+  "id": "CAN-VAN",
+  "name": "BC Place",
+  "city": "Vancouver",
+  "country": "CAN",
+  "capacity": 54500,
+  "surface": "natural_grass",
+  "altitude_m": 0,
+  "avg_temp_c": 19,
+  "roof_closed": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/BC_Place_2015_Women%27s_FIFA_World_Cup.jpg/960px-BC_Place_2015_Women%27s_FIFA_World_Cup.jpg"
+}

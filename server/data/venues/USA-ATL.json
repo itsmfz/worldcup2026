@@ -1,0 +1,12 @@
+{
+  "id": "USA-ATL",
+  "name": "Mercedes-Benz Stadium",
+  "city": "Atlanta",
+  "country": "USA",
+  "capacity": 71000,
+  "surface": "natural_grass",
+  "altitude_m": 320,
+  "avg_temp_c": 28,
+  "roof_closed": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Mercedes_Benz_Stadium_time_lapse_capture_2017-08-13.jpg/960px-Mercedes_Benz_Stadium_time_lapse_capture_2017-08-13.jpg"
+}

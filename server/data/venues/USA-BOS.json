@@ -1,0 +1,12 @@
+{
+  "id": "USA-BOS",
+  "name": "Gillette Stadium",
+  "city": "Boston",
+  "country": "USA",
+  "capacity": 65878,
+  "surface": "natural_grass",
+  "altitude_m": 28,
+  "avg_temp_c": 24,
+  "roof_closed": false,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Gillette_Stadium_%28Top_View%29.jpg/960px-Gillette_Stadium_%28Top_View%29.jpg"
+}

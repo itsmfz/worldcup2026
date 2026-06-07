@@ -1,0 +1,293 @@
+{
+  "generatedAt": "2026-05-22T01:06:17.844Z",
+  "teams": [
+    {
+      "code": "ESP",
+      "name": "Spain",
+      "group": "H",
+      "elo": 2218.7785190871496
+    },
+    {
+      "code": "ARG",
+      "name": "Argentina",
+      "group": "J",
+      "elo": 2177.826212202052
+    },
+    {
+      "code": "FRA",
+      "name": "France",
+      "group": "I",
+      "elo": 2136.404549892185
+    },
+    {
+      "code": "ENG",
+      "name": "England",
+      "group": "L",
+      "elo": 2081.326600663873
+    },
+    {
+      "code": "BRA",
+      "name": "Brazil",
+      "group": "C",
+      "elo": 2048.385691390588
+    },
+    {
+      "code": "COL",
+      "name": "Colombia",
+      "group": "K",
+      "elo": 2047.4472739569173
+    },
+    {
+      "code": "POR",
+      "name": "Portugal",
+      "group": "K",
+      "elo": 2034.1305668840307
+    },
+    {
+      "code": "NED",
+      "name": "Netherlands",
+      "group": "F",
+      "elo": 2023.0730103562016
+    },
+    {
+      "code": "ECU",
+      "name": "Ecuador",
+      "group": "E",
+      "elo": 2012.5240890431573
+    },
+    {
+      "code": "GER",
+      "name": "Germany",
+      "group": "E",
+      "elo": 2000.7932908752773
+    },
+    {
+      "code": "JPN",
+      "name": "Japan",
+      "group": "F",
+      "elo": 1994.2766817765507
+    },
+    {
+      "code": "MAR",
+      "name": "Morocco",
+      "group": "C",
+      "elo": 1990.155402158345
+    },
+    {
+      "code": "CRO",
+      "name": "Croatia",
+      "group": "L",
+      "elo": 1983.2357848142597
+    },
+    {
+      "code": "NOR",
+      "name": "Norway",
+      "group": "I",
+      "elo": 1967.1543211769156
+    },
+    {
+      "code": "URU",
+      "name": "Uruguay",
+      "group": "H",
+      "elo": 1966.7234160396472
+    },
+    {
+      "code": "MEX",
+      "name": "Mexico",
+      "group": "A",
+      "elo": 1959.1173128459625
+    },
+    {
+      "code": "TUR",
+      "name": "Turkey",
+      "group": "D",
+      "elo": 1957.6639881342949
+    },
+    {
+      "code": "SUI",
+      "name": "Switzerland",
+      "group": "B",
+      "elo": 1948.529670008408
+    },
+    {
+      "code": "BEL",
+      "name": "Belgium",
+      "group": "G",
+      "elo": 1925.0087813718667
+    },
+    {
+      "code": "SEN",
+      "name": "Senegal",
+      "group": "I",
+      "elo": 1921.4226695810867
+    },
+    {
+      "code": "PAR",
+      "name": "Paraguay",
+      "group": "D",
+      "elo": 1907.8393753877638
+    },
+    {
+      "code": "AUS",
+      "name": "Australia",
+      "group": "D",
+      "elo": 1906.6855012185365
+    },
+    {
+      "code": "CAN",
+      "name": "Canada",
+      "group": "B",
+      "elo": 1894.9828152836267
+    },
+    {
+      "code": "AUT",
+      "name": "Austria",
+      "group": "J",
+      "elo": 1885.8147024955292
+    },
+    {
+      "code": "IRN",
+      "name": "Iran",
+      "group": "G",
+      "elo": 1883.9438406476079
+    },
+    {
+      "code": "KOR",
+      "name": "South Korea",
+      "group": "A",
+      "elo": 1873.6732433790091
+    },
+    {
+      "code": "PAN",
+      "name": "Panama",
+      "group": "L",
+      "elo": 1855.9110061252463
+    },
+    {
+      "code": "DZA",
+      "name": "Algeria",
+      "group": "J",
+      "elo": 1853.2457239966734
+    },
+    {
+      "code": "USA",
+      "name": "USA",
+      "group": "D",
+      "elo": 1845.3220312083458
+    },
+    {
+      "code": "UZB",
+      "name": "Uzbekistan",
+      "group": "K",
+      "elo": 1838.3078799613183
+    },
+    {
+      "code": "SCO",
+      "name": "Scotland",
+      "group": "C",
+      "elo": 1829.6268179642611
+    },
+    {
+      "code": "EGY",
+      "name": "Egypt",
+      "group": "G",
+      "elo": 1801.767748811496
+    },
+    {
+      "code": "CIV",
+      "name": "Ivory Coast",
+      "group": "E",
+      "elo": 1796.5427675252638
+    },
+    {
+      "code": "JOR",
+      "name": "Jordan",
+      "group": "J",
+      "elo": 1785.114169653802
+    },
+    {
+      "code": "CZE",
+      "name": "Czech Republic",
+      "group": "A",
+      "elo": 1784.4903716862677
+    },
+    {
+      "code": "SWE",
+      "name": "Sweden",
+      "group": "F",
+      "elo": 1778.5861390948212
+    },
+    {
+      "code": "COD",
+      "name": "DR Congo",
+      "group": "K",
+      "elo": 1763.4047888168473
+    },
+    {
+      "code": "NZL",
+      "name": "New Zealand",
+      "group": "G",
+      "elo": 1744.396553161398
+    },
+    {
+      "code": "TUN",
+      "name": "Tunisia",
+      "group": "F",
+      "elo": 1743.7871483259976
+    },
+    {
+      "code": "IRQ",
+      "name": "Iraq",
+      "group": "I",
+      "elo": 1740.4214696669376
+    },
+    {
+      "code": "KSA",
+      "name": "Saudi Arabia",
+      "group": "H",
+      "elo": 1688.9582281432636
+    },
+    {
+      "code": "HAI",
+      "name": "Haiti",
+      "group": "C",
+      "elo": 1680.9492856574623
+    },
+    {
+      "code": "RSA",
+      "name": "South Africa",
+      "group": "A",
+      "elo": 1662.626166766268
+    },
+    {
+      "code": "CPV",
+      "name": "Cape Verde",
+      "group": "H",
+      "elo": 1653.6216788320032
+    },
+    {
+      "code": "BIH",
+      "name": "Bosnia & Herzegovina",
+      "group": "B",
+      "elo": 1651.6459753343465
+    },
+    {
+      "code": "GHA",
+      "name": "Ghana",
+      "group": "L",
+      "elo": 1619.3504001020863
+    },
+    {
+      "code": "CUW",
+      "name": "Curaçao",
+      "group": "E",
+      "elo": 1605.8059985390046
+    },
+    {
+      "code": "QAT",
+      "name": "Qatar",
+      "group": "B",
+      "elo": 1585.0055240132567
+    }
+  ]
+}

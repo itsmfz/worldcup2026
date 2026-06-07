@@ -1,0 +1,14 @@
+# Render Blueprint — one-click deploy.
+# Connect this repo on render.com -> "New > Blueprint" and Render reads this file.
+services:
+  - type: web
+    name: worldcup2026
+    runtime: node
+    plan: free                       # change to "starter" ($7/mo) for always-on
+    buildCommand: npm run build
+    startCommand: node --use-system-ca server/index.js
+    envVars:
+      - key: API_FOOTBALL_KEY        # paste your key in the Render dashboard
+        sync: false
+      - key: NODE_VERSION
+        value: "20"
