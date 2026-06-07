@@ -1,0 +1,12 @@
+node_modules/
+# secrets — never commit any env file except the example
+.env
+.env.*
+!.env.example
+.DS_Store
+client/dist/
+build/
+server/data/simulations/*.json
+!server/data/simulations/.gitkeep
+server/data/forecast.json
+*.log

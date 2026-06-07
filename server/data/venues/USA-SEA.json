@@ -1,0 +1,12 @@
+{
+  "id": "USA-SEA",
+  "name": "Lumen Field",
+  "city": "Seattle",
+  "country": "USA",
+  "capacity": 68740,
+  "surface": "artificial_turf",
+  "altitude_m": 17,
+  "avg_temp_c": 20,
+  "roof_closed": false,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Qwest_Field_North.jpg/330px-Qwest_Field_North.jpg"
+}

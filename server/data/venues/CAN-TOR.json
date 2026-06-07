@@ -1,0 +1,12 @@
+{
+  "id": "CAN-TOR",
+  "name": "BMO Field",
+  "city": "Toronto",
+  "country": "CAN",
+  "capacity": 45000,
+  "surface": "natural_grass",
+  "altitude_m": 76,
+  "avg_temp_c": 22,
+  "roof_closed": false,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Toronto_BMO_Field_in_2024.jpg/960px-Toronto_BMO_Field_in_2024.jpg"
+}

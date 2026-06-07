@@ -1,0 +1,12 @@
+{
+  "id": "USA-DAL",
+  "name": "AT&T Stadium",
+  "city": "Dallas",
+  "country": "USA",
+  "capacity": 80000,
+  "surface": "natural_grass",
+  "altitude_m": 130,
+  "avg_temp_c": 32,
+  "roof_closed": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Arlington_June_2020_4_%28AT%26T_Stadium%29.jpg/960px-Arlington_June_2020_4_%28AT%26T_Stadium%29.jpg"
+}

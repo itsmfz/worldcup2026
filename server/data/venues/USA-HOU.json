@@ -1,0 +1,12 @@
+{
+  "id": "USA-HOU",
+  "name": "NRG Stadium",
+  "city": "Houston",
+  "country": "USA",
+  "capacity": 72220,
+  "surface": "natural_grass",
+  "altitude_m": 13,
+  "avg_temp_c": 32,
+  "roof_closed": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Nrg_stadium.jpg/960px-Nrg_stadium.jpg"
+}

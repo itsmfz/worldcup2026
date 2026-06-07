@@ -1,0 +1,25 @@
+{
+  "name": "worldcup2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FIFA World Cup 2026 Match Prediction System with Monte Carlo Simulation",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "build": "npm install --prefix server && npm install --prefix client && npm run build --prefix client",
+    "seed": "node server/scripts/seed.js",
+    "import:squads": "node server/scripts/import-wikipedia.js",
+    "enrich:players": "node server/scripts/enrich-stats.js",
+    "import:fc": "node server/scripts/import-fc-ratings.js",
+    "import:venues": "node server/scripts/import-venue-images.js",
+    "import:logos": "node server/scripts/import-club-logos.js",
+    "elo:test": "node server/elo-lab/run-elo.js",
+    "dev:server": "node --use-system-ca server/index.js",
+    "dev:client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm:dev:server\" \"npm:dev:client\"",
+    "start": "node --use-system-ca server/index.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

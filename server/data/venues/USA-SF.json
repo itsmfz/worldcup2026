@@ -1,0 +1,12 @@
+{
+  "id": "USA-SF",
+  "name": "Levi's Stadium",
+  "city": "San Francisco Bay Area",
+  "country": "USA",
+  "capacity": 68500,
+  "surface": "natural_grass",
+  "altitude_m": 5,
+  "avg_temp_c": 21,
+  "roof_closed": false,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Levi%27s_Stadium_in_February_2016_prior_to_Super_Bowl_50_%2824398261729%29.jpg/330px-Levi%27s_Stadium_in_February_2016_prior_to_Super_Bowl_50_%2824398261729%29.jpg"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "MEX-AKR",
+  "name": "Estadio Akron",
+  "city": "Guadalajara",
+  "country": "MEX",
+  "capacity": 49850,
+  "surface": "natural_grass",
+  "altitude_m": 1566,
+  "avg_temp_c": 22,
+  "roof_closed": false,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Estadio_Akron_02-07-2022_cabecera_sur_lado_derecho_%283%29.jpg/960px-Estadio_Akron_02-07-2022_cabecera_sur_lado_derecho_%283%29.jpg"
+}

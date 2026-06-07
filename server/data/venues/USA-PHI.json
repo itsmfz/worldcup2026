@@ -1,0 +1,12 @@
+{
+  "id": "USA-PHI",
+  "name": "Lincoln Financial Field",
+  "city": "Philadelphia",
+  "country": "USA",
+  "capacity": 69796,
+  "surface": "natural_grass",
+  "altitude_m": 12,
+  "avg_temp_c": 26,
+  "roof_closed": false,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Lincoln_Financial_Field_%28Aerial_view%29.jpg/330px-Lincoln_Financial_Field_%28Aerial_view%29.jpg"
+}

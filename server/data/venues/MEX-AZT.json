@@ -1,0 +1,12 @@
+{
+  "id": "MEX-AZT",
+  "name": "Estadio Azteca",
+  "city": "Mexico City",
+  "country": "MEX",
+  "capacity": 87000,
+  "surface": "natural_grass",
+  "altitude_m": 2200,
+  "avg_temp_c": 19,
+  "roof_closed": false,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Vista_a%C3%A9rea_del_Estadio_Azteca_-_2026_-_02.jpg/960px-Vista_a%C3%A9rea_del_Estadio_Azteca_-_2026_-_02.jpg"
+}

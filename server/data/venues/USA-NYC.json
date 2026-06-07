@@ -1,0 +1,12 @@
+{
+  "id": "USA-NYC",
+  "name": "MetLife Stadium",
+  "city": "New York / New Jersey",
+  "country": "USA",
+  "capacity": 82500,
+  "surface": "natural_grass",
+  "altitude_m": 2,
+  "avg_temp_c": 25,
+  "roof_closed": false,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Metlife_stadium_%28Aerial_view%29.jpg/330px-Metlife_stadium_%28Aerial_view%29.jpg"
+}

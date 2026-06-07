@@ -1,0 +1,2240 @@
+{
+  "atleticomadrid": {
+    "teamId": 530,
+    "logo": "https://media.api-sports.io/football/teams/530.png",
+    "matched": "Atletico Madrid"
+  },
+  "marseille": {
+    "teamId": 81,
+    "logo": "https://media.api-sports.io/football/teams/81.png",
+    "matched": "Marseille"
+  },
+  "lyon": {
+    "teamId": 80,
+    "logo": "https://media.api-sports.io/football/teams/80.png",
+    "matched": "Lyon"
+  },
+  "riverplate": {
+    "teamId": 435,
+    "logo": "https://media.api-sports.io/football/teams/435.png",
+    "matched": "River Plate"
+  },
+  "bocajuniors": {
+    "teamId": 451,
+    "logo": "https://media.api-sports.io/football/teams/451.png",
+    "matched": "Boca Juniors"
+  },
+  "manchesterunited": {
+    "teamId": 33,
+    "logo": "https://media.api-sports.io/football/teams/33.png",
+    "matched": "Manchester United"
+  },
+  "intermiamicf": {
+    "teamId": 9568,
+    "logo": "https://media.api-sports.io/football/teams/9568.png",
+    "matched": "Inter Miami"
+  },
+  "strasbourg": {
+    "teamId": 95,
+    "logo": "https://media.api-sports.io/football/teams/95.png",
+    "matched": "Strasbourg"
+  },
+  "realbetis": {
+    "teamId": 543,
+    "logo": "https://media.api-sports.io/football/teams/543.png",
+    "matched": "Real Betis"
+  },
+  "tottenhamhotspur": {
+    "teamId": 4899,
+    "logo": "https://media.api-sports.io/football/teams/4899.png",
+    "matched": "Tottenham Hotspur W"
+  },
+  "bayerleverkusen": {
+    "teamId": 168,
+    "logo": "https://media.api-sports.io/football/teams/168.png",
+    "matched": "Bayer Leverkusen"
+  },
+  "como": {
+    "teamId": 895,
+    "logo": "https://media.api-sports.io/football/teams/895.png",
+    "matched": "Como"
+  },
+  "benfica": {
+    "teamId": 211,
+    "logo": "https://media.api-sports.io/football/teams/211.png",
+    "matched": "Benfica"
+  },
+  "liverpool": {
+    "teamId": 40,
+    "logo": "https://media.api-sports.io/football/teams/40.png",
+    "matched": "Liverpool"
+  },
+  "palmeiras": {
+    "teamId": 121,
+    "logo": "https://media.api-sports.io/football/teams/121.png",
+    "matched": "Palmeiras"
+  },
+  "intermilan": {
+    "teamId": 7533,
+    "logo": "https://media.api-sports.io/football/teams/7533.png",
+    "matched": "Inter Milano W"
+  },
+  "astonvilla": {
+    "teamId": 66,
+    "logo": "https://media.api-sports.io/football/teams/66.png",
+    "matched": "Aston Villa"
+  },
+  "chelsea": {
+    "teamId": 49,
+    "logo": "https://media.api-sports.io/football/teams/49.png",
+    "matched": "Chelsea"
+  },
+  "levante": {
+    "teamId": 539,
+    "logo": "https://media.api-sports.io/football/teams/539.png",
+    "matched": "Levante"
+  },
+  "apoel": {
+    "teamId": 557,
+    "logo": "https://media.api-sports.io/football/teams/557.png",
+    "matched": "Apoel"
+  },
+  "parma": {
+    "teamId": 523,
+    "logo": "https://media.api-sports.io/football/teams/523.png",
+    "matched": "Parma"
+  },
+  "gak": {
+    "teamId": 7055,
+    "logo": "https://media.api-sports.io/football/teams/7055.png",
+    "matched": "Ansan Gakgol"
+  },
+  "feyenoord": {
+    "teamId": 209,
+    "logo": "https://media.api-sports.io/football/teams/209.png",
+    "matched": "Feyenoord"
+  },
+  "albirexniigata": {
+    "teamId": 311,
+    "logo": "https://media.api-sports.io/football/teams/311.png",
+    "matched": "Albirex Niigata"
+  },
+  "melbournecity": {
+    "teamId": 945,
+    "logo": "https://media.api-sports.io/football/teams/945.png",
+    "matched": "Melbourne City"
+  },
+  "fcstpauli": {
+    "teamId": 186,
+    "logo": "https://media.api-sports.io/football/teams/186.png",
+    "matched": "FC St. Pauli"
+  },
+  "norwichcity": {
+    "teamId": 7200,
+    "logo": "https://media.api-sports.io/football/teams/7200.png",
+    "matched": "Norwich City U21"
+  },
+  "heraclesalmelo": {
+    "teamId": 17931,
+    "logo": "https://media.api-sports.io/football/teams/17931.png",
+    "matched": "Heracles Almelo Res."
+  },
+  "castellon": {
+    "teamId": 5254,
+    "logo": "https://media.api-sports.io/football/teams/5254.png",
+    "matched": "Castellón"
+  },
+  "randers": {
+    "teamId": 401,
+    "logo": "https://media.api-sports.io/football/teams/401.png",
+    "matched": "Randers FC"
+  },
+  "newyorkcityfc": {
+    "teamId": 1604,
+    "logo": "https://media.api-sports.io/football/teams/1604.png",
+    "matched": "New York City FC"
+  },
+  "heartofmidlothian": {
+    "teamId": 254,
+    "logo": "https://media.api-sports.io/football/teams/254.png",
+    "matched": "Heart Of Midlothian"
+  },
+  "watford": {
+    "teamId": 38,
+    "logo": "https://media.api-sports.io/football/teams/38.png",
+    "matched": "Watford"
+  },
+  "leicestercity": {
+    "teamId": 7195,
+    "logo": "https://media.api-sports.io/football/teams/7195.png",
+    "matched": "Leicester City U21"
+  },
+  "sassuolo": {
+    "teamId": 488,
+    "logo": "https://media.api-sports.io/football/teams/488.png",
+    "matched": "Sassuolo"
+  },
+  "swanseacity": {
+    "teamId": 11912,
+    "logo": "https://media.api-sports.io/football/teams/11912.png",
+    "matched": "Swansea City U21"
+  },
+  "melbournevictory": {
+    "teamId": 944,
+    "logo": "https://media.api-sports.io/football/teams/944.png",
+    "matched": "Melbourne Victory"
+  },
+  "sydneyfc": {
+    "teamId": 939,
+    "logo": "https://media.api-sports.io/football/teams/939.png",
+    "matched": "Western Sydney Wanderers"
+  },
+  "coloradorapids": {
+    "teamId": 1610,
+    "logo": "https://media.api-sports.io/football/teams/1610.png",
+    "matched": "Colorado Rapids"
+  },
+  "machidazelvia": {
+    "teamId": 303,
+    "logo": "https://media.api-sports.io/football/teams/303.png",
+    "matched": "Machida Zelvia"
+  },
+  "redbullsalzburg": {
+    "teamId": 571,
+    "logo": "https://media.api-sports.io/football/teams/571.png",
+    "matched": "Red Bull Salzburg"
+  },
+  "elche": {
+    "teamId": 797,
+    "logo": "https://media.api-sports.io/football/teams/797.png",
+    "matched": "Elche"
+  },
+  "rbleipzig": {
+    "teamId": 173,
+    "logo": "https://media.api-sports.io/football/teams/173.png",
+    "matched": "RB Leipzig"
+  },
+  "mainz05": {
+    "teamId": 164,
+    "logo": "https://media.api-sports.io/football/teams/164.png",
+    "matched": "FSV Mainz 05"
+  },
+  "redstarbelgrade": {
+    "logo": null,
+    "matched": null
+  },
+  "realmadrid": {
+    "teamId": 541,
+    "logo": "https://media.api-sports.io/football/teams/541.png",
+    "matched": "Real Madrid"
+  },
+  "borussiadortmund": {
+    "teamId": 165,
+    "logo": "https://media.api-sports.io/football/teams/165.png",
+    "matched": "Borussia Dortmund"
+  },
+  "braga": {
+    "teamId": 217,
+    "logo": "https://media.api-sports.io/football/teams/217.png",
+    "matched": "SC Braga"
+  },
+  "fcaugsburg": {
+    "teamId": 170,
+    "logo": "https://media.api-sports.io/football/teams/170.png",
+    "matched": "FC Augsburg"
+  },
+  "viktoriaplzen": {
+    "teamId": 7970,
+    "logo": "https://media.api-sports.io/football/teams/7970.png",
+    "matched": "Viktoria Plzeň U19"
+  },
+  "brndby": {
+    "teamId": 10883,
+    "logo": "https://media.api-sports.io/football/teams/10883.png",
+    "matched": "Brøndby W"
+  },
+  "lask": {
+    "teamId": 1026,
+    "logo": "https://media.api-sports.io/football/teams/1026.png",
+    "matched": "Lask Linz"
+  },
+  "scfreiburg": {
+    "teamId": 160,
+    "logo": "https://media.api-sports.io/football/teams/160.png",
+    "matched": "SC Freiburg"
+  },
+  "werderbremen": {
+    "teamId": 162,
+    "logo": "https://media.api-sports.io/football/teams/162.png",
+    "matched": "Werder Bremen"
+  },
+  "bayernmunich": {
+    "teamId": 157,
+    "logo": "https://media.api-sports.io/football/teams/157.png",
+    "matched": "Bayern München"
+  },
+  "vflwolfsburg": {
+    "teamId": 161,
+    "logo": "https://media.api-sports.io/football/teams/161.png",
+    "matched": "VfL Wolfsburg"
+  },
+  "tsghoffenheim": {
+    "teamId": 167,
+    "logo": "https://media.api-sports.io/football/teams/167.png",
+    "matched": "1899 Hoffenheim"
+  },
+  "psveindhoven": {
+    "teamId": 197,
+    "logo": "https://media.api-sports.io/football/teams/197.png",
+    "matched": "PSV Eindhoven"
+  },
+  "venezia": {
+    "teamId": 517,
+    "logo": "https://media.api-sports.io/football/teams/517.png",
+    "matched": "Venezia"
+  },
+  "wolfsbergerac": {
+    "teamId": 1025,
+    "logo": "https://media.api-sports.io/football/teams/1025.png",
+    "matched": "Wolfsberger AC"
+  },
+  "sportingcp": {
+    "teamId": 228,
+    "logo": "https://media.api-sports.io/football/teams/228.png",
+    "matched": "Sporting CP"
+  },
+  "eintrachtfrankfurt": {
+    "teamId": 169,
+    "logo": "https://media.api-sports.io/football/teams/169.png",
+    "matched": "Eintracht Frankfurt"
+  },
+  "clubbrugge": {
+    "teamId": 569,
+    "logo": "https://media.api-sports.io/football/teams/569.png",
+    "matched": "Club Brugge KV"
+  },
+  "brightonhovealbion": {
+    "teamId": 51,
+    "logo": "https://media.api-sports.io/football/teams/51.png",
+    "matched": "Brighton"
+  },
+  "girona": {
+    "teamId": 547,
+    "logo": "https://media.api-sports.io/football/teams/547.png",
+    "matched": "Girona"
+  },
+  "napoli": {
+    "teamId": 492,
+    "logo": "https://media.api-sports.io/football/teams/492.png",
+    "matched": "Napoli"
+  },
+  "arsenal": {
+    "teamId": 42,
+    "logo": "https://media.api-sports.io/football/teams/42.png",
+    "matched": "Arsenal"
+  },
+  "manchestercity": {
+    "teamId": 50,
+    "logo": "https://media.api-sports.io/football/teams/50.png",
+    "matched": "Manchester City"
+  },
+  "lille": {
+    "teamId": 79,
+    "logo": "https://media.api-sports.io/football/teams/79.png",
+    "matched": "Lille"
+  },
+  "milan": {
+    "teamId": 489,
+    "logo": "https://media.api-sports.io/football/teams/489.png",
+    "matched": "AC Milan"
+  },
+  "atalanta": {
+    "teamId": 499,
+    "logo": "https://media.api-sports.io/football/teams/499.png",
+    "matched": "Atalanta"
+  },
+  "fulham": {
+    "teamId": 36,
+    "logo": "https://media.api-sports.io/football/teams/36.png",
+    "matched": "Fulham"
+  },
+  "rangers": {
+    "teamId": 257,
+    "logo": "https://media.api-sports.io/football/teams/257.png",
+    "matched": "Rangers"
+  },
+  "gaziantep": {
+    "teamId": 1008,
+    "logo": "https://media.api-sports.io/football/teams/1008.png",
+    "matched": "Gaziantepspor"
+  },
+  "sampdoria": {
+    "teamId": 498,
+    "logo": "https://media.api-sports.io/football/teams/498.png",
+    "matched": "Sampdoria"
+  },
+  "youngboys": {
+    "teamId": 565,
+    "logo": "https://media.api-sports.io/football/teams/565.png",
+    "matched": "BSC Young Boys"
+  },
+  "jagielloniabiaystok": {
+    "teamId": 336,
+    "logo": "https://media.api-sports.io/football/teams/336.png",
+    "matched": "Jagiellonia"
+  },
+  "vfbstuttgart": {
+    "teamId": 172,
+    "logo": "https://media.api-sports.io/football/teams/172.png",
+    "matched": "VfB Stuttgart"
+  },
+  "schalke04": {
+    "teamId": 174,
+    "logo": "https://media.api-sports.io/football/teams/174.png",
+    "matched": "FC Schalke 04"
+  },
+  "boracbanjaluka": {
+    "teamId": 3364,
+    "logo": "https://media.api-sports.io/football/teams/3364.png",
+    "matched": "Borac Banja Luka"
+  },
+  "astana": {
+    "teamId": 562,
+    "logo": "https://media.api-sports.io/football/teams/562.png",
+    "matched": "FC Astana"
+  },
+  "pafos": {
+    "teamId": 3403,
+    "logo": "https://media.api-sports.io/football/teams/3403.png",
+    "matched": "Pafos"
+  },
+  "hullcity": {
+    "teamId": 64,
+    "logo": "https://media.api-sports.io/football/teams/64.png",
+    "matched": "Hull City"
+  },
+  "karlsruhersc": {
+    "teamId": 785,
+    "logo": "https://media.api-sports.io/football/teams/785.png",
+    "matched": "Karlsruher SC"
+  },
+  "rijeka": {
+    "teamId": 561,
+    "logo": "https://media.api-sports.io/football/teams/561.png",
+    "matched": "HNK Rijeka"
+  },
+  "borussiamonchengladbach": {
+    "teamId": 163,
+    "logo": "https://media.api-sports.io/football/teams/163.png",
+    "matched": "Borussia Mönchengladbach"
+  },
+  "lens": {
+    "teamId": 116,
+    "logo": "https://media.api-sports.io/football/teams/116.png",
+    "matched": "Lens"
+  },
+  "universitateacluj": {
+    "teamId": 2599,
+    "logo": "https://media.api-sports.io/football/teams/2599.png",
+    "matched": "Universitatea Cluj"
+  },
+  "slovanliberec": {
+    "teamId": 782,
+    "logo": "https://media.api-sports.io/football/teams/782.png",
+    "matched": "Slovan Liberec"
+  },
+  "roma": {
+    "teamId": 497,
+    "logo": "https://media.api-sports.io/football/teams/497.png",
+    "matched": "AS Roma"
+  },
+  "parissaintgermain": {
+    "teamId": 85,
+    "logo": "https://media.api-sports.io/football/teams/85.png",
+    "matched": "Paris Saint Germain"
+  },
+  "flamengo": {
+    "teamId": 127,
+    "logo": "https://media.api-sports.io/football/teams/127.png",
+    "matched": "Flamengo"
+  },
+  "newcastleunited": {
+    "teamId": 7199,
+    "logo": "https://media.api-sports.io/football/teams/7199.png",
+    "matched": "Newcastle United U21"
+  },
+  "santos": {
+    "teamId": 128,
+    "logo": "https://media.api-sports.io/football/teams/128.png",
+    "matched": "Santos"
+  },
+  "barcelona": {
+    "teamId": 529,
+    "logo": "https://media.api-sports.io/football/teams/529.png",
+    "matched": "Barcelona"
+  },
+  "gremio": {
+    "teamId": 130,
+    "logo": "https://media.api-sports.io/football/teams/130.png",
+    "matched": "Gremio"
+  },
+  "juventus": {
+    "teamId": 496,
+    "logo": "https://media.api-sports.io/football/teams/496.png",
+    "matched": "Juventus"
+  },
+  "zenitsaintpetersburg": {
+    "teamId": 6840,
+    "logo": "https://media.api-sports.io/football/teams/6840.png",
+    "matched": "Zvezda St. Petersburg"
+  },
+  "alittihad": {
+    "teamId": 1572,
+    "logo": "https://media.api-sports.io/football/teams/1572.png",
+    "matched": "Al Ittihad"
+  },
+  "botafogo": {
+    "teamId": 120,
+    "logo": "https://media.api-sports.io/football/teams/120.png",
+    "matched": "Botafogo"
+  },
+  "fenerbahce": {
+    "teamId": 611,
+    "logo": "https://media.api-sports.io/football/teams/611.png",
+    "matched": "Fenerbahçe"
+  },
+  "alahli": {
+    "teamId": 2870,
+    "logo": "https://media.api-sports.io/football/teams/2870.png",
+    "matched": "Shabab Al Ahli Dubai"
+  },
+  "brentford": {
+    "teamId": 55,
+    "logo": "https://media.api-sports.io/football/teams/55.png",
+    "matched": "Brentford"
+  },
+  "bournemouth": {
+    "teamId": 35,
+    "logo": "https://media.api-sports.io/football/teams/35.png",
+    "matched": "Bournemouth"
+  },
+  "celtic": {
+    "teamId": 247,
+    "logo": "https://media.api-sports.io/football/teams/247.png",
+    "matched": "Celtic"
+  },
+  "middlesbrough": {
+    "teamId": 70,
+    "logo": "https://media.api-sports.io/football/teams/70.png",
+    "matched": "Middlesbrough"
+  },
+  "dender": {
+    "teamId": 5775,
+    "logo": "https://media.api-sports.io/football/teams/5775.png",
+    "matched": "Dendermonde"
+  },
+  "chicagofirefc": {
+    "teamId": 1607,
+    "logo": "https://media.api-sports.io/football/teams/1607.png",
+    "matched": "Chicago Fire"
+  },
+  "losangelesfc": {
+    "teamId": 1605,
+    "logo": "https://media.api-sports.io/football/teams/1605.png",
+    "matched": "Los Angeles Galaxy"
+  },
+  "southampton": {
+    "teamId": 41,
+    "logo": "https://media.api-sports.io/football/teams/41.png",
+    "matched": "Southampton"
+  },
+  "villarreal": {
+    "teamId": 533,
+    "logo": "https://media.api-sports.io/football/teams/533.png",
+    "matched": "Villarreal"
+  },
+  "nice": {
+    "teamId": 84,
+    "logo": "https://media.api-sports.io/football/teams/84.png",
+    "matched": "Nice"
+  },
+  "orlandocitysc": {
+    "teamId": 1598,
+    "logo": "https://media.api-sports.io/football/teams/1598.png",
+    "matched": "Orlando City SC"
+  },
+  "barnsley": {
+    "teamId": 747,
+    "logo": "https://media.api-sports.io/football/teams/747.png",
+    "matched": "Barnsley"
+  },
+  "torontofc": {
+    "teamId": 1601,
+    "logo": "https://media.api-sports.io/football/teams/1601.png",
+    "matched": "Toronto FC"
+  },
+  "hajduksplit": {
+    "teamId": 608,
+    "logo": "https://media.api-sports.io/football/teams/608.png",
+    "matched": "HNK Hajduk Split"
+  },
+  "unionsaintgilloise": {
+    "teamId": 265,
+    "logo": "https://media.api-sports.io/football/teams/265.png",
+    "matched": "Union S.gilloise"
+  },
+  "anderlecht": {
+    "teamId": 554,
+    "logo": "https://media.api-sports.io/football/teams/554.png",
+    "matched": "Anderlecht"
+  },
+  "caykurrizespor": {
+    "teamId": 1007,
+    "logo": "https://media.api-sports.io/football/teams/1007.png",
+    "matched": "Rizespor"
+  },
+  "gilvicente": {
+    "teamId": 762,
+    "logo": "https://media.api-sports.io/football/teams/762.png",
+    "matched": "GIL Vicente"
+  },
+  "maribor": {
+    "teamId": 552,
+    "logo": "https://media.api-sports.io/football/teams/552.png",
+    "matched": "Maribor"
+  },
+  "galatasaray": {
+    "teamId": 645,
+    "logo": "https://media.api-sports.io/football/teams/645.png",
+    "matched": "Galatasaray"
+  },
+  "porto": {
+    "teamId": 212,
+    "logo": "https://media.api-sports.io/football/teams/212.png",
+    "matched": "FC Porto"
+  },
+  "monaco": {
+    "teamId": 91,
+    "logo": "https://media.api-sports.io/football/teams/91.png",
+    "matched": "Monaco"
+  },
+  "istanbulbasaksehir": {
+    "teamId": 16397,
+    "logo": "https://media.api-sports.io/football/teams/16397.png",
+    "matched": "İstanbul Başakşehir U19"
+  },
+  "cerclebrugge": {
+    "teamId": 741,
+    "logo": "https://media.api-sports.io/football/teams/741.png",
+    "matched": "Cercle Brugge"
+  },
+  "charleroi": {
+    "teamId": 736,
+    "logo": "https://media.api-sports.io/football/teams/736.png",
+    "matched": "Charleroi"
+  },
+  "nottinghamforest": {
+    "teamId": 65,
+    "logo": "https://media.api-sports.io/football/teams/65.png",
+    "matched": "Nottingham Forest"
+  },
+  "besiktas": {
+    "teamId": 549,
+    "logo": "https://media.api-sports.io/football/teams/549.png",
+    "matched": "Beşiktaş"
+  },
+  "crystalpalace": {
+    "teamId": 52,
+    "logo": "https://media.api-sports.io/football/teams/52.png",
+    "matched": "Crystal Palace"
+  },
+  "panathinaikos": {
+    "teamId": 617,
+    "logo": "https://media.api-sports.io/football/teams/617.png",
+    "matched": "Panathinaikos"
+  },
+  "trabzonspor": {
+    "teamId": 998,
+    "logo": "https://media.api-sports.io/football/teams/998.png",
+    "matched": "Trabzonspor"
+  },
+  "lehavre": {
+    "teamId": 111,
+    "logo": "https://media.api-sports.io/football/teams/111.png",
+    "matched": "Le Havre"
+  },
+  "westhamunited": {
+    "teamId": 7203,
+    "logo": "https://media.api-sports.io/football/teams/7203.png",
+    "matched": "West Ham United U21"
+  },
+  "widzewodz": {
+    "teamId": 6962,
+    "logo": "https://media.api-sports.io/football/teams/6962.png",
+    "matched": "Widzew Łódź"
+  },
+  "burnley": {
+    "teamId": 44,
+    "logo": "https://media.api-sports.io/football/teams/44.png",
+    "matched": "Burnley"
+  },
+  "ael": {
+    "teamId": 2087,
+    "logo": "https://media.api-sports.io/football/teams/2087.png",
+    "matched": "AEL Kallonis"
+  },
+  "montpellier": {
+    "teamId": 82,
+    "logo": "https://media.api-sports.io/football/teams/82.png",
+    "matched": "Montpellier"
+  },
+  "atromitos": {
+    "teamId": 952,
+    "logo": "https://media.api-sports.io/football/teams/952.png",
+    "matched": "Atromitos Athinon"
+  },
+  "spartakmoscow": {
+    "teamId": 558,
+    "logo": "https://media.api-sports.io/football/teams/558.png",
+    "matched": "Spartak Moscow"
+  },
+  "genk": {
+    "teamId": 742,
+    "logo": "https://media.api-sports.io/football/teams/742.png",
+    "matched": "Genk"
+  },
+  "alanyaspor": {
+    "teamId": 996,
+    "logo": "https://media.api-sports.io/football/teams/996.png",
+    "matched": "Alanyaspor"
+  },
+  "sunderland": {
+    "teamId": 746,
+    "logo": "https://media.api-sports.io/football/teams/746.png",
+    "matched": "Sunderland"
+  },
+  "kilmarnock": {
+    "teamId": 250,
+    "logo": "https://media.api-sports.io/football/teams/250.png",
+    "matched": "Kilmarnock"
+  },
+  "noah": {
+    "teamId": 3684,
+    "logo": "https://media.api-sports.io/football/teams/3684.png",
+    "matched": "FC Noah"
+  },
+  "espanyol": {
+    "teamId": 540,
+    "logo": "https://media.api-sports.io/football/teams/540.png",
+    "matched": "Espanyol"
+  },
+  "pyramids": {
+    "teamId": 1036,
+    "logo": "https://media.api-sports.io/football/teams/1036.png",
+    "matched": "Pyramids FC"
+  },
+  "standardliege": {
+    "teamId": 733,
+    "logo": "https://media.api-sports.io/football/teams/733.png",
+    "matched": "Standard Liege"
+  },
+  "aljazira": {
+    "teamId": 2871,
+    "logo": "https://media.api-sports.io/football/teams/2871.png",
+    "matched": "Al-Jazira"
+  },
+  "arislimassol": {
+    "teamId": 602,
+    "logo": "https://media.api-sports.io/football/teams/602.png",
+    "matched": "Apollon Limassol"
+  },
+  "atleticonacional": {
+    "teamId": 1137,
+    "logo": "https://media.api-sports.io/football/teams/1137.png",
+    "matched": "Atletico Nacional"
+  },
+  "bologna": {
+    "teamId": 500,
+    "logo": "https://media.api-sports.io/football/teams/500.png",
+    "matched": "Bologna"
+  },
+  "independiente": {
+    "teamId": 453,
+    "logo": "https://media.api-sports.io/football/teams/453.png",
+    "matched": "Independiente"
+  },
+  "krasnodar": {
+    "teamId": 621,
+    "logo": "https://media.api-sports.io/football/teams/621.png",
+    "matched": "FC Krasnodar"
+  },
+  "minnesotaunitedfc": {
+    "teamId": 1612,
+    "logo": "https://media.api-sports.io/football/teams/1612.png",
+    "matched": "Minnesota United FC"
+  },
+  "atlas": {
+    "teamId": 1937,
+    "logo": "https://media.api-sports.io/football/teams/1937.png",
+    "matched": "Atletico Atlas"
+  },
+  "cagliari": {
+    "teamId": 490,
+    "logo": "https://media.api-sports.io/football/teams/490.png",
+    "matched": "Cagliari"
+  },
+  "racingsantander": {
+    "teamId": 4665,
+    "logo": "https://media.api-sports.io/football/teams/4665.png",
+    "matched": "Racing Santander"
+  },
+  "athleticoparanaense": {
+    "teamId": 21006,
+    "logo": "https://media.api-sports.io/football/teams/21006.png",
+    "matched": "Athletico Paranaense W"
+  },
+  "mallorca": {
+    "teamId": 798,
+    "logo": "https://media.api-sports.io/football/teams/798.png",
+    "matched": "Mallorca"
+  },
+  "cruzazul": {
+    "teamId": 2295,
+    "logo": "https://media.api-sports.io/football/teams/2295.png",
+    "matched": "Cruz Azul"
+  },
+  "rosariocentral": {
+    "teamId": 437,
+    "logo": "https://media.api-sports.io/football/teams/437.png",
+    "matched": "Rosario Central"
+  },
+  "nantes": {
+    "teamId": 83,
+    "logo": "https://media.api-sports.io/football/teams/83.png",
+    "matched": "Nantes"
+  },
+  "velezsarsfield": {
+    "teamId": 438,
+    "logo": "https://media.api-sports.io/football/teams/438.png",
+    "matched": "Velez Sarsfield"
+  },
+  "vascodagama": {
+    "teamId": 133,
+    "logo": "https://media.api-sports.io/football/teams/133.png",
+    "matched": "Vasco DA Gama"
+  },
+  "chaves": {
+    "teamId": 223,
+    "logo": "https://media.api-sports.io/football/teams/223.png",
+    "matched": "Chaves"
+  },
+  "torreense": {
+    "teamId": 4799,
+    "logo": "https://media.api-sports.io/football/teams/4799.png",
+    "matched": "Torreense"
+  },
+  "albataeh": {
+    "teamId": 9136,
+    "logo": "https://media.api-sports.io/football/teams/9136.png",
+    "matched": "Al Bataeh"
+  },
+  "shamrockrovers": {
+    "teamId": 652,
+    "logo": "https://media.api-sports.io/football/teams/652.png",
+    "matched": "Shamrock Rovers"
+  },
+  "estrelaamadora": {
+    "teamId": 4839,
+    "logo": "https://media.api-sports.io/football/teams/4839.png",
+    "matched": "Estrela Vendas Novas"
+  },
+  "fcsb": {
+    "teamId": 559,
+    "logo": "https://media.api-sports.io/football/teams/559.png",
+    "matched": "FCSB"
+  },
+  "akrontolyatti": {
+    "teamId": 6809,
+    "logo": "https://media.api-sports.io/football/teams/6809.png",
+    "matched": "Lada Tolyatti"
+  },
+  "peczwolle": {
+    "teamId": 193,
+    "logo": "https://media.api-sports.io/football/teams/193.png",
+    "matched": "PEC Zwolle"
+  },
+  "apollonlimassol": {
+    "teamId": 602,
+    "logo": "https://media.api-sports.io/football/teams/602.png",
+    "matched": "Apollon Limassol"
+  },
+  "montana": {
+    "teamId": 1424,
+    "logo": "https://media.api-sports.io/football/teams/1424.png",
+    "matched": "Montana"
+  },
+  "ludogoretsrazgrad": {
+    "teamId": 566,
+    "logo": "https://media.api-sports.io/football/teams/566.png",
+    "matched": "Ludogorets"
+  },
+  "puskasakademia": {
+    "teamId": 22399,
+    "logo": "https://media.api-sports.io/football/teams/22399.png",
+    "matched": "Puskás Akadémia U19"
+  },
+  "farense": {
+    "teamId": 231,
+    "logo": "https://media.api-sports.io/football/teams/231.png",
+    "matched": "Farense"
+  },
+  "omonia": {
+    "teamId": 3402,
+    "logo": "https://media.api-sports.io/football/teams/3402.png",
+    "matched": "Omonia Nicosia"
+  },
+  "vitoriadeguimaraes": {
+    "teamId": 15471,
+    "logo": "https://media.api-sports.io/football/teams/15471.png",
+    "matched": "Vitória Guimarães U23"
+  },
+  "casapia": {
+    "teamId": 4716,
+    "logo": "https://media.api-sports.io/football/teams/4716.png",
+    "matched": "Casa Pia"
+  },
+  "igdr": {
+    "teamId": 6524,
+    "logo": "https://media.api-sports.io/football/teams/6524.png",
+    "matched": "Iğdır Es"
+  },
+  "columbuscrew": {
+    "teamId": 1613,
+    "logo": "https://media.api-sports.io/football/teams/1613.png",
+    "matched": "Columbus Crew"
+  },
+  "sandiegofc": {
+    "teamId": 4078,
+    "logo": "https://media.api-sports.io/football/teams/4078.png",
+    "matched": "San Diego Zest"
+  },
+  "sjk": {
+    "teamId": 689,
+    "logo": "https://media.api-sports.io/football/teams/689.png",
+    "matched": "SJK"
+  },
+  "maccabitelaviv": {
+    "teamId": 604,
+    "logo": "https://media.api-sports.io/football/teams/604.png",
+    "matched": "Maccabi Tel Aviv"
+  },
+  "dinamozagreb": {
+    "teamId": 620,
+    "logo": "https://media.api-sports.io/football/teams/620.png",
+    "matched": "Dinamo Zagreb"
+  },
+  "fiorentina": {
+    "teamId": 502,
+    "logo": "https://media.api-sports.io/football/teams/502.png",
+    "matched": "Fiorentina"
+  },
+  "realsociedad": {
+    "teamId": 548,
+    "logo": "https://media.api-sports.io/football/teams/548.png",
+    "matched": "Real Sociedad"
+  },
+  "ajax": {
+    "teamId": 194,
+    "logo": "https://media.api-sports.io/football/teams/194.png",
+    "matched": "Ajax"
+  },
+  "osasuna": {
+    "teamId": 727,
+    "logo": "https://media.api-sports.io/football/teams/727.png",
+    "matched": "Osasuna"
+  },
+  "torino": {
+    "teamId": 503,
+    "logo": "https://media.api-sports.io/football/teams/503.png",
+    "matched": "Torino"
+  },
+  "hamburgersv": {
+    "teamId": 175,
+    "logo": "https://media.api-sports.io/football/teams/175.png",
+    "matched": "Hamburger SV"
+  },
+  "copenhagen": {
+    "teamId": 400,
+    "logo": "https://media.api-sports.io/football/teams/400.png",
+    "matched": "FC Copenhagen"
+  },
+  "midtjylland": {
+    "teamId": 397,
+    "logo": "https://media.api-sports.io/football/teams/397.png",
+    "matched": "FC Midtjylland"
+  },
+  "fcdallas": {
+    "teamId": 1597,
+    "logo": "https://media.api-sports.io/football/teams/1597.png",
+    "matched": "FC Dallas"
+  },
+  "miamifc": {
+    "teamId": 4051,
+    "logo": "https://media.api-sports.io/football/teams/4051.png",
+    "matched": "FC Miami City"
+  },
+  "spartarotterdam": {
+    "teamId": 426,
+    "logo": "https://media.api-sports.io/football/teams/426.png",
+    "matched": "Sparta Rotterdam"
+  },
+  "abha": {
+    "teamId": 2951,
+    "logo": "https://media.api-sports.io/football/teams/2951.png",
+    "matched": "Abha"
+  },
+  "rkcwaalwijk": {
+    "teamId": 17933,
+    "logo": "https://media.api-sports.io/football/teams/17933.png",
+    "matched": "RKC Waalwijk Res."
+  },
+  "volendam": {
+    "teamId": 416,
+    "logo": "https://media.api-sports.io/football/teams/416.png",
+    "matched": "FC Volendam"
+  },
+  "zurich": {
+    "teamId": 783,
+    "logo": "https://media.api-sports.io/football/teams/783.png",
+    "matched": "FC Zurich"
+  },
+  "kifisia": {
+    "teamId": 5050,
+    "logo": "https://media.api-sports.io/football/teams/5050.png",
+    "matched": "Kifisia"
+  },
+  "telstar": {
+    "teamId": 427,
+    "logo": "https://media.api-sports.io/football/teams/427.png",
+    "matched": "Telstar"
+  },
+  "maccabihaifa": {
+    "teamId": 4195,
+    "logo": "https://media.api-sports.io/football/teams/4195.png",
+    "matched": "Maccabi Haifa"
+  },
+  "rotherhamunited": {
+    "teamId": 22642,
+    "logo": "https://media.api-sports.io/football/teams/22642.png",
+    "matched": "Rotherham United"
+  },
+  "beveren": {
+    "teamId": 738,
+    "logo": "https://media.api-sports.io/football/teams/738.png",
+    "matched": "SK Beveren"
+  },
+  "terengganu": {
+    "teamId": 2501,
+    "logo": "https://media.api-sports.io/football/teams/2501.png",
+    "matched": "Terengganu City II"
+  },
+  "kayserispor": {
+    "teamId": 1001,
+    "logo": "https://media.api-sports.io/football/teams/1001.png",
+    "matched": "Kayserispor"
+  },
+  "sheffieldunited": {
+    "teamId": 15407,
+    "logo": "https://media.api-sports.io/football/teams/15407.png",
+    "matched": "Sheffield United W"
+  },
+  "denbosch": {
+    "teamId": 421,
+    "logo": "https://media.api-sports.io/football/teams/421.png",
+    "matched": "Den Bosch"
+  },
+  "konyaspor": {
+    "teamId": 607,
+    "logo": "https://media.api-sports.io/football/teams/607.png",
+    "matched": "Konyaspor"
+  },
+  "nec": {
+    "teamId": 413,
+    "logo": "https://media.api-sports.io/football/teams/413.png",
+    "matched": "NEC Nijmegen"
+  },
+  "vvvvenlo": {
+    "teamId": 204,
+    "logo": "https://media.api-sports.io/football/teams/204.png",
+    "matched": "VVV Venlo"
+  },
+  "slaviaprague": {
+    "teamId": 560,
+    "logo": "https://media.api-sports.io/football/teams/560.png",
+    "matched": "Slavia Praha"
+  },
+  "wolverhamptonwanderers": {
+    "teamId": 15433,
+    "logo": "https://media.api-sports.io/football/teams/15433.png",
+    "matched": "Wolverhampton W"
+  },
+  "hradeckralove": {
+    "teamId": 3723,
+    "logo": "https://media.api-sports.io/football/teams/3723.png",
+    "matched": "Hradec Králové"
+  },
+  "spartaprague": {
+    "teamId": 628,
+    "logo": "https://media.api-sports.io/football/teams/628.png",
+    "matched": "Sparta Praha"
+  },
+  "stadenyonnais": {
+    "teamId": 6646,
+    "logo": "https://media.api-sports.io/football/teams/6646.png",
+    "matched": "Stade Nyonnais"
+  },
+  "usmalger": {
+    "teamId": 910,
+    "logo": "https://media.api-sports.io/football/teams/910.png",
+    "matched": "USM Alger"
+  },
+  "esperancedetunis": {
+    "teamId": 18133,
+    "logo": "https://media.api-sports.io/football/teams/18133.png",
+    "matched": "Esperance Aulnay"
+  },
+  "jskabylie": {
+    "teamId": 918,
+    "logo": "https://media.api-sports.io/football/teams/918.png",
+    "matched": "JS Kabylie"
+  },
+  "twente": {
+    "teamId": 415,
+    "logo": "https://media.api-sports.io/football/teams/415.png",
+    "matched": "Twente"
+  },
+  "gyorieto": {
+    "teamId": 2402,
+    "logo": "https://media.api-sports.io/football/teams/2402.png",
+    "matched": "Gyori ETO FC"
+  },
+  "hellasverona": {
+    "teamId": 504,
+    "logo": "https://media.api-sports.io/football/teams/504.png",
+    "matched": "Hellas Verona"
+  },
+  "alduhail": {
+    "teamId": 2904,
+    "logo": "https://media.api-sports.io/football/teams/2904.png",
+    "matched": "Al-Duhail SC"
+  },
+  "granada": {
+    "teamId": 715,
+    "logo": "https://media.api-sports.io/football/teams/715.png",
+    "matched": "Granada CF"
+  },
+  "frosinone": {
+    "teamId": 512,
+    "logo": "https://media.api-sports.io/football/teams/512.png",
+    "matched": "Frosinone"
+  },
+  "parisfc": {
+    "teamId": 85,
+    "logo": "https://media.api-sports.io/football/teams/85.png",
+    "matched": "Paris Saint Germain"
+  },
+  "huracan": {
+    "teamId": 445,
+    "logo": "https://media.api-sports.io/football/teams/445.png",
+    "matched": "Huracan"
+  },
+  "internacional": {
+    "teamId": 119,
+    "logo": "https://media.api-sports.io/football/teams/119.png",
+    "matched": "Internacional"
+  },
+  "independientedelvalle": {
+    "teamId": 1153,
+    "logo": "https://media.api-sports.io/football/teams/1153.png",
+    "matched": "Independiente del Valle"
+  },
+  "antwerp": {
+    "teamId": 740,
+    "logo": "https://media.api-sports.io/football/teams/740.png",
+    "matched": "Antwerp"
+  },
+  "pachuca": {
+    "teamId": 2292,
+    "logo": "https://media.api-sports.io/football/teams/2292.png",
+    "matched": "CF Pachuca"
+  },
+  "atleticomineiro": {
+    "teamId": 117,
+    "logo": "https://media.api-sports.io/football/teams/117.png",
+    "matched": "Atletico Mineiro"
+  },
+  "unam": {
+    "teamId": 5369,
+    "logo": "https://media.api-sports.io/football/teams/5369.png",
+    "matched": "UNAM"
+  },
+  "lduquito": {
+    "teamId": 1158,
+    "logo": "https://media.api-sports.io/football/teams/1158.png",
+    "matched": "LDU de Quito"
+  },
+  "tijuana": {
+    "teamId": 2280,
+    "logo": "https://media.api-sports.io/football/teams/2280.png",
+    "matched": "Club Tijuana"
+  },
+  "alahly": {
+    "teamId": 1029,
+    "logo": "https://media.api-sports.io/football/teams/1029.png",
+    "matched": "AL Ahly Cairo"
+  },
+  "zamalek": {
+    "teamId": 1040,
+    "logo": "https://media.api-sports.io/football/teams/1040.png",
+    "matched": "Zamalek SC"
+  },
+  "alain": {
+    "teamId": 2865,
+    "logo": "https://media.api-sports.io/football/teams/2865.png",
+    "matched": "Al Ain"
+  },
+  "oviedo": {
+    "teamId": 718,
+    "logo": "https://media.api-sports.io/football/teams/718.png",
+    "matched": "Oviedo"
+  },
+  "alwakrah": {
+    "teamId": 2900,
+    "logo": "https://media.api-sports.io/football/teams/2900.png",
+    "matched": "Al Wakrah"
+  },
+  "alnajma": {
+    "teamId": 2992,
+    "logo": "https://media.api-sports.io/football/teams/2992.png",
+    "matched": "Al Najma"
+  },
+  "nordsjlland": {
+    "teamId": 13983,
+    "logo": "https://media.api-sports.io/football/teams/13983.png",
+    "matched": "Nordsjælland W"
+  },
+  "zed": {
+    "teamId": 8497,
+    "logo": "https://media.api-sports.io/football/teams/8497.png",
+    "matched": "Excelsior Zedelgem"
+  },
+  "elgouna": {
+    "teamId": 1574,
+    "logo": "https://media.api-sports.io/football/teams/1574.png",
+    "matched": "El Gouna FC"
+  },
+  "everton": {
+    "teamId": 45,
+    "logo": "https://media.api-sports.io/football/teams/45.png",
+    "matched": "Everton"
+  },
+  "athleticbilbao": {
+    "teamId": 531,
+    "logo": "https://media.api-sports.io/football/teams/531.png",
+    "matched": "Athletic Club"
+  },
+  "celtavigo": {
+    "teamId": 538,
+    "logo": "https://media.api-sports.io/football/teams/538.png",
+    "matched": "Celta Vigo"
+  },
+  "rennes": {
+    "teamId": 94,
+    "logo": "https://media.api-sports.io/football/teams/94.png",
+    "matched": "Rennes"
+  },
+  "alhilal": {
+    "teamId": 2932,
+    "logo": "https://media.api-sports.io/football/teams/2932.png",
+    "matched": "Al-Hilal Saudi FC"
+  },
+  "stgallen": {
+    "teamId": 1011,
+    "logo": "https://media.api-sports.io/football/teams/1011.png",
+    "matched": "FC ST. Gallen"
+  },
+  "rayovallecano": {
+    "teamId": 728,
+    "logo": "https://media.api-sports.io/football/teams/728.png",
+    "matched": "Rayo Vallecano"
+  },
+  "coventrycity": {
+    "teamId": 15645,
+    "logo": "https://media.api-sports.io/football/teams/15645.png",
+    "matched": "Coventry City U23"
+  },
+  "stpatricksathletic": {
+    "teamId": 10876,
+    "logo": "https://media.api-sports.io/football/teams/10876.png",
+    "matched": "Stumptown Athletic"
+  },
+  "alqadsiah": {
+    "logo": null,
+    "matched": null
+  },
+  "auxerre": {
+    "teamId": 108,
+    "logo": "https://media.api-sports.io/football/teams/108.png",
+    "matched": "Auxerre"
+  },
+  "heartsofoak": {
+    "teamId": 12249,
+    "logo": "https://media.api-sports.io/football/teams/12249.png",
+    "matched": "Hearts of Oak"
+  },
+  "paok": {
+    "teamId": 619,
+    "logo": "https://media.api-sports.io/football/teams/619.png",
+    "matched": "PAOK"
+  },
+  "saintetienne": {
+    "teamId": 1063,
+    "logo": "https://media.api-sports.io/football/teams/1063.png",
+    "matched": "Saint Etienne"
+  },
+  "bastia": {
+    "teamId": 1305,
+    "logo": "https://media.api-sports.io/football/teams/1305.png",
+    "matched": "Bastia"
+  },
+  "angers": {
+    "teamId": 77,
+    "logo": "https://media.api-sports.io/football/teams/77.png",
+    "matched": "Angers"
+  },
+  "lugano": {
+    "teamId": 606,
+    "logo": "https://media.api-sports.io/football/teams/606.png",
+    "matched": "FC Lugano"
+  },
+  "elpasolocomotivefc": {
+    "teamId": 3993,
+    "logo": "https://media.api-sports.io/football/teams/3993.png",
+    "matched": "El Paso Locomotive"
+  },
+  "nancy": {
+    "teamId": 102,
+    "logo": "https://media.api-sports.io/football/teams/102.png",
+    "matched": "Nancy"
+  },
+  "esteghlal": {
+    "teamId": 2712,
+    "logo": "https://media.api-sports.io/football/teams/2712.png",
+    "matched": "Esteghlal Ahvaz"
+  },
+  "sochaux": {
+    "teamId": 115,
+    "logo": "https://media.api-sports.io/football/teams/115.png",
+    "matched": "Sochaux"
+  },
+  "coloradospringsswitchbacksfc": {
+    "teamId": 4042,
+    "logo": "https://media.api-sports.io/football/teams/4042.png",
+    "matched": "Colorado Switchbacks II"
+  },
+  "vizela": {
+    "teamId": 810,
+    "logo": "https://media.api-sports.io/football/teams/810.png",
+    "matched": "Vizela"
+  },
+  "almerecity": {
+    "teamId": 419,
+    "logo": "https://media.api-sports.io/football/teams/419.png",
+    "matched": "Almere City FC"
+  },
+  "ferencvaros": {
+    "teamId": 651,
+    "logo": "https://media.api-sports.io/football/teams/651.png",
+    "matched": "Ferencvarosi TC"
+  },
+  "philadelphiaunion": {
+    "teamId": 1599,
+    "logo": "https://media.api-sports.io/football/teams/1599.png",
+    "matched": "Philadelphia Union"
+  },
+  "gent": {
+    "teamId": 631,
+    "logo": "https://media.api-sports.io/football/teams/631.png",
+    "matched": "Gent"
+  },
+  "cosmoskoblenz": {
+    "teamId": 20395,
+    "logo": "https://media.api-sports.io/football/teams/20395.png",
+    "matched": "Cosmos Koblenz"
+  },
+  "zultewaregem": {
+    "teamId": 600,
+    "logo": "https://media.api-sports.io/football/teams/600.png",
+    "matched": "Zulte Waregem"
+  },
+  "tatranpresov": {
+    "teamId": 10550,
+    "logo": "https://media.api-sports.io/football/teams/10550.png",
+    "matched": "Tatran Prešov"
+  },
+  "violette": {
+    "teamId": 4441,
+    "logo": "https://media.api-sports.io/football/teams/4441.png",
+    "matched": "Violette AC"
+  },
+  "tractor": {
+    "teamId": 2737,
+    "logo": "https://media.api-sports.io/football/teams/2737.png",
+    "matched": "Tractor Sazi"
+  },
+  "sepahan": {
+    "teamId": 2744,
+    "logo": "https://media.api-sports.io/football/teams/2744.png",
+    "matched": "Sepahan FC"
+  },
+  "persepolis": {
+    "teamId": 2742,
+    "logo": "https://media.api-sports.io/football/teams/2742.png",
+    "matched": "Persepolis FC"
+  },
+  "shababalahli": {
+    "teamId": 2870,
+    "logo": "https://media.api-sports.io/football/teams/2870.png",
+    "matched": "Shabab Al Ahli Dubai"
+  },
+  "rostov": {
+    "teamId": 779,
+    "logo": "https://media.api-sports.io/football/teams/779.png",
+    "matched": "FC Rostov"
+  },
+  "olympiacos": {
+    "logo": null,
+    "matched": null
+  },
+  "alnasr": {
+    "teamId": 1043,
+    "logo": "https://media.api-sports.io/football/teams/1043.png",
+    "matched": "AL Nasr Cairo"
+  },
+  "kalba": {
+    "teamId": 2876,
+    "logo": "https://media.api-sports.io/football/teams/2876.png",
+    "matched": "Al-Ittihad Kalba"
+  },
+  "foolad": {
+    "teamId": 2704,
+    "logo": "https://media.api-sports.io/football/teams/2704.png",
+    "matched": "Foolad Yazd"
+  },
+  "alwahda": {
+    "teamId": 2875,
+    "logo": "https://media.api-sports.io/football/teams/2875.png",
+    "matched": "Al Wahda FC"
+  },
+  "malavan": {
+    "teamId": 2717,
+    "logo": "https://media.api-sports.io/football/teams/2717.png",
+    "matched": "Malavan"
+  },
+  "altalaba": {
+    "teamId": 11067,
+    "logo": "https://media.api-sports.io/football/teams/11067.png",
+    "matched": "Al Talaba"
+  },
+  "port": {
+    "teamId": 27,
+    "logo": "https://media.api-sports.io/football/teams/27.png",
+    "matched": "Portugal"
+  },
+  "pogonszczecin": {
+    "teamId": 348,
+    "logo": "https://media.api-sports.io/football/teams/348.png",
+    "matched": "Pogon Szczecin"
+  },
+  "pakhtakor": {
+    "teamId": 4220,
+    "logo": "https://media.api-sports.io/football/teams/4220.png",
+    "matched": "Pakhtakor"
+  },
+  "alzawraa": {
+    "logo": null,
+    "matched": null
+  },
+  "alshorta": {
+    "teamId": 5242,
+    "logo": "https://media.api-sports.io/football/teams/5242.png",
+    "matched": "Al Shorta"
+  },
+  "aeklarnaca": {
+    "teamId": 614,
+    "logo": "https://media.api-sports.io/football/teams/614.png",
+    "matched": "AEK Larnaca"
+  },
+  "aldhafra": {
+    "teamId": 2873,
+    "logo": "https://media.api-sports.io/football/teams/2873.png",
+    "matched": "Al-Dhafra"
+  },
+  "lutontown": {
+    "teamId": 15427,
+    "logo": "https://media.api-sports.io/football/teams/15427.png",
+    "matched": "Luton Town W"
+  },
+  "dibba": {
+    "teamId": 2867,
+    "logo": "https://media.api-sports.io/football/teams/2867.png",
+    "matched": "Dibba Al-Fujairah"
+  },
+  "nashvillesc": {
+    "teamId": 4002,
+    "logo": "https://media.api-sports.io/football/teams/4002.png",
+    "matched": "Nashville"
+  },
+  "utrecht": {
+    "teamId": 207,
+    "logo": "https://media.api-sports.io/football/teams/207.png",
+    "matched": "Utrecht"
+  },
+  "cracovia": {
+    "teamId": 350,
+    "logo": "https://media.api-sports.io/football/teams/350.png",
+    "matched": "Cracovia Krakow"
+  },
+  "alkarma": {
+    "teamId": 17457,
+    "logo": "https://media.api-sports.io/football/teams/17457.png",
+    "matched": "Al Karmal"
+  },
+  "agf": {
+    "teamId": 14243,
+    "logo": "https://media.api-sports.io/football/teams/14243.png",
+    "matched": "AGF W"
+  },
+  "sarpsborg08": {
+    "teamId": 333,
+    "logo": "https://media.api-sports.io/football/teams/333.png",
+    "matched": "Sarpsborg 08 FF"
+  },
+  "persib": {
+    "teamId": 2445,
+    "logo": "https://media.api-sports.io/football/teams/2445.png",
+    "matched": "Persib Bandung"
+  },
+  "alhussein": {
+    "teamId": 4532,
+    "logo": "https://media.api-sports.io/football/teams/4532.png",
+    "matched": "Al Hussein"
+  },
+  "alfaisaly": {
+    "teamId": 2930,
+    "logo": "https://media.api-sports.io/football/teams/2930.png",
+    "matched": "Al-Faisaly FC"
+  },
+  "fcseoul": {
+    "teamId": 2749,
+    "logo": "https://media.api-sports.io/football/teams/2749.png",
+    "matched": "Seoul E-Land FC"
+  },
+  "rajacasablanca": {
+    "teamId": 976,
+    "logo": "https://media.api-sports.io/football/teams/976.png",
+    "matched": "Raja Casablanca"
+  },
+  "selangor": {
+    "teamId": 2508,
+    "logo": "https://media.api-sports.io/football/teams/2508.png",
+    "matched": "Selangor United"
+  },
+  "alsailiya": {
+    "teamId": 2898,
+    "logo": "https://media.api-sports.io/football/teams/2898.png",
+    "matched": "Al-Sailiya"
+  },
+  "lokomotivazagreb": {
+    "teamId": 1017,
+    "logo": "https://media.api-sports.io/football/teams/1017.png",
+    "matched": "NK Lokomotiva Zagreb"
+  },
+  "alquwaaljawiya": {
+    "teamId": 8009,
+    "logo": "https://media.api-sports.io/football/teams/8009.png",
+    "matched": "Al Quwa Al Jawiya"
+  },
+  "qatarsc": {
+    "teamId": 1569,
+    "logo": "https://media.api-sports.io/football/teams/1569.png",
+    "matched": "Qatar"
+  },
+  "alwehdat": {
+    "logo": null,
+    "matched": null
+  },
+  "alshabab": {
+    "teamId": 2870,
+    "logo": "https://media.api-sports.io/football/teams/2870.png",
+    "matched": "Shabab Al Ahli Dubai"
+  },
+  "sinttruiden": {
+    "teamId": 10850,
+    "logo": "https://media.api-sports.io/football/teams/10850.png",
+    "matched": "Sint-Truiden U21"
+  },
+  "fctokyo": {
+    "teamId": 292,
+    "logo": "https://media.api-sports.io/football/teams/292.png",
+    "matched": "FC Tokyo"
+  },
+  "leedsunited": {
+    "teamId": 14430,
+    "logo": "https://media.api-sports.io/football/teams/14430.png",
+    "matched": "Leeds United U21"
+  },
+  "sanfreccehiroshima": {
+    "teamId": 282,
+    "logo": "https://media.api-sports.io/football/teams/282.png",
+    "matched": "Sanfrecce Hiroshima"
+  },
+  "reims": {
+    "teamId": 93,
+    "logo": "https://media.api-sports.io/football/teams/93.png",
+    "matched": "Reims"
+  },
+  "kashimaantlers": {
+    "teamId": 290,
+    "logo": "https://media.api-sports.io/football/teams/290.png",
+    "matched": "Kashima"
+  },
+  "gangwonfc": {
+    "teamId": 2746,
+    "logo": "https://media.api-sports.io/football/teams/2746.png",
+    "matched": "Gangwon FC"
+  },
+  "birminghamcity": {
+    "teamId": 1845,
+    "logo": "https://media.api-sports.io/football/teams/1845.png",
+    "matched": "Birmingham City W"
+  },
+  "jeonbukhyundaimotors": {
+    "teamId": 2762,
+    "logo": "https://media.api-sports.io/football/teams/2762.png",
+    "matched": "Jeonbuk Motors"
+  },
+  "austriawien": {
+    "teamId": 1766,
+    "logo": "https://media.api-sports.io/football/teams/1766.png",
+    "matched": "Austria W"
+  },
+  "daejeonhanacitizen": {
+    "teamId": 2750,
+    "logo": "https://media.api-sports.io/football/teams/2750.png",
+    "matched": "Daejeon Citizen"
+  },
+  "zhejiang": {
+    "teamId": 1442,
+    "logo": "https://media.api-sports.io/football/teams/1442.png",
+    "matched": "Zhejiang Yiteng"
+  },
+  "stokecity": {
+    "teamId": 75,
+    "logo": "https://media.api-sports.io/football/teams/75.png",
+    "matched": "Stoke City"
+  },
+  "ulsanhd": {
+    "teamId": 2767,
+    "logo": "https://media.api-sports.io/football/teams/2767.png",
+    "matched": "Ulsan Hyundai FC"
+  },
+  "alnassr": {
+    "teamId": 2939,
+    "logo": "https://media.api-sports.io/football/teams/2939.png",
+    "matched": "Al-Nassr"
+  },
+  "alettifaq": {
+    "teamId": 2934,
+    "logo": "https://media.api-sports.io/football/teams/2934.png",
+    "matched": "Al-Ettifaq"
+  },
+  "neom": {
+    "teamId": 10513,
+    "logo": "https://media.api-sports.io/football/teams/10513.png",
+    "matched": "NEOM"
+  },
+  "alula": {
+    "teamId": 26357,
+    "logo": "https://media.api-sports.io/football/teams/26357.png",
+    "matched": "Al Ula"
+  },
+  "rsberkane": {
+    "teamId": 962,
+    "logo": "https://media.api-sports.io/football/teams/962.png",
+    "matched": "Renaissance Berkane"
+  },
+  "asfar": {
+    "teamId": 231,
+    "logo": "https://media.api-sports.io/football/teams/231.png",
+    "matched": "Farense"
+  },
+  "mechelen": {
+    "teamId": 266,
+    "logo": "https://media.api-sports.io/football/teams/266.png",
+    "matched": "KV Mechelen"
+  },
+  "guadalajara": {
+    "teamId": 2278,
+    "logo": "https://media.api-sports.io/football/teams/2278.png",
+    "matched": "Guadalajara Chivas"
+  },
+  "lokomotivmoscow": {
+    "teamId": 7910,
+    "logo": "https://media.api-sports.io/football/teams/7910.png",
+    "matched": "Lokomotiv Moskva U19"
+  },
+  "genoa": {
+    "teamId": 495,
+    "logo": "https://media.api-sports.io/football/teams/495.png",
+    "matched": "Genoa"
+  },
+  "toluca": {
+    "teamId": 2281,
+    "logo": "https://media.api-sports.io/football/teams/2281.png",
+    "matched": "Toluca"
+  },
+  "santoslaguna": {
+    "teamId": 2285,
+    "logo": "https://media.api-sports.io/football/teams/2285.png",
+    "matched": "Santos Laguna"
+  },
+  "aellimassol": {
+    "teamId": 602,
+    "logo": "https://media.api-sports.io/football/teams/602.png",
+    "matched": "Apollon Limassol"
+  },
+  "america": {
+    "teamId": 125,
+    "logo": "https://media.api-sports.io/football/teams/125.png",
+    "matched": "America Mineiro"
+  },
+  "aekathens": {
+    "teamId": 575,
+    "logo": "https://media.api-sports.io/football/teams/575.png",
+    "matched": "AEK Athens FC"
+  },
+  "az": {
+    "logo": null,
+    "matched": null
+  },
+  "dynamomoscow": {
+    "teamId": 183,
+    "logo": "https://media.api-sports.io/football/teams/183.png",
+    "matched": "Dynamo Dresden"
+  },
+  "corinthians": {
+    "teamId": 131,
+    "logo": "https://media.api-sports.io/football/teams/131.png",
+    "matched": "Corinthians"
+  },
+  "sevilla": {
+    "teamId": 536,
+    "logo": "https://media.api-sports.io/football/teams/536.png",
+    "matched": "Sevilla"
+  },
+  "cremonese": {
+    "teamId": 520,
+    "logo": "https://media.api-sports.io/football/teams/520.png",
+    "matched": "Cremonese"
+  },
+  "bodglimt": {
+    "teamId": 327,
+    "logo": "https://media.api-sports.io/football/teams/327.png",
+    "matched": "Bodo/Glimt"
+  },
+  "derbycounty": {
+    "teamId": 7895,
+    "logo": "https://media.api-sports.io/football/teams/7895.png",
+    "matched": "Derby County U19"
+  },
+  "viking": {
+    "teamId": 278,
+    "logo": "https://media.api-sports.io/football/teams/278.png",
+    "matched": "Vikingur Reykjavik"
+  },
+  "millwall": {
+    "teamId": 58,
+    "logo": "https://media.api-sports.io/football/teams/58.png",
+    "matched": "Millwall"
+  },
+  "wellingtonphoenix": {
+    "teamId": 942,
+    "logo": "https://media.api-sports.io/football/teams/942.png",
+    "matched": "Wellington Phoenix"
+  },
+  "aucklandfc": {
+    "teamId": 2537,
+    "logo": "https://media.api-sports.io/football/teams/2537.png",
+    "matched": "Auckland City"
+  },
+  "peterboroughunited": {
+    "teamId": 17451,
+    "logo": "https://media.api-sports.io/football/teams/17451.png",
+    "matched": "Peterborough United U23"
+  },
+  "motherwell": {
+    "teamId": 256,
+    "logo": "https://media.api-sports.io/football/teams/256.png",
+    "matched": "Motherwell"
+  },
+  "lechiagdansk": {
+    "teamId": 343,
+    "logo": "https://media.api-sports.io/football/teams/343.png",
+    "matched": "Lechia Gdansk"
+  },
+  "wrexham": {
+    "teamId": 1837,
+    "logo": "https://media.api-sports.io/football/teams/1837.png",
+    "matched": "Wrexham"
+  },
+  "portlandtimbers": {
+    "teamId": 1617,
+    "logo": "https://media.api-sports.io/football/teams/1617.png",
+    "matched": "Portland Timbers"
+  },
+  "westernsydneywanderers": {
+    "teamId": 939,
+    "logo": "https://media.api-sports.io/football/teams/939.png",
+    "matched": "Western Sydney Wanderers"
+  },
+  "portvale": {
+    "teamId": 1351,
+    "logo": "https://media.api-sports.io/football/teams/1351.png",
+    "matched": "Port Vale"
+  },
+  "silkeborg": {
+    "teamId": 2073,
+    "logo": "https://media.api-sports.io/football/teams/2073.png",
+    "matched": "Silkeborg"
+  },
+  "newcastlejets": {
+    "teamId": 946,
+    "logo": "https://media.api-sports.io/football/teams/946.png",
+    "matched": "Newcastle Jets"
+  },
+  "braintreetown": {
+    "teamId": 1831,
+    "logo": "https://media.api-sports.io/football/teams/1831.png",
+    "matched": "Braintree"
+  },
+  "nacional": {
+    "teamId": 225,
+    "logo": "https://media.api-sports.io/football/teams/225.png",
+    "matched": "Nacional"
+  },
+  "slovanbratislava": {
+    "teamId": 656,
+    "logo": "https://media.api-sports.io/football/teams/656.png",
+    "matched": "Slovan Bratislava"
+  },
+  "saprissa": {
+    "teamId": 816,
+    "logo": "https://media.api-sports.io/football/teams/816.png",
+    "matched": "Deportivo Saprissa"
+  },
+  "parinizhnynovgorod": {
+    "teamId": 2011,
+    "logo": "https://media.api-sports.io/football/teams/2011.png",
+    "matched": "Nizhny Novgorod"
+  },
+  "ironikiryatshmona": {
+    "teamId": 4510,
+    "logo": "https://media.api-sports.io/football/teams/4510.png",
+    "matched": "Ironi Kiryat Shmona"
+  },
+  "juarez": {
+    "teamId": 2298,
+    "logo": "https://media.api-sports.io/football/teams/2298.png",
+    "matched": "FC Juarez"
+  },
+  "leon": {
+    "teamId": 725,
+    "logo": "https://media.api-sports.io/football/teams/725.png",
+    "matched": "Cultural Leonesa"
+  },
+  "mazatlan": {
+    "teamId": 14002,
+    "logo": "https://media.api-sports.io/football/teams/14002.png",
+    "matched": "Mazatlán"
+  },
+  "marathon": {
+    "teamId": 1050,
+    "logo": "https://media.api-sports.io/football/teams/1050.png",
+    "matched": "CD Marathon"
+  },
+  "puertocabello": {
+    "teamId": 2827,
+    "logo": "https://media.api-sports.io/football/teams/2827.png",
+    "matched": "Puerto Cabello"
+  },
+  "plazaamador": {
+    "teamId": 2883,
+    "logo": "https://media.api-sports.io/football/teams/2883.png",
+    "matched": "Plaza Amador"
+  },
+  "universidadcatolica": {
+    "teamId": 1157,
+    "logo": "https://media.api-sports.io/football/teams/1157.png",
+    "matched": "Universidad Catolica"
+  },
+  "universidaddeconcepcion": {
+    "teamId": 2324,
+    "logo": "https://media.api-sports.io/football/teams/2324.png",
+    "matched": "Universidad de Concepcion"
+  },
+  "cobresal": {
+    "teamId": 2331,
+    "logo": "https://media.api-sports.io/football/teams/2331.png",
+    "matched": "Cobresal"
+  },
+  "alfayha": {
+    "teamId": 2944,
+    "logo": "https://media.api-sports.io/football/teams/2944.png",
+    "matched": "Al-Fayha"
+  },
+  "turantovuz": {
+    "teamId": 5499,
+    "logo": "https://media.api-sports.io/football/teams/5499.png",
+    "matched": "Turan"
+  },
+  "deportivolaguaira": {
+    "teamId": 2813,
+    "logo": "https://media.api-sports.io/football/teams/2813.png",
+    "matched": "Deportivo La Guaira"
+  },
+  "cerroporteno": {
+    "teamId": 1176,
+    "logo": "https://media.api-sports.io/football/teams/1176.png",
+    "matched": "Cerro Porteno"
+  },
+  "atlantaunitedfc": {
+    "teamId": 1608,
+    "logo": "https://media.api-sports.io/football/teams/1608.png",
+    "matched": "Atlanta United FC"
+  },
+  "sanlorenzo": {
+    "teamId": 460,
+    "logo": "https://media.api-sports.io/football/teams/460.png",
+    "matched": "San Lorenzo"
+  },
+  "lanus": {
+    "teamId": 446,
+    "logo": "https://media.api-sports.io/football/teams/446.png",
+    "matched": "Lanus"
+  },
+  "vancouverwhitecapsfc": {
+    "teamId": 1603,
+    "logo": "https://media.api-sports.io/football/teams/1603.png",
+    "matched": "Vancouver Whitecaps"
+  },
+  "saopaulo": {
+    "teamId": 126,
+    "logo": "https://media.api-sports.io/football/teams/126.png",
+    "matched": "Sao Paulo"
+  },
+  "independienterivadavia": {
+    "teamId": 22938,
+    "logo": "https://media.api-sports.io/football/teams/22938.png",
+    "matched": "Independiente Riva. Res."
+  },
+  "olimpia": {
+    "teamId": 1051,
+    "logo": "https://media.api-sports.io/football/teams/1051.png",
+    "matched": "CD Olimpia"
+  },
+  "portsmouth": {
+    "teamId": 1355,
+    "logo": "https://media.api-sports.io/football/teams/1355.png",
+    "matched": "Portsmouth"
+  },
+  "redbullbragantino": {
+    "teamId": 22211,
+    "logo": "https://media.api-sports.io/football/teams/22211.png",
+    "matched": "RB Bragantino B"
+  },
+  "talleres": {
+    "teamId": 456,
+    "logo": "https://media.api-sports.io/football/teams/456.png",
+    "matched": "Talleres Cordoba"
+  },
+  "alrayyan": {
+    "teamId": 2897,
+    "logo": "https://media.api-sports.io/football/teams/2897.png",
+    "matched": "Al-Rayyan SC"
+  },
+  "alsadd": {
+    "teamId": 2895,
+    "logo": "https://media.api-sports.io/football/teams/2895.png",
+    "matched": "Al Sadd"
+  },
+  "alarabi": {
+    "teamId": 2905,
+    "logo": "https://media.api-sports.io/football/teams/2905.png",
+    "matched": "Al-Arabi SC"
+  },
+  "algharafa": {
+    "teamId": 2903,
+    "logo": "https://media.api-sports.io/football/teams/2903.png",
+    "matched": "Al-Gharafa"
+  },
+  "culturalleonesa": {
+    "teamId": 725,
+    "logo": "https://media.api-sports.io/football/teams/725.png",
+    "matched": "Cultural Leonesa"
+  },
+  "alshamal": {
+    "teamId": 2916,
+    "logo": "https://media.api-sports.io/football/teams/2916.png",
+    "matched": "Al Shamal"
+  },
+  "mamelodisundowns": {
+    "teamId": 2699,
+    "logo": "https://media.api-sports.io/football/teams/2699.png",
+    "matched": "Mamelodi Sundowns"
+  },
+  "polokwanecity": {
+    "teamId": 2693,
+    "logo": "https://media.api-sports.io/football/teams/2693.png",
+    "matched": "Polokwane City"
+  },
+  "orlandopirates": {
+    "teamId": 2700,
+    "logo": "https://media.api-sports.io/football/teams/2700.png",
+    "matched": "Orlando Pirates"
+  },
+  "tondela": {
+    "teamId": 218,
+    "logo": "https://media.api-sports.io/football/teams/218.png",
+    "matched": "Tondela"
+  },
+  "molde": {
+    "teamId": 329,
+    "logo": "https://media.api-sports.io/football/teams/329.png",
+    "matched": "Molde"
+  },
+  "hannover96": {
+    "teamId": 166,
+    "logo": "https://media.api-sports.io/football/teams/166.png",
+    "matched": "Hannover 96"
+  },
+  "siwelele": {
+    "teamId": 26299,
+    "logo": "https://media.api-sports.io/football/teams/26299.png",
+    "matched": "Siwelele"
+  },
+  "kaizerchiefs": {
+    "teamId": 2691,
+    "logo": "https://media.api-sports.io/football/teams/2691.png",
+    "matched": "Kaizer Chiefs"
+  },
+  "hibernian": {
+    "teamId": 249,
+    "logo": "https://media.api-sports.io/football/teams/249.png",
+    "matched": "Hibernian"
+  },
+  "charltonathletic": {
+    "teamId": 15402,
+    "logo": "https://media.api-sports.io/football/teams/15402.png",
+    "matched": "Charlton Athletic W"
+  },
+  "ipswichtown": {
+    "teamId": 15422,
+    "logo": "https://media.api-sports.io/football/teams/15422.png",
+    "matched": "Ipswich Town W"
+  },
+  "lorient": {
+    "teamId": 97,
+    "logo": "https://media.api-sports.io/football/teams/97.png",
+    "matched": "Lorient"
+  },
+  "samsunspor": {
+    "teamId": 3603,
+    "logo": "https://media.api-sports.io/football/teams/3603.png",
+    "matched": "Samsunspor"
+  },
+  "valencia": {
+    "teamId": 532,
+    "logo": "https://media.api-sports.io/football/teams/532.png",
+    "matched": "Valencia"
+  },
+  "pisa": {
+    "teamId": 801,
+    "logo": "https://media.api-sports.io/football/teams/801.png",
+    "matched": "Pisa"
+  },
+  "fortunadusseldorf": {
+    "teamId": 158,
+    "logo": "https://media.api-sports.io/football/teams/158.png",
+    "matched": "Fortuna Düsseldorf"
+  },
+  "udinese": {
+    "teamId": 494,
+    "logo": "https://media.api-sports.io/football/teams/494.png",
+    "matched": "Udinese"
+  },
+  "holsteinkiel": {
+    "teamId": 191,
+    "logo": "https://media.api-sports.io/football/teams/191.png",
+    "matched": "Holstein Kiel"
+  },
+  "aik": {
+    "teamId": 377,
+    "logo": "https://media.api-sports.io/football/teams/377.png",
+    "matched": "AIK Stockholm"
+  },
+  "mjallbyaif": {
+    "teamId": 2240,
+    "logo": "https://media.api-sports.io/football/teams/2240.png",
+    "matched": "Mjallby AIF"
+  },
+  "malmoff": {
+    "teamId": 375,
+    "logo": "https://media.api-sports.io/football/teams/375.png",
+    "matched": "Malmo FF"
+  },
+  "clubafricain": {
+    "teamId": 988,
+    "logo": "https://media.api-sports.io/football/teams/988.png",
+    "matched": "Club Africain"
+  },
+  "kasmpasa": {
+    "teamId": 1004,
+    "logo": "https://media.api-sports.io/football/teams/1004.png",
+    "matched": "Kasımpaşa"
+  },
+  "servette": {
+    "teamId": 2184,
+    "logo": "https://media.api-sports.io/football/teams/2184.png",
+    "matched": "Servette FC"
+  },
+  "dynamomakhachkala": {
+    "teamId": 21853,
+    "logo": "https://media.api-sports.io/football/teams/21853.png",
+    "matched": "Dynamo Makhachkala II"
+  },
+  "unionberlin": {
+    "teamId": 182,
+    "logo": "https://media.api-sports.io/football/teams/182.png",
+    "matched": "Union Berlin"
+  },
+  "cssfaxien": {
+    "teamId": 983,
+    "logo": "https://media.api-sports.io/football/teams/983.png",
+    "matched": "CS Sfaxien"
+  },
+  "etoiledusahel": {
+    "teamId": 8077,
+    "logo": "https://media.api-sports.io/football/teams/8077.png",
+    "matched": "Étoile du Congo"
+  },
+  "ifknorrkoping": {
+    "teamId": 378,
+    "logo": "https://media.api-sports.io/football/teams/378.png",
+    "matched": "IFK Norrkoping"
+  },
+  "usmonastir": {
+    "teamId": 992,
+    "logo": "https://media.api-sports.io/football/teams/992.png",
+    "matched": "US Monastirienne"
+  },
+  "monterrey": {
+    "teamId": 2282,
+    "logo": "https://media.api-sports.io/football/teams/2282.png",
+    "matched": "Monterrey"
+  },
+  "fluminense": {
+    "teamId": 124,
+    "logo": "https://media.api-sports.io/football/teams/124.png",
+    "matched": "Fluminense"
+  },
+  "uanl": {
+    "teamId": 2279,
+    "logo": "https://media.api-sports.io/football/teams/2279.png",
+    "matched": "Tigres UANL"
+  },
+  "estudiantes": {
+    "teamId": 450,
+    "logo": "https://media.api-sports.io/football/teams/450.png",
+    "matched": "Estudiantes L.P."
+  },
+  "realsaltlake": {
+    "teamId": 1606,
+    "logo": "https://media.api-sports.io/football/teams/1606.png",
+    "matched": "Real Salt Lake"
+  },
+  "newenglandrevolution": {
+    "teamId": 1609,
+    "logo": "https://media.api-sports.io/football/teams/1609.png",
+    "matched": "New England Revolution"
+  },
+  "fccincinnati": {
+    "teamId": 2242,
+    "logo": "https://media.api-sports.io/football/teams/2242.png",
+    "matched": "FC Cincinnati"
+  },
+  "charlottefc": {
+    "teamId": 3991,
+    "logo": "https://media.api-sports.io/football/teams/3991.png",
+    "matched": "Charlotte Independence"
+  },
+  "seattlesoundersfc": {
+    "teamId": 1595,
+    "logo": "https://media.api-sports.io/football/teams/1595.png",
+    "matched": "Seattle Sounders"
+  },
+  "toulouse": {
+    "teamId": 96,
+    "logo": "https://media.api-sports.io/football/teams/96.png",
+    "matched": "Toulouse"
+  },
+  "navbahornamangan": {
+    "teamId": 4216,
+    "logo": "https://media.api-sports.io/football/teams/4216.png",
+    "matched": "Navbahor"
+  },
+  "neftchifergana": {
+    "teamId": 2270,
+    "logo": "https://media.api-sports.io/football/teams/2270.png",
+    "matched": "Neftchi Baku"
+  },
+  "baniyas": {
+    "teamId": 2877,
+    "logo": "https://media.api-sports.io/football/teams/2877.png",
+    "matched": "Baniyas SC"
+  },
+  "nasaf": {
+    "teamId": 4215,
+    "logo": "https://media.api-sports.io/football/teams/4215.png",
+    "matched": "Nasaf"
+  },
+  "dinamosamarqand": {
+    "teamId": 4224,
+    "logo": "https://media.api-sports.io/football/teams/4224.png",
+    "matched": "Dinamo Samarqand"
+  },
+  "bukhara": {
+    "teamId": 21161,
+    "logo": "https://media.api-sports.io/football/teams/21161.png",
+    "matched": "Nurafshon-Bukhara"
+  },
+  "surkhontermiz": {
+    "teamId": 4225,
+    "logo": "https://media.api-sports.io/football/teams/4225.png",
+    "matched": "Surkhon"
+  },
+  "agmk": {
+    "logo": null,
+    "matched": null
+  }
+}

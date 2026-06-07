@@ -1,0 +1,12 @@
+{
+  "id": "USA-MIA",
+  "name": "Hard Rock Stadium",
+  "city": "Miami",
+  "country": "USA",
+  "capacity": 65326,
+  "surface": "natural_grass",
+  "altitude_m": 2,
+  "avg_temp_c": 30,
+  "roof_closed": false,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Hard_Rock_Stadium_for_Super_Bowl_LIV_%2849606710103%29.jpg/330px-Hard_Rock_Stadium_for_Super_Bowl_LIV_%2849606710103%29.jpg"
+}
