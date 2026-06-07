@@ -1,4 +1,6 @@
-const BASE = '/api';
+// Local dev → '/api' (Vite proxies to :4000). Hosted (Cloudflare Pages) →
+// set VITE_API_BASE to the Render backend URL at build time.
+const BASE = (import.meta.env.VITE_API_BASE || '') + '/api';
 
 async function req(path, opts = {}) {
   const res = await fetch(`${BASE}${path}`, {
