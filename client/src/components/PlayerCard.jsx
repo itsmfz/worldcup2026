@@ -20,6 +20,14 @@ export default function PlayerCard({ player, onEdit, onDelete }) {
   const riskColor = risk < 20 ? 'var(--accent)' : risk < 50 ? '#e0a82e' : '#e0533e';
   const fc = player.ea_fc && player.ea_fc.overall != null ? player.ea_fc : null;
 
+  // Prefer enriched API-Football values (same fields the Monte Carlo engine
+  // resolves) over the seed-time estimates. `real_stats.matched` mirrors the
+  // engine's usability guard, so we only trust it when that flag is set —
+  // otherwise the top-level estimate (e.g. form 70) is the honest number.
+  const real = player.real_stats?.matched ? player.real_stats : null;
+  const form = typeof real?.form_score === 'number' ? real.form_score : (player.form_score || 0);
+  const goalsP90 = typeof real?.goals_per_90 === 'number' ? real.goals_per_90 : (player.goals_per_90 || 0);
+
   return (
     <div className="card card-hover">
       <div className="flex items-center gap-3">
@@ -39,9 +47,12 @@ export default function PlayerCard({ player, onEdit, onDelete }) {
             {player.club || 'Unattached'} · age {player.age || '?'}
           </div>
           <div className="flex gap-4 mt-2">
-            <Stat value={player.rating || 0} label="Rating" />
-            <Stat value={Number(player.goals_per_90 || 0).toFixed(2)} label="Goals / match" title="Goals per 90 minutes" />
-            <Stat value={player.form_score || 0} label="Form" />
+            <Stat value={player.rating || 0} label="Rating"
+              title={real && real.avg_rating
+                ? `Ability estimate (engine value). Real 2022-25 avg match rating: ${Number(real.avg_rating).toFixed(2)}/10`
+                : 'Ability estimate from caps + international goals'} />
+            <Stat value={Number(goalsP90).toFixed(2)} label="Goals / match" title="Goals per 90 minutes" />
+            <Stat value={form} label="Form" title={real ? 'Recent form from API-Football (2022-25 avg match rating)' : 'Estimated — no enriched data for this player'} />
             {player.real_stats?.matched && <Stat value="✓" label="2022-25 data" title="Enriched from API-Football" />}
           </div>
         </div>
