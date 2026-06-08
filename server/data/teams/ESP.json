@@ -146,7 +146,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:11:43.825Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/530.png"
+      "club_logo": "https://media.api-sports.io/football/teams/530.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 31,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Iraq",
+            "min": 31,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_200786",
@@ -217,7 +237,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:50.277Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/168.png"
+      "club_logo": "https://media.api-sports.io/football/teams/168.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Iraq",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_167817",
@@ -291,7 +331,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:04.068Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/529.png"
+      "club_logo": "https://media.api-sports.io/football/teams/529.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Iraq",
+            "min": 45,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_660736",
@@ -438,7 +498,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:20.291Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/42.png"
+      "club_logo": "https://media.api-sports.io/football/teams/42.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 22,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Iraq",
+            "min": 22,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392578_460116",
@@ -512,7 +592,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:04.069Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/529.png"
+      "club_logo": "https://media.api-sports.io/football/teams/529.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 1,
+        "avg_rating": 7.9,
+        "form_score": 99,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Iraq",
+            "min": 45,
+            "rating": 7.9,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_614079",
@@ -660,7 +760,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:04.069Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/529.png"
+      "club_logo": "https://media.api-sports.io/football/teams/529.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 59,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Iraq",
+            "min": 59,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392578_246595",
@@ -733,7 +853,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:04.070Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/529.png"
+      "club_logo": "https://media.api-sports.io/football/teams/529.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Iraq",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392578_735224",
@@ -805,7 +945,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:11:14.034Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/52.png"
+      "club_logo": "https://media.api-sports.io/football/teams/52.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Iraq",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_780099",
@@ -832,7 +992,7 @@
       "pressure_rating": 80,
       "h2h_vs_top10": 81,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 47519,
       "ea_fc": {
         "overall": 83,
         "is_gk": false,
@@ -875,7 +1035,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:11:19.638Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4899.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4899.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 73,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Iraq",
+            "min": 73,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779743392577_755458",
@@ -948,7 +1128,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:04.068Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/529.png"
+      "club_logo": "https://media.api-sports.io/football/teams/529.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Iraq",
+            "min": 45,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_183626",
@@ -1020,7 +1220,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:11:35.799Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/531.png"
+      "club_logo": "https://media.api-sports.io/football/teams/531.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Iraq",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_789047",
@@ -1093,7 +1313,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:11:43.825Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/530.png"
+      "club_logo": "https://media.api-sports.io/football/teams/530.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 68,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Iraq",
+            "min": 68,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779743392577_979722",
@@ -1867,7 +2107,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:19:40.005Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/538.png"
+      "club_logo": "https://media.api-sports.io/football/teams/538.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Iraq",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

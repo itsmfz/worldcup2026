@@ -224,7 +224,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:11.401Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/165.png"
+      "club_logo": "https://media.api-sports.io/football/teams/165.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 29,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 29,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054385_6644",
@@ -297,7 +317,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:56:54.777Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/157.png"
+      "club_logo": "https://media.api-sports.io/football/teams/157.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 180,
+        "goals": 0,
+        "avg_rating": 7.1,
+        "form_score": 70,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 90,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 90,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054387_228907",
@@ -371,7 +418,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:56:54.777Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/157.png"
+      "club_logo": "https://media.api-sports.io/football/teams/157.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 170,
+        "goals": 0,
+        "avg_rating": 7.688,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 80,
+            "rating": 7,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 90,
+            "rating": 8.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054385_617982",
@@ -445,7 +519,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:56:54.777Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/157.png"
+      "club_logo": "https://media.api-sports.io/football/teams/157.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 151,
+        "goals": 0,
+        "avg_rating": 7.856,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 61,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 90,
+            "rating": 8.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054387_963998",
@@ -519,7 +620,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:33.887Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/42.png"
+      "club_logo": "https://media.api-sports.io/football/teams/42.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 61,
+        "goals": 1,
+        "avg_rating": 8,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 61,
+            "rating": 8,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054385_521158",
@@ -593,7 +714,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:56:54.777Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/157.png"
+      "club_logo": "https://media.api-sports.io/football/teams/157.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 10,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 10,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054387_994051",
@@ -667,7 +808,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:02:40.541Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/172.png"
+      "club_logo": "https://media.api-sports.io/football/teams/172.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 18,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 18,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054385_485498",
@@ -741,7 +902,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:56:54.777Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/157.png"
+      "club_logo": "https://media.api-sports.io/football/teams/157.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 170,
+        "goals": 1,
+        "avg_rating": 6.624,
+        "form_score": 46,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 80,
+            "rating": 6.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 90,
+            "rating": 7,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054387_608177",
@@ -768,7 +956,7 @@
       "pressure_rating": 80,
       "h2h_vs_top10": 81,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 158054,
       "ea_fc": {
         "overall": 69,
         "is_gk": false,
@@ -811,7 +999,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:02:16.075Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7199.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7199.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 17,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 17,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054385_880732",
@@ -884,7 +1092,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:17.205Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/167.png"
+      "club_logo": "https://media.api-sports.io/football/teams/167.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 180,
+        "goals": 0,
+        "avg_rating": 6.45,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 90,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 90,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054386_857917",
@@ -1030,7 +1265,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:11.401Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/165.png"
+      "club_logo": "https://media.api-sports.io/football/teams/165.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 39,
+        "goals": 0,
+        "avg_rating": 6.497,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 10,
+            "rating": 6.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 29,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054385_942442",
@@ -1104,7 +1366,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:11.401Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/165.png"
+      "club_logo": "https://media.api-sports.io/football/teams/165.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 180,
+        "goals": 0,
+        "avg_rating": 7.65,
+        "form_score": 98,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 90,
+            "rating": 8,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 90,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054387_45943",
@@ -1178,7 +1467,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:02:40.541Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/172.png"
+      "club_logo": "https://media.api-sports.io/football/teams/172.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 10,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 10,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054386_64141",
@@ -1251,7 +1560,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:08.574Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/40.png"
+      "club_logo": "https://media.api-sports.io/football/teams/40.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 153,
+        "goals": 1,
+        "avg_rating": 7.254,
+        "form_score": 78,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 80,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 73,
+            "rating": 8.3,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054385_75395",
@@ -1324,7 +1660,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:44.374Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/169.png"
+      "club_logo": "https://media.api-sports.io/football/teams/169.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 151,
+        "goals": 0,
+        "avg_rating": 6.958,
+        "form_score": 63,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 61,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 90,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054385_317572",
@@ -1396,7 +1759,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:19.705Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/645.png"
+      "club_logo": "https://media.api-sports.io/football/teams/645.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 89,
+        "goals": 1,
+        "avg_rating": 7.224,
+        "form_score": 76,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 72,
+            "rating": 7.3,
+            "goals": 1
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 17,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054387_429167",
@@ -1470,7 +1860,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:35.896Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/164.png"
+      "club_logo": "https://media.api-sports.io/football/teams/164.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 21,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 10,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 11,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054385_566578",
@@ -1617,7 +2034,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:29.147Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/173.png"
+      "club_logo": "https://media.api-sports.io/football/teams/173.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 29,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 29,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054387_252386",
@@ -1691,7 +2128,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:11.401Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/165.png"
+      "club_logo": "https://media.api-sports.io/football/teams/165.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 164,
+        "goals": 0,
+        "avg_rating": 6.959,
+        "form_score": 63,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 80,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 84,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054385_471765",
@@ -1830,7 +2294,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:56:54.778Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/157.png"
+      "club_logo": "https://media.api-sports.io/football/teams/157.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 73,
+        "goals": 0,
+        "avg_rating": 8.5,
+        "form_score": 99,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 73,
+            "rating": 8.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054387_558172",
@@ -1904,7 +2388,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:02:40.541Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/172.png"
+      "club_logo": "https://media.api-sports.io/football/teams/172.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 90,
+        "goals": 2,
+        "avg_rating": 8.233,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "USA",
+            "min": 29,
+            "rating": 6.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Finland",
+            "min": 61,
+            "rating": 9.2,
+            "goals": 2
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.219Z",
+        "trusted": true
+      }
     }
   ],
   "meta": {

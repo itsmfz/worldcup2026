@@ -77,7 +77,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:10.602Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/541.png"
+      "club_logo": "https://media.api-sports.io/football/teams/541.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 184,
+        "goals": 0,
+        "avg_rating": 7.047,
+        "form_score": 67,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 94,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 90,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701811_119025",
@@ -223,7 +250,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:44.374Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/169.png"
+      "club_logo": "https://media.api-sports.io/football/teams/169.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 7.7,
+        "form_score": 99,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 90,
+            "rating": 7.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701812_251362",
@@ -297,7 +344,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:14.785Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/569.png"
+      "club_logo": "https://media.api-sports.io/football/teams/569.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 116,
+        "goals": 0,
+        "avg_rating": 7.086,
+        "form_score": 69,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 94,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 22,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701812_537274",
@@ -369,7 +443,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:02:00.147Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/51.png"
+      "club_logo": "https://media.api-sports.io/football/teams/51.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 89,
+        "goals": 0,
+        "avg_rating": 6.853,
+        "form_score": 58,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 21,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 68,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701812_155950",
@@ -442,7 +543,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:15:48.072Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/547.png"
+      "club_logo": "https://media.api-sports.io/football/teams/547.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 31,
+        "goals": 0,
+        "avg_rating": 6.758,
+        "form_score": 53,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 20,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 11,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701812_65323",
@@ -514,7 +642,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:06:55.706Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/492.png"
+      "club_logo": "https://media.api-sports.io/football/teams/492.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 147,
+        "goals": 1,
+        "avg_rating": 7.969,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 80,
+            "rating": 9.2,
+            "goals": 1
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 67,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701813_762645",
@@ -588,7 +743,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:37.550Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/66.png"
+      "club_logo": "https://media.api-sports.io/football/teams/66.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 164,
+        "goals": 1,
+        "avg_rating": 8.065,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 74,
+            "rating": 7.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 90,
+            "rating": 8.2,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701813_889655",
@@ -661,7 +843,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:06:55.706Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/492.png"
+      "club_logo": "https://media.api-sports.io/football/teams/492.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 45,
+        "goals": 1,
+        "avg_rating": 6.64,
+        "form_score": 47,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 28,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 17,
+            "rating": 7.2,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701813_52725",
@@ -735,7 +944,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:33.886Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/42.png"
+      "club_logo": "https://media.api-sports.io/football/teams/42.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 74,
+        "goals": 1,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 74,
+            "rating": 7.2,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701813_346322",
@@ -809,7 +1038,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:28.133Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 147,
+        "goals": 0,
+        "avg_rating": 8.61,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 74,
+            "rating": 10,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 73,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701811_215186",
@@ -1023,7 +1279,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:02.504Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/211.png"
+      "club_logo": "https://media.api-sports.io/football/teams/211.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 20,
+        "goals": 1,
+        "avg_rating": 8.5,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 20,
+            "rating": 8.5,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701811_512839",
@@ -1096,7 +1372,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:07.398Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/79.png"
+      "club_logo": "https://media.api-sports.io/football/teams/79.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 103,
+        "goals": 0,
+        "avg_rating": 6.622,
+        "form_score": 46,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 80,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 23,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701812_834175",
@@ -1169,7 +1472,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:25.395Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/489.png"
+      "club_logo": "https://media.api-sports.io/football/teams/489.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 23,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 23,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701813_829534",
@@ -1243,7 +1566,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:22.464Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/499.png"
+      "club_logo": "https://media.api-sports.io/football/teams/499.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 139,
+        "goals": 1,
+        "avg_rating": 7.292,
+        "form_score": 80,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 66,
+            "rating": 8.5,
+            "goals": 1
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 73,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701812_868603",
@@ -1317,7 +1667,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:14.785Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/569.png"
+      "club_logo": "https://media.api-sports.io/football/teams/569.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 23,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 23,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701813_860032",
@@ -1389,7 +1759,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:03:30.329Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/95.png"
+      "club_logo": "https://media.api-sports.io/football/teams/95.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 14,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 14,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701813_296491",
@@ -1463,7 +1853,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:14.785Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/569.png"
+      "club_logo": "https://media.api-sports.io/football/teams/569.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 50,
+        "goals": 0,
+        "avg_rating": 6.732,
+        "form_score": 52,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 28,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 22,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701811_457158",
@@ -1537,7 +1954,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:06:47.323Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/36.png"
+      "club_logo": "https://media.api-sports.io/football/teams/36.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 73,
+        "goals": 0,
+        "avg_rating": 7.6,
+        "form_score": 95,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 73,
+            "rating": 7.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701813_814582",
@@ -1611,7 +2048,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:25.395Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/489.png"
+      "club_logo": "https://media.api-sports.io/football/teams/489.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 67,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 67,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701813_876259",
@@ -1685,7 +2142,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:07:04.050Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/257.png"
+      "club_logo": "https://media.api-sports.io/football/teams/257.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 93,
+        "goals": 1,
+        "avg_rating": 6.411,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 14,
+            "rating": 7.6,
+            "goals": 1
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 79,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701813_422654",
@@ -1758,7 +2242,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:37.550Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/66.png"
+      "club_logo": "https://media.api-sports.io/football/teams/66.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 133,
+        "goals": 0,
+        "avg_rating": 7.452,
+        "form_score": 88,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 66,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 67,
+            "rating": 7.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701812_954558",
@@ -1830,7 +2341,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:07.398Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/79.png"
+      "club_logo": "https://media.api-sports.io/football/teams/79.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 162,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 94,
+            "rating": 7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 68,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701813_916207",
@@ -1902,7 +2440,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:07.399Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/79.png"
+      "club_logo": "https://media.api-sports.io/football/teams/79.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 37,
+        "goals": 0,
+        "avg_rating": 6.97,
+        "form_score": 64,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Tunisia",
+            "min": 20,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Croatia",
+            "min": 17,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.205Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

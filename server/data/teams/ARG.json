@@ -76,7 +76,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:45.861Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/530.png"
+      "club_logo": "https://media.api-sports.io/football/teams/530.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 81,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 81,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407049906_24923",
@@ -223,7 +243,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:05:45.846Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/80.png"
+      "club_logo": "https://media.api-sports.io/football/teams/80.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407049906_170808",
@@ -441,7 +481,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:00.274Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/33.png"
+      "club_logo": "https://media.api-sports.io/football/teams/33.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 63,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 63,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407049906_153403",
@@ -513,7 +573,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:10:29.155Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/9568.png"
+      "club_logo": "https://media.api-sports.io/football/teams/9568.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 50,
+        "goals": 0,
+        "avg_rating": 7.9,
+        "form_score": 99,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 50,
+            "rating": 7.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407049907_571480",
@@ -585,7 +665,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:03:30.328Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/95.png"
+      "club_logo": "https://media.api-sports.io/football/teams/95.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407049907_920215",
@@ -804,7 +904,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:05.560Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/543.png"
+      "club_logo": "https://media.api-sports.io/football/teams/543.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 63,
+        "goals": 0,
+        "avg_rating": 7.9,
+        "form_score": 99,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 63,
+            "rating": 7.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407049906_277901",
@@ -903,7 +1023,7 @@
       "pressure_rating": 85,
       "h2h_vs_top10": 85,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 30776,
       "ea_fc": {
         "overall": 84,
         "is_gk": false,
@@ -946,7 +1066,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:03:04.878Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4899.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4899.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 32,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 32,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407049907_355131",
@@ -1020,7 +1160,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:10:36.663Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/168.png"
+      "club_logo": "https://media.api-sports.io/football/teams/168.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 81,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 81,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407049907_78962",
@@ -1162,7 +1322,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:45.862Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/530.png"
+      "club_logo": "https://media.api-sports.io/football/teams/530.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 63,
+        "goals": 0,
+        "avg_rating": 7.9,
+        "form_score": 99,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 63,
+            "rating": 7.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407049907_768026",
@@ -1235,7 +1415,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:45.862Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/530.png"
+      "club_logo": "https://media.api-sports.io/football/teams/530.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 82,
+        "goals": 1,
+        "avg_rating": 9,
+        "form_score": 99,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 82,
+            "rating": 9,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407049907_526333",
@@ -1381,7 +1581,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:02.503Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/211.png"
+      "club_logo": "https://media.api-sports.io/football/teams/211.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 86,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 86,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407049906_250160",
@@ -1455,7 +1675,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:08.574Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/40.png"
+      "club_logo": "https://media.api-sports.io/football/teams/40.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 32,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 32,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407049907_455951",
@@ -1526,7 +1766,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:00:47.870Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/121.png"
+      "club_logo": "https://media.api-sports.io/football/teams/121.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 32,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 32,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407049907_129033",
@@ -1553,7 +1813,7 @@
       "pressure_rating": 87,
       "h2h_vs_top10": 87,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 217,
       "ea_fc": {
         "overall": 89,
         "is_gk": false,
@@ -1596,7 +1856,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:01:13.076Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7533.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7533.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 63,
+        "goals": 1,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 63,
+            "rating": 7.3,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407049906_219391",
@@ -1743,7 +2023,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:03:13.315Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/49.png"
+      "club_logo": "https://media.api-sports.io/football/teams/49.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 32,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 32,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407049906_711194",
@@ -1815,7 +2115,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:10:12.929Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/81.png"
+      "club_logo": "https://media.api-sports.io/football/teams/81.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 50,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Honduras",
+            "min": 50,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.186Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407049906_564561",

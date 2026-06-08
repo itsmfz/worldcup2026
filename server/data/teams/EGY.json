@@ -31,7 +31,7 @@
       "pressure_rating": 75,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 16797,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -71,7 +71,27 @@
         "matched": false,
         "enriched_at": "2026-05-21T23:59:40.452Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1029.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1029.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-05-28",
+        "log": [
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779351905057_88115",
@@ -98,7 +118,7 @@
       "pressure_rating": 66,
       "h2h_vs_top10": 64,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 16804,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -138,7 +158,34 @@
         "matched": false,
         "enriched_at": "2026-05-21T23:59:40.452Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1029.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1029.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 176,
+        "goals": 0,
+        "avg_rating": 7.048,
+        "form_score": 67,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 89,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 87,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779351905057_209111",
@@ -165,7 +212,7 @@
       "pressure_rating": 70,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 2654,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -205,7 +252,34 @@
         "matched": false,
         "enriched_at": "2026-05-21T23:59:40.452Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1029.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1029.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 160,
+        "goals": 0,
+        "avg_rating": 7.044,
+        "form_score": 67,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 75,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 85,
+            "rating": 7.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779351905057_528343",
@@ -276,7 +350,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:12:58.689Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1040.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1040.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 8,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-05-28",
+        "log": [
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 8,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779351905057_503334",
@@ -345,7 +439,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:13:57.440Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2865.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2865.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-05-28",
+        "log": [
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779351905057_660102",
@@ -414,7 +528,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:47.508Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/84.png"
+      "club_logo": "https://media.api-sports.io/football/teams/84.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 89,
+        "goals": 0,
+        "avg_rating": 6.702,
+        "form_score": 50,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 44,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779351905057_609958",
@@ -508,7 +649,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 17269,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -548,7 +689,34 @@
         "matched": false,
         "enriched_at": "2026-05-21T23:59:40.452Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1029.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1029.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 48,
+        "goals": 0,
+        "avg_rating": 6.813,
+        "form_score": 56,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 14,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 34,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779351905058_260228",
@@ -575,7 +743,7 @@
       "pressure_rating": 78,
       "h2h_vs_top10": 79,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 550547,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -592,7 +760,27 @@
       "shirt_number": 9,
       "caps": 1,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/529.png"
+      "club_logo": "https://media.api-sports.io/football/teams/529.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 9,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-28",
+        "log": [
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 9,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779351905057_10429",
@@ -666,7 +854,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:08.574Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/40.png"
+      "club_logo": "https://media.api-sports.io/football/teams/40.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 44,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 44,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780464500394_412358",
@@ -693,7 +901,7 @@
       "pressure_rating": 64,
       "h2h_vs_top10": 63,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 395075,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -710,7 +918,34 @@
       "shirt_number": 11,
       "caps": 1,
       "international_goals": 1,
-      "club_logo": "https://media.api-sports.io/football/teams/1036.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1036.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 132,
+        "goals": 2,
+        "avg_rating": 7.255,
+        "form_score": 78,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 76,
+            "rating": 7,
+            "goals": 1
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 56,
+            "rating": 7.6,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779351905057_767245",
@@ -784,7 +1019,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:14:05.493Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/718.png"
+      "club_logo": "https://media.api-sports.io/football/teams/718.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 97,
+        "goals": 0,
+        "avg_rating": 6.622,
+        "form_score": 46,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 52,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673492_144620",
@@ -811,7 +1073,7 @@
       "pressure_rating": 69,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 2649,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -828,7 +1090,27 @@
       "shirt_number": 13,
       "caps": 38,
       "international_goals": 1,
-      "club_logo": "https://media.api-sports.io/football/teams/1040.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1040.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 75,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 75,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779351905057_191493",
@@ -899,7 +1181,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:08:38.896Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2900.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2900.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 89,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 89,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779351905057_401975",
@@ -970,7 +1272,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:05:03.415Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1036.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1036.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 104,
+        "goals": 0,
+        "avg_rating": 6.846,
+        "form_score": 57,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 14,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 90,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779351905057_616393",
@@ -1111,7 +1440,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:05:03.415Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1036.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1036.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 164,
+        "goals": 0,
+        "avg_rating": 7.063,
+        "form_score": 68,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 75,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 89,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779351905057_409141",
@@ -1207,7 +1563,7 @@
       "pressure_rating": 69,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 190575,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1247,7 +1603,34 @@
         "matched": false,
         "enriched_at": "2026-05-21T23:59:40.452Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1029.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1029.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 175,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 85,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 90,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779351905057_242845",
@@ -1274,7 +1657,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 70535,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1314,7 +1697,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:19:25.509Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/13983.png"
+      "club_logo": "https://media.api-sports.io/football/teams/13983.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 69,
+        "goals": 0,
+        "avg_rating": 6.057,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 13,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 56,
+            "rating": 6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779351905057_315713",
@@ -1454,7 +1864,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:28.134Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 157,
+        "goals": 0,
+        "avg_rating": 6.713,
+        "form_score": 51,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 85,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 72,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779351905057_228161",
@@ -1481,7 +1918,7 @@
       "pressure_rating": 65,
       "h2h_vs_top10": 63,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 269174,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1521,7 +1958,34 @@
         "matched": false,
         "enriched_at": "2026-05-21T23:59:40.452Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1029.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1029.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 134,
+        "goals": 0,
+        "avg_rating": 7.065,
+        "form_score": 68,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 89,
+            "rating": 7.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779351905057_811902",
@@ -1548,7 +2012,7 @@
       "pressure_rating": 64,
       "h2h_vs_top10": 63,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 550371,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1588,7 +2052,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:19:12.424Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/8497.png"
+      "club_logo": "https://media.api-sports.io/football/teams/8497.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 24,
+        "goals": 0,
+        "avg_rating": 6.667,
+        "form_score": 48,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Brazil",
+            "min": 14,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 10,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779351905057_994897",
@@ -1615,7 +2106,7 @@
       "pressure_rating": 73,
       "h2h_vs_top10": 70,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 16871,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1655,7 +2146,27 @@
         "matched": false,
         "enriched_at": "2026-05-21T23:59:40.452Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1029.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1029.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 34,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-05-28",
+        "log": [
+          {
+            "date": "2026-05-28",
+            "opp": "Russia",
+            "min": 34,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.216Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779351905057_472208",

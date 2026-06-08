@@ -10,6 +10,7 @@
     "seed": "node server/scripts/seed.js",
     "import:squads": "node server/scripts/import-wikipedia.js",
     "enrich:players": "node server/scripts/enrich-stats.js",
+    "enrich:recent": "node server/scripts/enrich-recent-form.js",
     "import:fc": "node server/scripts/import-fc-ratings.js",
     "import:venues": "node server/scripts/import-venue-images.js",
     "import:logos": "node server/scripts/import-club-logos.js",

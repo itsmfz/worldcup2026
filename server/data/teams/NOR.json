@@ -31,7 +31,7 @@
       "pressure_rating": 82,
       "h2h_vs_top10": 81,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 19172,
       "ea_fc": {
         "overall": 76,
         "is_gk": true,
@@ -50,7 +50,34 @@
       "shirt_number": 1,
       "caps": 70,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/536.png"
+      "club_logo": "https://media.api-sports.io/football/teams/536.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 162,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 72,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 90,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054399_230550",
@@ -77,7 +104,7 @@
       "pressure_rating": 75,
       "h2h_vs_top10": 75,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 36980,
       "ea_fc": {
         "overall": 72,
         "is_gk": false,
@@ -97,7 +124,27 @@
       "shirt_number": 2,
       "caps": 31,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/520.png"
+      "club_logo": "https://media.api-sports.io/football/teams/520.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 27,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 27,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779434493621_276104",
@@ -171,7 +218,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:19:32.745Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/55.png"
+      "club_logo": "https://media.api-sports.io/football/teams/55.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 135,
+        "goals": 0,
+        "avg_rating": 6.58,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 72,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 63,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054399_525958",
@@ -198,7 +272,7 @@
       "pressure_rating": 76,
       "h2h_vs_top10": 75,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 18967,
       "ea_fc": {
         "overall": 72,
         "is_gk": false,
@@ -218,7 +292,34 @@
       "shirt_number": 4,
       "caps": 37,
       "international_goals": 1,
-      "club_logo": "https://media.api-sports.io/football/teams/495.png"
+      "club_logo": "https://media.api-sports.io/football/teams/495.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 46,
+        "goals": 0,
+        "avg_rating": 6.424,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 19,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 27,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054399_771604",
@@ -245,7 +346,7 @@
       "pressure_rating": 75,
       "h2h_vs_top10": 75,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 265782,
       "ea_fc": {
         "overall": 70,
         "is_gk": false,
@@ -288,7 +389,34 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:00:14.546Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/15433.png"
+      "club_logo": "https://media.api-sports.io/football/teams/15433.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 135,
+        "goals": 0,
+        "avg_rating": 6.853,
+        "form_score": 58,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 72,
+            "rating": 6.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 63,
+            "rating": 7.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054399_979119",
@@ -362,7 +490,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:14:14.075Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/327.png"
+      "club_logo": "https://media.api-sports.io/football/teams/327.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 47,
+        "goals": 0,
+        "avg_rating": 6.838,
+        "form_score": 57,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 19,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 28,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054399_219519",
@@ -434,7 +589,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:45.864Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/530.png"
+      "club_logo": "https://media.api-sports.io/football/teams/530.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 134,
+        "goals": 0,
+        "avg_rating": 6.664,
+        "form_score": 48,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 72,
+            "rating": 5.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 62,
+            "rating": 7.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054399_290990",
@@ -507,7 +689,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:06:47.324Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/36.png"
+      "club_logo": "https://media.api-sports.io/football/teams/36.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 135,
+        "goals": 0,
+        "avg_rating": 7.407,
+        "form_score": 85,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 72,
+            "rating": 7.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 63,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779434493621_715960",
@@ -581,7 +790,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:12.223Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 72,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 72,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054399_118954",
@@ -655,7 +884,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:33.888Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/42.png"
+      "club_logo": "https://media.api-sports.io/football/teams/42.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 80,
+        "goals": 1,
+        "avg_rating": 8.2,
+        "form_score": 99,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 80,
+            "rating": 8.2,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054399_720392",
@@ -727,7 +976,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:52.151Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/52.png"
+      "club_logo": "https://media.api-sports.io/football/teams/52.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 82,
+        "goals": 2,
+        "avg_rating": 7.622,
+        "form_score": 96,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 19,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 63,
+            "rating": 7.9,
+            "goals": 2
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054399_2069",
@@ -870,7 +1146,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:17:11.637Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/38.png"
+      "club_logo": "https://media.api-sports.io/football/teams/38.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 19,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 19,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054399_185572",
@@ -944,7 +1240,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:02.505Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/211.png"
+      "club_logo": "https://media.api-sports.io/football/teams/211.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 135,
+        "goals": 0,
+        "avg_rating": 6.947,
+        "form_score": 62,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 72,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 63,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054399_125844",
@@ -1018,7 +1341,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:14:14.075Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/327.png"
+      "club_logo": "https://media.api-sports.io/football/teams/327.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 46,
+        "goals": 0,
+        "avg_rating": 6.365,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 19,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 27,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054399_795059",
@@ -1091,7 +1441,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:12:27.844Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/503.png"
+      "club_logo": "https://media.api-sports.io/football/teams/503.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 27,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 27,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054399_324665",
@@ -1160,7 +1530,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:21.622Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/500.png"
+      "club_logo": "https://media.api-sports.io/football/teams/500.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 154,
+        "goals": 0,
+        "avg_rating": 6.541,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 91,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 63,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054399_643826",
@@ -1234,7 +1631,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:12:29.686Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/488.png"
+      "club_logo": "https://media.api-sports.io/football/teams/488.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 38,
+        "goals": 0,
+        "avg_rating": 6.529,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 11,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 27,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054399_743558",
@@ -1306,7 +1730,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:07:04.050Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/257.png"
+      "club_logo": "https://media.api-sports.io/football/teams/257.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 46,
+        "goals": 0,
+        "avg_rating": 6.465,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 19,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 27,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054399_635827",
@@ -1379,7 +1830,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:29.147Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/173.png"
+      "club_logo": "https://media.api-sports.io/football/teams/173.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 108,
+        "goals": 1,
+        "avg_rating": 7.992,
+        "form_score": 99,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 63,
+            "rating": 8.7,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054399_882970",
@@ -1453,7 +1931,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:02.505Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/211.png"
+      "club_logo": "https://media.api-sports.io/football/teams/211.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 73,
+        "goals": 0,
+        "avg_rating": 6.922,
+        "form_score": 61,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 46,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 27,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054399_249913",
@@ -1525,7 +2030,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:06:47.324Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/36.png"
+      "club_logo": "https://media.api-sports.io/football/teams/36.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 82,
+        "goals": 0,
+        "avg_rating": 7.23,
+        "form_score": 77,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 19,
+            "rating": 7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 63,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054399_514569",
@@ -1599,7 +2131,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:14:14.075Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/327.png"
+      "club_logo": "https://media.api-sports.io/football/teams/327.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 27,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 27,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054399_994961",
@@ -1626,7 +2178,7 @@
       "pressure_rating": 72,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 265444,
       "ea_fc": {
         "overall": 64,
         "is_gk": false,
@@ -1669,7 +2221,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:13:56.826Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7895.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7895.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 27,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 27,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054399_915472",
@@ -1787,7 +2359,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:11.402Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/165.png"
+      "club_logo": "https://media.api-sports.io/football/teams/165.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 154,
+        "goals": 0,
+        "avg_rating": 7.477,
+        "form_score": 89,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Morocco",
+            "min": 91,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Sweden",
+            "min": 63,
+            "rating": 8.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     }
   ],
   "meta": {

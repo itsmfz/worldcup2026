@@ -76,7 +76,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:43:54.111Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/620.png"
+      "club_logo": "https://media.api-sports.io/football/teams/620.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 149,
+        "goals": 0,
+        "avg_rating": 7.183,
+        "form_score": 74,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 90,
+            "rating": 7.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 59,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_962762",
@@ -150,7 +177,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:56:54.776Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/157.png"
+      "club_logo": "https://media.api-sports.io/football/teams/157.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 148,
+        "goals": 0,
+        "avg_rating": 6.847,
+        "form_score": 57,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 90,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 58,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_695018",
@@ -223,7 +277,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:56:52.595Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/502.png"
+      "club_logo": "https://media.api-sports.io/football/teams/502.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 121,
+        "goals": 0,
+        "avg_rating": 7.095,
+        "form_score": 70,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 90,
+            "rating": 7.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 31,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_98299",
@@ -297,7 +378,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:28.134Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 149,
+        "goals": 0,
+        "avg_rating": 6.821,
+        "form_score": 56,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 90,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 59,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_507159",
@@ -443,7 +551,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:12:19.469Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/194.png"
+      "club_logo": "https://media.api-sports.io/football/teams/194.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 79,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 8,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 71,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_597368",
@@ -517,7 +652,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:21.621Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/500.png"
+      "club_logo": "https://media.api-sports.io/football/teams/500.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 19,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 19,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701823_780455",
@@ -591,7 +746,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:28.134Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 103,
+        "goals": 0,
+        "avg_rating": 6.813,
+        "form_score": 56,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 58,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_481192",
@@ -665,7 +847,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:17.204Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/167.png"
+      "club_logo": "https://media.api-sports.io/football/teams/167.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 64,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 19,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_127294",
@@ -737,7 +946,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:25.395Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/489.png"
+      "club_logo": "https://media.api-sports.io/football/teams/489.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 116,
+        "goals": 1,
+        "avg_rating": 7.4,
+        "form_score": 85,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 58,
+            "rating": 7.9,
+            "goals": 1
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 58,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_765285",
@@ -811,7 +1047,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:44:00.684Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/727.png"
+      "club_logo": "https://media.api-sports.io/football/teams/727.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 77,
+        "goals": 0,
+        "avg_rating": 6.417,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 32,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_695037",
@@ -957,7 +1220,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:12:27.844Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/503.png"
+      "club_logo": "https://media.api-sports.io/football/teams/503.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 44,
+        "goals": 0,
+        "avg_rating": 6.484,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 25,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 19,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701823_97927",
@@ -1027,7 +1317,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:03:59.054Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/197.png"
+      "club_logo": "https://media.api-sports.io/football/teams/197.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 136,
+        "goals": 0,
+        "avg_rating": 7.143,
+        "form_score": 72,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 65,
+            "rating": 7.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 71,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_768324",
@@ -1101,7 +1418,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:22.464Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/499.png"
+      "club_logo": "https://media.api-sports.io/football/teams/499.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 64,
+        "goals": 1,
+        "avg_rating": 7.25,
+        "form_score": 77,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 32,
+            "rating": 7.9,
+            "goals": 1
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 32,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_588306",
@@ -1173,7 +1517,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:06:09.135Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/895.png"
+      "club_logo": "https://media.api-sports.io/football/teams/895.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 116,
+        "goals": 0,
+        "avg_rating": 6.822,
+        "form_score": 56,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 71,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_360281",
@@ -1200,7 +1571,7 @@
       "pressure_rating": 79,
       "h2h_vs_top10": 80,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 348205,
       "ea_fc": {
         "overall": 70,
         "is_gk": false,
@@ -1243,7 +1614,34 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:01:13.077Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7533.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7533.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 116,
+        "goals": 0,
+        "avg_rating": 6.416,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 71,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_182304",
@@ -1317,7 +1715,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:06:24.981Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/170.png"
+      "club_logo": "https://media.api-sports.io/football/teams/170.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 19,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 19,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701823_361292",
@@ -1461,7 +1879,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:06:31.579Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/160.png"
+      "club_logo": "https://media.api-sports.io/football/teams/160.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701823_635687",
@@ -1534,7 +1972,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:07:55.150Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/548.png"
+      "club_logo": "https://media.api-sports.io/football/teams/548.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 57,
+        "goals": 0,
+        "avg_rating": 6.649,
+        "form_score": 47,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 25,
+            "rating": 6.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 32,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701823_518448",
@@ -1606,7 +2071,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:06:00.833Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/175.png"
+      "club_logo": "https://media.api-sports.io/football/teams/175.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 90,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_257743",
@@ -1677,7 +2162,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:12:11.109Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/400.png"
+      "club_logo": "https://media.api-sports.io/football/teams/400.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 31,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 31,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701823_939986",
@@ -1746,7 +2251,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:57:08.300Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1598.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1598.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 97,
+        "goals": 0,
+        "avg_rating": 7.236,
+        "form_score": 77,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 65,
+            "rating": 7.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 32,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701823_847257",
@@ -1818,7 +2350,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:08:02.750Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/397.png"
+      "club_logo": "https://media.api-sports.io/football/teams/397.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 82,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Slovenia",
+            "min": 82,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701824_719856",
@@ -1891,7 +2443,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:39:28.197Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1597.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1597.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 58,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Belgium",
+            "min": 58,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.211Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

@@ -31,7 +31,7 @@
       "pressure_rating": 76,
       "h2h_vs_top10": 74,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 221,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -71,7 +71,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:08:06.119Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4051.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4051.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 7.9,
+        "form_score": 99,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 90,
+            "rating": 7.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054384_720586",
@@ -170,7 +190,7 @@
       "pressure_rating": 72,
       "h2h_vs_top10": 70,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 36857,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -210,7 +230,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:57:22.379Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2951.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2951.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 5.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 90,
+            "rating": 5.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054384_318651",
@@ -353,7 +393,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:07:46.722Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/193.png"
+      "club_logo": "https://media.api-sports.io/football/teams/193.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 90,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054384_802059",
@@ -380,7 +440,7 @@
       "pressure_rating": 72,
       "h2h_vs_top10": 71,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 36842,
       "ea_fc": {
         "overall": 65,
         "is_gk": false,
@@ -423,7 +483,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:08:16.770Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/17933.png"
+      "club_logo": "https://media.api-sports.io/football/teams/17933.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 35,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 35,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054384_956197",
@@ -495,7 +575,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:08:31.544Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/416.png"
+      "club_logo": "https://media.api-sports.io/football/teams/416.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 61,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 61,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054385_956663",
@@ -564,7 +664,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:57:30.669Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/783.png"
+      "club_logo": "https://media.api-sports.io/football/teams/783.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 61,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 61,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054385_175631",
@@ -591,7 +711,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 18981,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -631,7 +751,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:08:06.119Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4051.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4051.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 38,
+        "goals": 0,
+        "avg_rating": 4.9,
+        "form_score": 45,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 38,
+            "rating": 4.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054384_104840",
@@ -658,7 +798,7 @@
       "pressure_rating": 77,
       "h2h_vs_top10": 75,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 18997,
       "ea_fc": {
         "overall": 68,
         "is_gk": false,
@@ -701,7 +841,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:12:02.666Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/6524.png"
+      "club_logo": "https://media.api-sports.io/football/teams/6524.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 55,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 55,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054385_371703",
@@ -773,7 +933,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:44:08.052Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/5050.png"
+      "club_logo": "https://media.api-sports.io/football/teams/5050.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 29,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 29,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054385_295260",
@@ -915,7 +1095,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:08:13.580Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/427.png"
+      "club_logo": "https://media.api-sports.io/football/teams/427.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 29,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 29,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054385_515470",
@@ -1267,7 +1467,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:03:59.054Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/197.png"
+      "club_logo": "https://media.api-sports.io/football/teams/197.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 90,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054385_589310",
@@ -1294,7 +1514,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 38708,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1334,7 +1554,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:57:44.391Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2501.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2501.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054384_4583",
@@ -1430,7 +1670,7 @@
       "pressure_rating": 73,
       "h2h_vs_top10": 73,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 906,
       "ea_fc": {
         "overall": 71,
         "is_gk": false,
@@ -1473,7 +1713,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:12:41.943Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/15407.png"
+      "club_logo": "https://media.api-sports.io/football/teams/15407.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 1,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 90,
+            "rating": 7.3,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054385_937188",
@@ -1618,7 +1878,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:58:08.952Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/607.png"
+      "club_logo": "https://media.api-sports.io/football/teams/607.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054384_344020",
@@ -1687,7 +1967,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:08:24.130Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/413.png"
+      "club_logo": "https://media.api-sports.io/football/teams/413.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 5.9,
+        "form_score": 45,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Scotland",
+            "min": 90,
+            "rating": 5.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.212Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054384_197371",

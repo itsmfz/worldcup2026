@@ -149,7 +149,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:03:38.904Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/497.png"
+      "club_logo": "https://media.api-sports.io/football/teams/497.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 126,
+        "goals": 0,
+        "avg_rating": 7.103,
+        "form_score": 70,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 62,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 64,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701808_232511",
@@ -176,7 +203,7 @@
       "pressure_rating": 72,
       "h2h_vs_top10": 70,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 30521,
       "ea_fc": {
         "overall": 76,
         "is_gk": false,
@@ -219,7 +246,34 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:07:12.482Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2870.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2870.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 73,
+        "goals": 0,
+        "avg_rating": 6.823,
+        "form_score": 56,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 28,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701808_564884",
@@ -292,7 +346,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:36.363Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/611.png"
+      "club_logo": "https://media.api-sports.io/football/teams/611.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 63,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 63,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701808_538906",
@@ -366,7 +440,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:11.402Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/165.png"
+      "club_logo": "https://media.api-sports.io/football/teams/165.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.807,
+        "form_score": 55,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 28,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 62,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701808_967860",
@@ -438,7 +539,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:07:27.626Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/549.png"
+      "club_logo": "https://media.api-sports.io/football/teams/549.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 116,
+        "goals": 1,
+        "avg_rating": 7.049,
+        "form_score": 67,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 71,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 45,
+            "rating": 7.6,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701808_46517",
@@ -510,7 +638,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:36.364Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/611.png"
+      "club_logo": "https://media.api-sports.io/football/teams/611.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 28,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 28,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701809_899146",
@@ -583,7 +731,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:10.604Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/541.png"
+      "club_logo": "https://media.api-sports.io/football/teams/541.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 91,
+        "goals": 0,
+        "avg_rating": 6.932,
+        "form_score": 62,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 62,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 29,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701809_127397",
@@ -656,7 +831,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:06:17.596Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/212.png"
+      "club_logo": "https://media.api-sports.io/football/teams/212.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 124,
+        "goals": 1,
+        "avg_rating": 6.75,
+        "form_score": 52,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 62,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 62,
+            "rating": 7.2,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701808_648170",
@@ -683,7 +885,7 @@
       "pressure_rating": 91,
       "h2h_vs_top10": 91,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 1640,
       "ea_fc": {
         "overall": 86,
         "is_gk": false,
@@ -726,7 +928,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:01:13.077Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7533.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7533.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 19,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 19,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701809_764659",
@@ -872,7 +1094,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:00.277Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/33.png"
+      "club_logo": "https://media.api-sports.io/football/teams/33.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 63,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 63,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701808_773342",
@@ -945,7 +1187,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:19.705Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/645.png"
+      "club_logo": "https://media.api-sports.io/football/teams/645.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 107,
+        "goals": 0,
+        "avg_rating": 6.377,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 80,
+            "rating": 6.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 27,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701808_513054",
@@ -1019,7 +1288,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:19.705Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/645.png"
+      "club_logo": "https://media.api-sports.io/football/teams/645.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701808_648085",
@@ -1092,7 +1381,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:17.205Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/167.png"
+      "club_logo": "https://media.api-sports.io/football/teams/167.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 135,
+        "goals": 0,
+        "avg_rating": 6.633,
+        "form_score": 47,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 90,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701808_57006",
@@ -1166,7 +1482,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:36.364Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/611.png"
+      "club_logo": "https://media.api-sports.io/football/teams/611.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 62,
+        "goals": 0,
+        "avg_rating": 6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 62,
+            "rating": 6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701809_712159",
@@ -1238,7 +1574,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:15:14.573Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1004.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1004.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 91,
+        "goals": 0,
+        "avg_rating": 6.907,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 46,
+            "rating": 7.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701808_796208",
@@ -1311,7 +1674,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:36.363Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/611.png"
+      "club_logo": "https://media.api-sports.io/football/teams/611.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 116,
+        "goals": 0,
+        "avg_rating": 7.055,
+        "form_score": 68,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 28,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 88,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701809_502724",
@@ -1385,7 +1775,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:19.706Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/645.png"
+      "club_logo": "https://media.api-sports.io/football/teams/645.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 90,
+        "goals": 1,
+        "avg_rating": 7.35,
+        "form_score": 82,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 45,
+            "rating": 8,
+            "goals": 1
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701808_52372",
@@ -1531,7 +1948,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:19.706Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/645.png"
+      "club_logo": "https://media.api-sports.io/football/teams/645.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 119,
+        "goals": 2,
+        "avg_rating": 7.395,
+        "form_score": 85,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 90,
+            "rating": 7.2,
+            "goals": 1
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 29,
+            "rating": 8,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701808_98822",
@@ -1605,7 +2049,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:19.706Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/645.png"
+      "club_logo": "https://media.api-sports.io/football/teams/645.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 46,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 46,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701808_948316",
@@ -1678,7 +2142,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:19.705Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/645.png"
+      "club_logo": "https://media.api-sports.io/football/teams/645.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 90,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701809_499241",
@@ -1752,7 +2236,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:36.364Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/611.png"
+      "club_logo": "https://media.api-sports.io/football/teams/611.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 72,
+        "goals": 0,
+        "avg_rating": 7.117,
+        "form_score": 71,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 10,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 62,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701808_448496",
@@ -1822,7 +2333,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:11:16.173Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1007.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1007.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 46,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 46,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701809_676191",
@@ -1895,7 +2426,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:44.375Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/169.png"
+      "club_logo": "https://media.api-sports.io/football/teams/169.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 91,
+        "goals": 1,
+        "avg_rating": 8.1,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Venezuela",
+            "min": 28,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "FYR Macedonia",
+            "min": 63,
+            "rating": 8.9,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.237Z",
+        "trusted": true
+      }
     }
   ],
   "meta": {

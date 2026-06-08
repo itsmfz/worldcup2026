@@ -75,7 +75,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:11:16.173Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1007.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1007.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 90,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701809_924242",
@@ -149,7 +169,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:52.571Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/228.png"
+      "club_logo": "https://media.api-sports.io/football/teams/228.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 15,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 15,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701809_908746",
@@ -221,7 +261,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:53:26.424Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/762.png"
+      "club_logo": "https://media.api-sports.io/football/teams/762.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 68,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 68,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701809_389498",
@@ -363,7 +423,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:19.703Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/645.png"
+      "club_logo": "https://media.api-sports.io/football/teams/645.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 75,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 75,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701809_271130",
@@ -435,7 +515,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:06:17.595Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/212.png"
+      "club_logo": "https://media.api-sports.io/football/teams/212.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 68,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 68,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701809_803519",
@@ -535,7 +635,7 @@
       "pressure_rating": 78,
       "h2h_vs_top10": 75,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 1642,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -575,7 +675,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:07:12.481Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2870.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2870.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 68,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 68,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701810_983790",
@@ -602,7 +722,7 @@
       "pressure_rating": 77,
       "h2h_vs_top10": 78,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 275651,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -642,7 +762,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:01:13.076Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7533.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7533.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 22,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 22,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701809_299858",
@@ -714,7 +854,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:39.364Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/91.png"
+      "club_logo": "https://media.api-sports.io/football/teams/91.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 45,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_38487",
@@ -783,7 +943,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:29.147Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/173.png"
+      "club_logo": "https://media.api-sports.io/football/teams/173.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 67,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 67,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701810_943222",
@@ -855,7 +1035,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:47.508Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/84.png"
+      "club_logo": "https://media.api-sports.io/football/teams/84.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 67,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 67,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673489_308167",
@@ -882,7 +1082,7 @@
       "pressure_rating": 69,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 20836,
       "ea_fc": {
         "overall": 74,
         "is_gk": false,
@@ -925,7 +1125,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:43:13.154Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/16397.png"
+      "club_logo": "https://media.api-sports.io/football/teams/16397.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 22,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 22,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701809_704036",
@@ -998,7 +1218,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:53:33.851Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/741.png"
+      "club_logo": "https://media.api-sports.io/football/teams/741.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 45,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_981027",
@@ -1072,7 +1312,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:00.276Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/33.png"
+      "club_logo": "https://media.api-sports.io/football/teams/33.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 1,
+        "avg_rating": 7.5,
+        "form_score": 90,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 45,
+            "rating": 7.5,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701809_504889",
@@ -1217,7 +1477,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:03:30.329Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/95.png"
+      "club_logo": "https://media.api-sports.io/football/teams/95.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 1,
+        "avg_rating": 8.5,
+        "form_score": 99,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 90,
+            "rating": 8.5,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701809_160991",
@@ -1291,7 +1571,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:03:21.771Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/65.png"
+      "club_logo": "https://media.api-sports.io/football/teams/65.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 23,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 23,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701809_139025",
@@ -1365,7 +1665,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:07:36.195Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/533.png"
+      "club_logo": "https://media.api-sports.io/football/teams/533.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701809_430944",
@@ -1437,7 +1757,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:07:27.625Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/549.png"
+      "club_logo": "https://media.api-sports.io/football/teams/549.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 90,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701809_587114",
@@ -1722,7 +2062,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:17.204Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/167.png"
+      "club_logo": "https://media.api-sports.io/football/teams/167.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 23,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 23,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701809_724815",
@@ -1823,7 +2183,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 474591,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1863,7 +2223,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:11:24.552Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/998.png"
+      "club_logo": "https://media.api-sports.io/football/teams/998.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 22,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "France",
+            "min": 22,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.209Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

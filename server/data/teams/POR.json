@@ -149,7 +149,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:36.363Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/611.png"
+      "club_logo": "https://media.api-sports.io/football/teams/611.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701821_201156",
@@ -223,7 +243,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:28.135Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 87,
+        "goals": 0,
+        "avg_rating": 7.9,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 87,
+            "rating": 7.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701821_766077",
@@ -371,7 +411,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:00.276Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/33.png"
+      "club_logo": "https://media.api-sports.io/football/teams/33.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701821_7468",
@@ -517,7 +577,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:14:43.346Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2939.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2939.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701821_851505",
@@ -591,7 +671,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:00.276Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/33.png"
+      "club_logo": "https://media.api-sports.io/football/teams/33.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 1,
+        "avg_rating": 7.9,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 90,
+            "rating": 7.9,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701822_887939",
@@ -739,7 +839,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:28.135Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701821_535545",
@@ -811,7 +931,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:14:43.347Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2939.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2939.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 14,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 14,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701821_10476",
@@ -883,7 +1023,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:00:14.547Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/15433.png"
+      "club_logo": "https://media.api-sports.io/football/teams/15433.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701821_89611",
@@ -955,7 +1115,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:07:36.195Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/533.png"
+      "club_logo": "https://media.api-sports.io/football/teams/533.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701821_262624",
@@ -1029,7 +1209,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:52.572Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/228.png"
+      "club_logo": "https://media.api-sports.io/football/teams/228.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701821_984961",
@@ -1246,7 +1446,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:25.396Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/489.png"
+      "club_logo": "https://media.api-sports.io/football/teams/489.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 47,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 47,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701822_222238",
@@ -1319,7 +1539,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:03:13.316Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/49.png"
+      "club_logo": "https://media.api-sports.io/football/teams/49.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701822_410386",
@@ -1391,7 +1631,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:07:55.150Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/548.png"
+      "club_logo": "https://media.api-sports.io/football/teams/548.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 1,
+        "avg_rating": 7.7,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 45,
+            "rating": 7.7,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701821_895610",
@@ -1464,7 +1724,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:11:00.202Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/529.png"
+      "club_logo": "https://media.api-sports.io/football/teams/529.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 7.5,
+        "form_score": 90,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 90,
+            "rating": 7.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701821_289213",
@@ -1538,7 +1818,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:08:47.235Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2932.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2932.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.6,
+        "form_score": 95,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 45,
+            "rating": 7.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701821_426271",
@@ -1610,7 +1910,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:52.572Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/228.png"
+      "club_logo": "https://media.api-sports.io/football/teams/228.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701821_151789",
@@ -1758,7 +2078,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:17:54.842Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/798.png"
+      "club_logo": "https://media.api-sports.io/football/teams/798.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 45,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701821_335638",
@@ -1905,7 +2245,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:02:08.621Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/496.png"
+      "club_logo": "https://media.api-sports.io/football/teams/496.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 76,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Chile",
+            "min": 76,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.230Z",
+        "trusted": true
+      }
     }
   ],
   "meta": {

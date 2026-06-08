@@ -147,7 +147,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:28.135Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 90,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701822_284321",
@@ -245,7 +265,7 @@
       "pressure_rating": 70,
       "h2h_vs_top10": 68,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 53830,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -285,7 +305,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:02:58.977Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2270.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2270.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 85,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 85,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701822_978120",
@@ -312,7 +352,7 @@
       "pressure_rating": 71,
       "h2h_vs_top10": 68,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 34121,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -352,7 +392,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:02:44.026Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2712.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2712.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 90,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701822_956181",
@@ -379,7 +439,7 @@
       "pressure_rating": 67,
       "h2h_vs_top10": 65,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 73522,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -419,7 +479,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:00:36.971Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4220.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4220.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 20,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 20,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701822_512971",
@@ -491,7 +571,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:18:51.230Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2877.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2877.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 70,
+        "goals": 0,
+        "avg_rating": 5.9,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 70,
+            "rating": 5.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701822_352543",
@@ -627,7 +727,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:05:22.492Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2737.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2737.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 85,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 85,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701822_39033",
@@ -721,7 +841,7 @@
       "pressure_rating": 70,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 72127,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -761,7 +881,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:00:23.905Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2742.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2742.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 70,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 70,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701822_671589",
@@ -832,7 +972,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:10:04.474Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4215.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4215.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 90,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701822_201017",
@@ -859,7 +1019,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 73514,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -899,7 +1059,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:10:04.475Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4215.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4215.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 90,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701822_638070",
@@ -926,7 +1106,7 @@
       "pressure_rating": 80,
       "h2h_vs_top10": 77,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 53535,
       "ea_fc": {
         "overall": 72,
         "is_gk": false,
@@ -969,7 +1149,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:05:14.974Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/16397.png"
+      "club_logo": "https://media.api-sports.io/football/teams/16397.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 90,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701822_826142",
@@ -1204,7 +1404,7 @@
       "pressure_rating": 66,
       "h2h_vs_top10": 64,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 73418,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1244,7 +1444,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:47:18.767Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2867.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2867.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 70,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 70,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701822_37076",
@@ -1271,7 +1491,7 @@
       "pressure_rating": 67,
       "h2h_vs_top10": 65,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 73520,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1311,7 +1531,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:43:37.735Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/9136.png"
+      "club_logo": "https://media.api-sports.io/football/teams/9136.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 23,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 23,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701823_173718",
@@ -1405,7 +1645,7 @@
       "pressure_rating": 75,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 72128,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1445,7 +1685,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:00:23.904Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2742.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2742.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 9,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 9,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701823_327370",
@@ -1472,7 +1732,7 @@
       "pressure_rating": 71,
       "h2h_vs_top10": 70,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 263676,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1512,7 +1772,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:05:14.974Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/16397.png"
+      "club_logo": "https://media.api-sports.io/football/teams/16397.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 67,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 67,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701822_703582",
@@ -1539,7 +1819,7 @@
       "pressure_rating": 64,
       "h2h_vs_top10": 63,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 363723,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1579,7 +1859,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:50:47.426Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/21161.png"
+      "club_logo": "https://media.api-sports.io/football/teams/21161.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 9,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 9,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701822_505737",
@@ -1765,7 +2065,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:18:44.603Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4224.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4224.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 20,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Canada",
+            "min": 20,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.239Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

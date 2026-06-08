@@ -98,7 +98,7 @@
       "pressure_rating": 71,
       "h2h_vs_top10": 69,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 42261,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -115,7 +115,27 @@
       "shirt_number": 2,
       "caps": 54,
       "international_goals": 1,
-      "club_logo": "https://media.api-sports.io/football/teams/27.png"
+      "club_logo": "https://media.api-sports.io/football/teams/27.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 28,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 28,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054398_411603",
@@ -142,7 +162,7 @@
       "pressure_rating": 67,
       "h2h_vs_top10": 65,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 145465,
       "ea_fc": {
         "overall": 62,
         "is_gk": false,
@@ -162,7 +182,27 @@
       "shirt_number": 3,
       "caps": 25,
       "international_goals": 1,
-      "club_logo": "https://media.api-sports.io/football/teams/348.png"
+      "club_logo": "https://media.api-sports.io/football/teams/348.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 62,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 62,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054398_838236",
@@ -189,7 +229,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 296373,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -229,7 +269,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:00:36.970Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4220.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4220.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 62,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 62,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054398_4156",
@@ -371,7 +431,7 @@
       "pressure_rating": 67,
       "h2h_vs_top10": 65,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 282065,
       "ea_fc": {
         "overall": 64,
         "is_gk": false,
@@ -391,7 +451,27 @@
       "shirt_number": 7,
       "caps": 25,
       "international_goals": 2,
-      "club_logo": "https://media.api-sports.io/football/teams/614.png"
+      "club_logo": "https://media.api-sports.io/football/teams/614.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 18,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 18,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054398_968285",
@@ -418,7 +498,7 @@
       "pressure_rating": 74,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 140747,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -435,7 +515,27 @@
       "shirt_number": 8,
       "caps": 74,
       "international_goals": 8,
-      "club_logo": "https://media.api-sports.io/football/teams/2873.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2873.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 72,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 72,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054399_244903",
@@ -462,7 +562,7 @@
       "pressure_rating": 74,
       "h2h_vs_top10": 74,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 299813,
       "ea_fc": {
         "overall": 66,
         "is_gk": false,
@@ -482,7 +582,27 @@
       "shirt_number": 9,
       "caps": 18,
       "international_goals": 5,
-      "club_logo": "https://media.api-sports.io/football/teams/15427.png"
+      "club_logo": "https://media.api-sports.io/football/teams/15427.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054399_77321",
@@ -553,7 +673,7 @@
       "pressure_rating": 66,
       "h2h_vs_top10": 65,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 229112,
       "ea_fc": {
         "overall": 63,
         "is_gk": false,
@@ -573,7 +693,27 @@
       "shirt_number": 11,
       "caps": 1,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/4002.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4002.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 29,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 29,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054398_904964",
@@ -600,7 +740,7 @@
       "pressure_rating": 78,
       "h2h_vs_top10": 75,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 53886,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -621,6 +761,26 @@
         "source": "api-football",
         "matched": false,
         "enriched_at": "2026-05-22T00:00:26.059Z"
+      },
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
       }
     },
     {
@@ -715,7 +875,7 @@
       "pressure_rating": 71,
       "h2h_vs_top10": 70,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 284295,
       "ea_fc": {
         "overall": 63,
         "is_gk": false,
@@ -735,7 +895,27 @@
       "shirt_number": 14,
       "caps": 23,
       "international_goals": 2,
-      "club_logo": "https://media.api-sports.io/football/teams/207.png"
+      "club_logo": "https://media.api-sports.io/football/teams/207.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 28,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 28,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054398_639322",
@@ -762,7 +942,7 @@
       "pressure_rating": 67,
       "h2h_vs_top10": 65,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 542849,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -802,7 +982,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:09:06.079Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/5242.png"
+      "club_logo": "https://media.api-sports.io/football/teams/5242.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 11,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 11,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054398_865445",
@@ -829,7 +1029,7 @@
       "pressure_rating": 71,
       "h2h_vs_top10": 68,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 47792,
       "ea_fc": {
         "overall": 65,
         "is_gk": false,
@@ -849,7 +1049,27 @@
       "shirt_number": 16,
       "caps": 49,
       "international_goals": 3,
-      "club_logo": "https://media.api-sports.io/football/teams/350.png"
+      "club_logo": "https://media.api-sports.io/football/teams/350.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 62,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 62,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054398_344019",
@@ -918,7 +1138,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:19:19.793Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2992.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2992.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 5.9,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 90,
+            "rating": 5.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054399_215",
@@ -945,7 +1185,7 @@
       "pressure_rating": 77,
       "h2h_vs_top10": 74,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 49451,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -985,7 +1225,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:09:09.322Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/17457.png"
+      "club_logo": "https://media.api-sports.io/football/teams/17457.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054398_589875",
@@ -1012,7 +1272,7 @@
       "pressure_rating": 66,
       "h2h_vs_top10": 64,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 48025,
       "ea_fc": {
         "overall": 68,
         "is_gk": false,
@@ -1032,7 +1292,27 @@
       "shirt_number": 19,
       "caps": 7,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/14243.png"
+      "club_logo": "https://media.api-sports.io/football/teams/14243.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 28,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 28,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054398_344476",
@@ -1148,7 +1428,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:16:04.857Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/517.png"
+      "club_logo": "https://media.api-sports.io/football/teams/517.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 61,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 61,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054398_990600",
@@ -1175,7 +1475,7 @@
       "pressure_rating": 66,
       "h2h_vs_top10": 64,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 197933,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1215,7 +1515,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:09:06.079Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/5242.png"
+      "club_logo": "https://media.api-sports.io/football/teams/5242.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054398_958092",
@@ -1242,7 +1562,7 @@
       "pressure_rating": 69,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 271444,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1282,7 +1602,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:03:50.633Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7970.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7970.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 61,
+        "goals": 1,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 61,
+            "rating": 7.3,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054398_453161",
@@ -1309,7 +1649,7 @@
       "pressure_rating": 65,
       "h2h_vs_top10": 63,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 626479,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1349,7 +1689,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:13:13.642Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/11067.png"
+      "club_logo": "https://media.api-sports.io/football/teams/11067.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 62,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 62,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054398_153787",
@@ -1376,7 +1736,7 @@
       "pressure_rating": 66,
       "h2h_vs_top10": 64,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 427187,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1416,7 +1776,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:09:06.079Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/5242.png"
+      "club_logo": "https://media.api-sports.io/football/teams/5242.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 18,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 18,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054398_258144",
@@ -1443,7 +1823,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 15769,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1460,7 +1840,27 @@
       "shirt_number": 26,
       "caps": 26,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/2445.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2445.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 28,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Spain",
+            "min": 28,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

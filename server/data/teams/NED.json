@@ -77,7 +77,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:41:06.229Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/51.png"
+      "club_logo": "https://media.api-sports.io/football/teams/51.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.226Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673490_348970",
@@ -223,7 +243,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:46:29.877Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/499.png"
+      "club_logo": "https://media.api-sports.io/football/teams/499.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 25,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 25,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.226Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673490_674972",
@@ -297,7 +337,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:41:14.560Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/40.png"
+      "club_logo": "https://media.api-sports.io/football/teams/40.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.5,
+        "form_score": 90,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 45,
+            "rating": 7.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.226Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673490_180947",
@@ -371,7 +431,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:13.920Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 49,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 49,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.226Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673490_913791",
@@ -445,7 +525,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:41:06.229Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/51.png"
+      "club_logo": "https://media.api-sports.io/football/teams/51.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 88,
+        "goals": 0,
+        "avg_rating": 7.5,
+        "form_score": 90,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 88,
+            "rating": 7.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.226Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673490_720951",
@@ -519,7 +619,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:48:59.580Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/35.png"
+      "club_logo": "https://media.api-sports.io/football/teams/35.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 49,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 49,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.226Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673490_290177",
@@ -593,7 +713,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:41:14.560Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/40.png"
+      "club_logo": "https://media.api-sports.io/football/teams/40.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.226Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673490_584848",
@@ -665,7 +805,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:08:52.599Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/194.png"
+      "club_logo": "https://media.api-sports.io/football/teams/194.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 13,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 13,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.226Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673490_10589",
@@ -734,7 +894,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:08:44.297Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/131.png"
+      "club_logo": "https://media.api-sports.io/football/teams/131.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 49,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 49,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.226Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673490_710745",
@@ -806,7 +986,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:41:14.560Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/40.png"
+      "club_logo": "https://media.api-sports.io/football/teams/40.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 81,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 81,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.226Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673490_371873",
@@ -879,7 +1079,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:41:06.229Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/51.png"
+      "club_logo": "https://media.api-sports.io/football/teams/51.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 69,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 69,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.226Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673490_936789",
@@ -950,7 +1170,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:37:05.157Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/746.png"
+      "club_logo": "https://media.api-sports.io/football/teams/746.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 49,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 49,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.226Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673490_726023",
@@ -1022,7 +1262,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:13.920Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 69,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 69,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.226Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673490_323261",
@@ -1049,7 +1309,7 @@
       "pressure_rating": 81,
       "h2h_vs_top10": 82,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 152849,
       "ea_fc": {
         "overall": 82,
         "is_gk": false,
@@ -1092,7 +1352,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:37:26.646Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4899.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4899.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 45,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673490_568784",
@@ -1310,7 +1590,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:48:20.400Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/497.png"
+      "club_logo": "https://media.api-sports.io/football/teams/497.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 69,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 69,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673490_44003",
@@ -1455,7 +1755,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:38:54.487Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/496.png"
+      "club_logo": "https://media.api-sports.io/football/teams/496.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 25,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 25,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673490_442627",
@@ -1529,7 +1849,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:05.760Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/529.png"
+      "club_logo": "https://media.api-sports.io/football/teams/529.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 69,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 69,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673490_248418",
@@ -1697,7 +2037,7 @@
       "pressure_rating": 72,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 37724,
       "ea_fc": {
         "overall": 76,
         "is_gk": false,
@@ -1740,7 +2080,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:09:07.603Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7203.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7203.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673490_209016",
@@ -1812,7 +2172,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:37:13.513Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/49.png"
+      "club_logo": "https://media.api-sports.io/football/teams/49.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 49,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 49,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673490_235670",
@@ -1884,7 +2264,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:36:42.052Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/81.png"
+      "club_logo": "https://media.api-sports.io/football/teams/81.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 25,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Algeria",
+            "min": 25,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.227Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

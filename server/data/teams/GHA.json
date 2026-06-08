@@ -31,7 +31,7 @@
       "pressure_rating": 70,
       "h2h_vs_top10": 68,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 3412,
       "ea_fc": {
         "overall": 73,
         "is_gk": true,
@@ -50,7 +50,27 @@
       "shirt_number": 1,
       "caps": 28,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/1011.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1011.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673501_271817",
@@ -77,7 +97,7 @@
       "pressure_rating": 73,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 196187,
       "ea_fc": {
         "overall": 74,
         "is_gk": false,
@@ -97,7 +117,27 @@
       "shirt_number": 2,
       "caps": 23,
       "international_goals": 1,
-      "club_logo": "https://media.api-sports.io/football/teams/94.png"
+      "club_logo": "https://media.api-sports.io/football/teams/94.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 15,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 15,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673502_540700",
@@ -124,7 +164,7 @@
       "pressure_rating": 66,
       "h2h_vs_top10": 65,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 475575,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -164,7 +204,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:19:25.509Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/13983.png"
+      "club_logo": "https://media.api-sports.io/football/teams/13983.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 30,
+        "goals": 1,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 30,
+            "rating": 7,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673501_603553",
@@ -236,7 +296,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:18:25.582Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/161.png"
+      "club_logo": "https://media.api-sports.io/football/teams/161.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 90,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673501_83338",
@@ -308,7 +388,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:10:30.000Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/533.png"
+      "club_logo": "https://media.api-sports.io/football/teams/533.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673501_416031",
@@ -335,7 +435,7 @@
       "pressure_rating": 73,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 15900,
       "ea_fc": {
         "overall": 70,
         "is_gk": false,
@@ -355,7 +455,27 @@
       "shirt_number": 6,
       "caps": 4,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/728.png"
+      "club_logo": "https://media.api-sports.io/football/teams/728.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 14,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 14,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673501_441632",
@@ -498,7 +618,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:14:05.493Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/718.png"
+      "club_logo": "https://media.api-sports.io/football/teams/718.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673502_630638",
@@ -525,7 +665,7 @@
       "pressure_rating": 88,
       "h2h_vs_top10": 86,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 3428,
       "ea_fc": {
         "overall": 75,
         "is_gk": false,
@@ -568,7 +708,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:12:03.164Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7195.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7195.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 75,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 75,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673502_817346",
@@ -595,7 +755,7 @@
       "pressure_rating": 73,
       "h2h_vs_top10": 73,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 82090,
       "ea_fc": {
         "overall": 70,
         "is_gk": false,
@@ -615,7 +775,27 @@
       "shirt_number": 10,
       "caps": 7,
       "international_goals": 1,
-      "club_logo": "https://media.api-sports.io/football/teams/15645.png"
+      "club_logo": "https://media.api-sports.io/football/teams/15645.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673502_479725",
@@ -858,7 +1038,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:14:37.272Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/108.png"
+      "club_logo": "https://media.api-sports.io/football/teams/108.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 85,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 85,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673502_570556",
@@ -932,7 +1132,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:14:37.272Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/108.png"
+      "club_logo": "https://media.api-sports.io/football/teams/108.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 60,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 60,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673501_396168",
@@ -1001,7 +1221,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:19:44.912Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/12249.png"
+      "club_logo": "https://media.api-sports.io/football/teams/12249.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 121,
+        "goals": 0,
+        "avg_rating": 6.386,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-23",
+            "opp": "Mexico",
+            "min": 76,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673501_7775",
@@ -1072,7 +1319,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:19:52.205Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/619.png"
+      "club_logo": "https://media.api-sports.io/football/teams/619.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 11,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 11,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673501_303833",
@@ -1099,7 +1366,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 137223,
       "ea_fc": {
         "overall": 71,
         "is_gk": false,
@@ -1142,7 +1409,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:16:53.217Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/16397.png"
+      "club_logo": "https://media.api-sports.io/football/teams/16397.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 76,
+        "goals": 0,
+        "avg_rating": 7.9,
+        "form_score": 99,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 76,
+            "rating": 7.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673502_163194",
@@ -1216,7 +1503,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:11:35.799Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/531.png"
+      "club_logo": "https://media.api-sports.io/football/teams/531.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 15,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 15,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673502_592742",
@@ -1359,7 +1666,7 @@
       "pressure_rating": 81,
       "h2h_vs_top10": 81,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 199837,
       "ea_fc": {
         "overall": 71,
         "is_gk": false,
@@ -1379,7 +1686,27 @@
       "shirt_number": 22,
       "caps": 27,
       "international_goals": 1,
-      "club_logo": "https://media.api-sports.io/football/teams/499.png"
+      "club_logo": "https://media.api-sports.io/football/teams/499.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 60,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 60,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780464500405_360698",
@@ -1450,7 +1777,7 @@
       "pressure_rating": 72,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 350856,
       "ea_fc": {
         "overall": 74,
         "is_gk": false,
@@ -1470,7 +1797,27 @@
       "shirt_number": 24,
       "caps": 18,
       "international_goals": 4,
-      "club_logo": "https://media.api-sports.io/football/teams/80.png"
+      "club_logo": "https://media.api-sports.io/football/teams/80.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673502_75555",
@@ -1497,7 +1844,7 @@
       "pressure_rating": 66,
       "h2h_vs_top10": 64,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 410016,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1537,7 +1884,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:17:50.339Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7970.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7970.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673501_136037",
@@ -1609,7 +1976,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:14:37.272Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/108.png"
+      "club_logo": "https://media.api-sports.io/football/teams/108.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 75,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Wales",
+            "min": 75,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.220Z",
+        "trusted": true
+      }
     }
   ],
   "meta": {

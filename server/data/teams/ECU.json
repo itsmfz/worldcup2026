@@ -75,7 +75,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:13:33.697Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/445.png"
+      "club_logo": "https://media.api-sports.io/football/teams/445.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 77,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 77,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_642597",
@@ -102,7 +122,7 @@
       "pressure_rating": 74,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 63964,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -142,7 +162,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:18:33.919Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/119.png"
+      "club_logo": "https://media.api-sports.io/football/teams/119.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 135,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Saudi Arabia",
+            "min": 90,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_710096",
@@ -214,7 +261,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:20.290Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/42.png"
+      "club_logo": "https://media.api-sports.io/football/teams/42.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673488_632188",
@@ -241,7 +308,7 @@
       "pressure_rating": 69,
       "h2h_vs_top10": 68,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 354027,
       "ea_fc": {
         "overall": 69,
         "is_gk": false,
@@ -261,7 +328,27 @@
       "shirt_number": 4,
       "caps": 16,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/569.png"
+      "club_logo": "https://media.api-sports.io/football/teams/569.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673488_319376",
@@ -288,7 +375,7 @@
       "pressure_rating": 65,
       "h2h_vs_top10": 64,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 16470,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -305,7 +392,34 @@
       "shirt_number": 5,
       "caps": 10,
       "international_goals": 1,
-      "club_logo": "https://media.api-sports.io/football/teams/1153.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1153.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.65,
+        "form_score": 48,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Saudi Arabia",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_642482",
@@ -450,7 +564,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:18:42.095Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/489.png"
+      "club_logo": "https://media.api-sports.io/football/teams/489.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 102,
+        "goals": 1,
+        "avg_rating": 6.815,
+        "form_score": 56,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 13,
+            "rating": 7.6,
+            "goals": 1
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Saudi Arabia",
+            "min": 89,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_37183",
@@ -477,7 +618,7 @@
       "pressure_rating": 67,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 198347,
       "ea_fc": {
         "overall": 66,
         "is_gk": false,
@@ -497,7 +638,34 @@
       "shirt_number": 8,
       "caps": 2,
       "international_goals": 1,
-      "club_logo": "https://media.api-sports.io/football/teams/740.png"
+      "club_logo": "https://media.api-sports.io/football/teams/740.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 150,
+        "goals": 1,
+        "avg_rating": 7.62,
+        "form_score": 96,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 60,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Saudi Arabia",
+            "min": 90,
+            "rating": 7.9,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_851278",
@@ -524,7 +692,7 @@
       "pressure_rating": 74,
       "h2h_vs_top10": 74,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 25414,
       "ea_fc": {
         "overall": 69,
         "is_gk": false,
@@ -544,7 +712,34 @@
       "shirt_number": 9,
       "caps": 22,
       "international_goals": 3,
-      "club_logo": "https://media.api-sports.io/football/teams/517.png"
+      "club_logo": "https://media.api-sports.io/football/teams/517.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 94,
+        "goals": 0,
+        "avg_rating": 7.453,
+        "form_score": 88,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 30,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Saudi Arabia",
+            "min": 64,
+            "rating": 7.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_85497",
@@ -571,7 +766,7 @@
       "pressure_rating": 69,
       "h2h_vs_top10": 68,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 406303,
       "ea_fc": {
         "overall": 72,
         "is_gk": false,
@@ -614,7 +809,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:18:50.222Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/435.png"
+      "club_logo": "https://media.api-sports.io/football/teams/435.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 71,
+        "goals": 0,
+        "avg_rating": 6.637,
+        "form_score": 47,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Saudi Arabia",
+            "min": 26,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_553608",
@@ -641,7 +863,7 @@
       "pressure_rating": 71,
       "h2h_vs_top10": 70,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 361966,
       "ea_fc": {
         "overall": 68,
         "is_gk": false,
@@ -684,7 +906,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:16:42.050Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/265.png"
+      "club_logo": "https://media.api-sports.io/football/teams/265.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Saudi Arabia",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673488_694057",
@@ -755,7 +997,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:17:47.121Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/5050.png"
+      "club_logo": "https://media.api-sports.io/football/teams/5050.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Saudi Arabia",
+            "min": 90,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_807965",
@@ -826,7 +1088,7 @@
       "pressure_rating": 70,
       "h2h_vs_top10": 68,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 280695,
       "ea_fc": {
         "overall": 70,
         "is_gk": false,
@@ -869,7 +1131,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:10:42.497Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/117.png"
+      "club_logo": "https://media.api-sports.io/football/teams/117.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.6,
+        "form_score": 95,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 45,
+            "rating": 7.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673488_187993",
@@ -896,7 +1178,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 237078,
       "ea_fc": {
         "overall": 67,
         "is_gk": false,
@@ -939,7 +1221,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:18:53.464Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/5369.png"
+      "club_logo": "https://media.api-sports.io/football/teams/5369.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673488_577151",
@@ -966,7 +1268,7 @@
       "pressure_rating": 69,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 16590,
       "ea_fc": {
         "overall": 69,
         "is_gk": false,
@@ -1009,7 +1311,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:13:33.697Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/445.png"
+      "club_logo": "https://media.api-sports.io/football/teams/445.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 105,
+        "goals": 1,
+        "avg_rating": 6.657,
+        "form_score": 48,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 60,
+            "rating": 7,
+            "goals": 1
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Saudi Arabia",
+            "min": 45,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_180158",
@@ -1036,7 +1365,7 @@
       "pressure_rating": 74,
       "h2h_vs_top10": 73,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 2583,
       "ea_fc": {
         "overall": 75,
         "is_gk": false,
@@ -1079,7 +1408,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:10:42.497Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/117.png"
+      "club_logo": "https://media.api-sports.io/football/teams/117.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 7.1,
+        "form_score": 70,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 45,
+            "rating": 7.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Saudi Arabia",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_625038",
@@ -1106,7 +1462,7 @@
       "pressure_rating": 66,
       "h2h_vs_top10": 64,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 338045,
       "ea_fc": {
         "overall": 63,
         "is_gk": false,
@@ -1126,7 +1482,27 @@
       "shirt_number": 18,
       "caps": 5,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/397.png"
+      "club_logo": "https://media.api-sports.io/football/teams/397.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 77,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Saudi Arabia",
+            "min": 77,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_990821",
@@ -1195,7 +1571,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:10:50.577Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/127.png"
+      "club_logo": "https://media.api-sports.io/football/teams/127.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 16,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 16,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673488_98467",
@@ -1267,7 +1663,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:10:58.688Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/746.png"
+      "club_logo": "https://media.api-sports.io/football/teams/746.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 94,
+        "goals": 1,
+        "avg_rating": 6.615,
+        "form_score": 46,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 30,
+            "rating": 7.5,
+            "goals": 1
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Saudi Arabia",
+            "min": 64,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_652928",
@@ -1294,7 +1717,7 @@
       "pressure_rating": 75,
       "h2h_vs_top10": 73,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 16360,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1334,7 +1757,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:10:42.497Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/117.png"
+      "club_logo": "https://media.api-sports.io/football/teams/117.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 45,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673488_212574",
@@ -1406,7 +1849,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:13:49.872Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1158.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1158.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 13,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 13,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673488_580003",
@@ -1480,7 +1943,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:11:06.791Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/49.png"
+      "club_logo": "https://media.api-sports.io/football/teams/49.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673488_623887",
@@ -1549,7 +2032,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:19:09.166Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/172.png"
+      "club_logo": "https://media.api-sports.io/football/teams/172.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 74,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 74,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_307110",
@@ -1576,7 +2079,7 @@
       "pressure_rating": 67,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 2575,
       "ea_fc": {
         "overall": 71,
         "is_gk": false,
@@ -1596,7 +2099,34 @@
       "shirt_number": 25,
       "caps": 9,
       "international_goals": 1,
-      "club_logo": "https://media.api-sports.io/football/teams/2280.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2280.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 180,
+        "goals": 1,
+        "avg_rating": 7.5,
+        "form_score": 90,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 90,
+            "rating": 7.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Saudi Arabia",
+            "min": 90,
+            "rating": 7.7,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_620914",
@@ -1669,7 +2199,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:19:00.700Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/742.png"
+      "club_logo": "https://media.api-sports.io/football/teams/742.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.813,
+        "form_score": 56,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Guatemala",
+            "min": 77,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Saudi Arabia",
+            "min": 13,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     }
   ],
   "meta": {

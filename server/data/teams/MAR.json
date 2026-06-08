@@ -77,7 +77,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:28.323Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2932.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2932.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 91,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 91,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673482_542928",
@@ -151,7 +171,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:13:41.792Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/85.png"
+      "club_logo": "https://media.api-sports.io/football/teams/85.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 65,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 65,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673482_521933",
@@ -224,7 +264,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:11:27.761Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/33.png"
+      "club_logo": "https://media.api-sports.io/football/teams/33.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 95,
+        "goals": 0,
+        "avg_rating": 7.964,
+        "form_score": 99,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 29,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 66,
+            "rating": 8.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673483_541084",
@@ -251,7 +318,7 @@
       "pressure_rating": 82,
       "h2h_vs_top10": 81,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 74,
       "ea_fc": {
         "overall": 78,
         "is_gk": false,
@@ -271,7 +338,34 @@
       "shirt_number": 4,
       "caps": 73,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/543.png"
+      "club_logo": "https://media.api-sports.io/football/teams/543.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 127,
+        "goals": 0,
+        "avg_rating": 7.32,
+        "form_score": 81,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 46,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 81,
+            "rating": 7.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673482_118590",
@@ -414,7 +508,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:13:25.383Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/79.png"
+      "club_logo": "https://media.api-sports.io/football/teams/79.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.75,
+        "form_score": 52,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673483_307490",
@@ -513,7 +634,7 @@
       "pressure_rating": 79,
       "h2h_vs_top10": 78,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 129678,
       "ea_fc": {
         "overall": 75,
         "is_gk": false,
@@ -533,7 +654,34 @@
       "shirt_number": 8,
       "caps": 47,
       "international_goals": 9,
-      "club_logo": "https://media.api-sports.io/football/teams/547.png"
+      "club_logo": "https://media.api-sports.io/football/teams/547.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 109,
+        "goals": 0,
+        "avg_rating": 7.002,
+        "form_score": 65,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 64,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 45,
+            "rating": 8,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673483_537485",
@@ -607,7 +755,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:13:57.440Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2865.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2865.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 91,
+        "goals": 1,
+        "avg_rating": 6.698,
+        "form_score": 50,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 46,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673483_945882",
@@ -677,7 +852,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:14:29.164Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/541.png"
+      "club_logo": "https://media.api-sports.io/football/teams/541.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 73,
+        "goals": 1,
+        "avg_rating": 7.563,
+        "form_score": 93,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 64,
+            "rating": 7.6,
+            "goals": 1
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 9,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673483_250155",
@@ -751,7 +953,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:10:06.540Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/197.png"
+      "club_logo": "https://media.api-sports.io/football/teams/197.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 110,
+        "goals": 2,
+        "avg_rating": 7.418,
+        "form_score": 86,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 65,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 45,
+            "rating": 8.6,
+            "goals": 2
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673482_822448",
@@ -869,7 +1098,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:19:00.700Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/742.png"
+      "club_logo": "https://media.api-sports.io/football/teams/742.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 26,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 26,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673483_762293",
@@ -896,7 +1145,7 @@
       "pressure_rating": 72,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 18814,
       "ea_fc": {
         "overall": 77,
         "is_gk": false,
@@ -916,7 +1165,34 @@
       "shirt_number": 14,
       "caps": 2,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/36.png"
+      "club_logo": "https://media.api-sports.io/football/teams/36.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 130,
+        "goals": 0,
+        "avg_rating": 7.102,
+        "form_score": 70,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 64,
+            "rating": 7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 66,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673483_453303",
@@ -943,7 +1219,7 @@
       "pressure_rating": 70,
       "h2h_vs_top10": 70,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 415431,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -960,7 +1236,34 @@
       "shirt_number": 15,
       "caps": 2,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/95.png"
+      "club_logo": "https://media.api-sports.io/football/teams/95.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 72,
+        "goals": 0,
+        "avg_rating": 7.15,
+        "form_score": 72,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 27,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 45,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673483_962767",
@@ -987,7 +1290,7 @@
       "pressure_rating": 70,
       "h2h_vs_top10": 70,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 369544,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1004,7 +1307,27 @@
       "shirt_number": 16,
       "caps": 3,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/95.png"
+      "club_logo": "https://media.api-sports.io/football/teams/95.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673483_514053",
@@ -1121,7 +1444,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:11:14.035Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/52.png"
+      "club_logo": "https://media.api-sports.io/football/teams/52.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 110,
+        "goals": 0,
+        "avg_rating": 7.077,
+        "form_score": 69,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 65,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673482_723622",
@@ -1148,7 +1498,7 @@
       "pressure_rating": 66,
       "h2h_vs_top10": 64,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 146772,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1165,7 +1515,34 @@
       "shirt_number": 19,
       "caps": 16,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/1029.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1029.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 86,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 62,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 24,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673483_453674",
@@ -1192,7 +1569,7 @@
       "pressure_rating": 74,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 2722,
       "ea_fc": {
         "overall": 78,
         "is_gk": false,
@@ -1211,7 +1588,34 @@
       "club_nation": "GRE",
       "shirt_number": 20,
       "caps": 57,
-      "international_goals": 22
+      "international_goals": 22,
+      "recent_form": {
+        "matches": 2,
+        "minutes": 71,
+        "goals": 1,
+        "avg_rating": 6.754,
+        "form_score": 53,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 26,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673483_290738",
@@ -1280,7 +1684,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:18:17.404Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/169.png"
+      "club_logo": "https://media.api-sports.io/football/teams/169.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 72,
+        "goals": 0,
+        "avg_rating": 6.825,
+        "form_score": 56,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 27,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673482_800254",
@@ -1396,7 +1827,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:19:09.166Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/172.png"
+      "club_logo": "https://media.api-sports.io/football/teams/172.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 72,
+        "goals": 0,
+        "avg_rating": 7.163,
+        "form_score": 73,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 27,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 45,
+            "rating": 7.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673483_79407",
@@ -1423,7 +1881,7 @@
       "pressure_rating": 73,
       "h2h_vs_top10": 73,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 277003,
       "ea_fc": {
         "overall": 75,
         "is_gk": false,
@@ -1443,7 +1901,27 @@
       "shirt_number": 24,
       "caps": 15,
       "international_goals": 2,
-      "club_logo": "https://media.api-sports.io/football/teams/497.png"
+      "club_logo": "https://media.api-sports.io/football/teams/497.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 64,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 64,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673483_433444",
@@ -1470,7 +1948,7 @@
       "pressure_rating": 67,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 326183,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1487,7 +1965,34 @@
       "shirt_number": 25,
       "caps": 1,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/266.png"
+      "club_logo": "https://media.api-sports.io/football/teams/266.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 71,
+        "goals": 0,
+        "avg_rating": 6.817,
+        "form_score": 56,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Norway",
+            "min": 26,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673482_199357",
@@ -1559,7 +2064,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:10:06.540Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/197.png"
+      "club_logo": "https://media.api-sports.io/football/teams/197.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 65,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Madagascar",
+            "min": 65,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.225Z",
+        "trusted": true
+      }
     }
   ],
   "meta": {

@@ -76,7 +76,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:15:56.238Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/523.png"
+      "club_logo": "https://media.api-sports.io/football/teams/523.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 82,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 82,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701810_598226",
@@ -148,7 +168,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:10:44.317Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/162.png"
+      "club_logo": "https://media.api-sports.io/football/teams/162.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_703863",
@@ -175,7 +215,7 @@
       "pressure_rating": 72,
       "h2h_vs_top10": 71,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 32954,
       "ea_fc": {
         "overall": 72,
         "is_gk": false,
@@ -218,7 +258,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:47:26.146Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/10850.png"
+      "club_logo": "https://media.api-sports.io/football/teams/10850.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 15,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 15,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_642191",
@@ -290,7 +350,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:12:19.470Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/194.png"
+      "club_logo": "https://media.api-sports.io/football/teams/194.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 73,
+        "goals": 0,
+        "avg_rating": 7.5,
+        "form_score": 90,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 73,
+            "rating": 7.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701810_461706",
@@ -361,7 +441,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:47:34.437Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/292.png"
+      "club_logo": "https://media.api-sports.io/football/teams/292.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_581952",
@@ -435,7 +535,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:08.574Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/40.png"
+      "club_logo": "https://media.api-sports.io/football/teams/40.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_359122",
@@ -462,7 +582,7 @@
       "pressure_rating": 77,
       "h2h_vs_top10": 77,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 32966,
       "ea_fc": {
         "overall": 73,
         "is_gk": false,
@@ -505,7 +625,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:09:16.728Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/14430.png"
+      "club_logo": "https://media.api-sports.io/football/teams/14430.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 73,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 73,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701810_677110",
@@ -579,7 +719,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:07:55.150Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/548.png"
+      "club_logo": "https://media.api-sports.io/football/teams/548.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 83,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 83,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701810_683637",
@@ -606,7 +766,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 375930,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -646,7 +806,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:47:26.146Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/10850.png"
+      "club_logo": "https://media.api-sports.io/football/teams/10850.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 17,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 17,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_311123",
@@ -719,7 +899,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:44.375Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/169.png"
+      "club_logo": "https://media.api-sports.io/football/teams/169.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_382260",
@@ -938,7 +1138,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:06:44.848Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/93.png"
+      "club_logo": "https://media.api-sports.io/football/teams/93.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 72,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 72,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701810_163018",
@@ -1010,7 +1230,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:17:00.166Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/742.png"
+      "club_logo": "https://media.api-sports.io/football/teams/742.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_503474",
@@ -1155,7 +1395,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:13:36.972Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/209.png"
+      "club_logo": "https://media.api-sports.io/football/teams/209.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 17,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 17,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_269650",
@@ -1301,7 +1561,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:13:36.972Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/209.png"
+      "club_logo": "https://media.api-sports.io/football/teams/209.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_442558",
@@ -1375,7 +1655,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:08:24.130Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/413.png"
+      "club_logo": "https://media.api-sports.io/football/teams/413.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 1,
+        "avg_rating": 7.7,
+        "form_score": 99,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 45,
+            "rating": 7.7,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_55906",
@@ -1447,7 +1747,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:11:33.048Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/111.png"
+      "club_logo": "https://media.api-sports.io/football/teams/111.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_233777",
@@ -1520,7 +1840,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:56:54.778Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/157.png"
+      "club_logo": "https://media.api-sports.io/football/teams/157.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 76,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 76,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701810_8875",
@@ -1547,7 +1887,7 @@
       "pressure_rating": 74,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 2597,
       "ea_fc": {
         "overall": 78,
         "is_gk": false,
@@ -1590,7 +1930,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:12:19.470Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/194.png"
+      "club_logo": "https://media.api-sports.io/football/teams/194.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 83,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 83,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701810_380471",
@@ -1661,7 +2021,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:47:41.012Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/290.png"
+      "club_logo": "https://media.api-sports.io/football/teams/290.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 8,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 8,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_916046",
@@ -1734,7 +2114,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:35.897Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/164.png"
+      "club_logo": "https://media.api-sports.io/football/teams/164.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 15,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 15,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701810_925378",
@@ -1872,7 +2272,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:06:39.899Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/161.png"
+      "club_logo": "https://media.api-sports.io/football/teams/161.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 18,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Iceland",
+            "min": 18,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.223Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {
