@@ -31,7 +31,7 @@
       "pressure_rating": 69,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 51148,
       "ea_fc": {
         "overall": 71,
         "is_gk": true,
@@ -73,7 +73,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:52:54.093Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/9568.png"
+      "club_logo": "https://media.api-sports.io/football/teams/9568.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392555_728836",
@@ -147,7 +167,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:42:10.690Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/247.png"
+      "club_logo": "https://media.api-sports.io/football/teams/247.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 57,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-05",
+        "log": [
+          {
+            "date": "2026-06-05",
+            "opp": "Rep. Of Ireland",
+            "min": 12,
+            "rating": 7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392555_293163",
@@ -219,7 +266,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:42:22.266Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/70.png"
+      "club_logo": "https://media.api-sports.io/football/teams/70.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 20,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 20,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392555_495146",
@@ -246,7 +313,7 @@
       "pressure_rating": 69,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 327738,
       "ea_fc": {
         "overall": 58,
         "is_gk": false,
@@ -289,7 +356,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:42:14.028Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/5775.png"
+      "club_logo": "https://media.api-sports.io/football/teams/5775.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 71,
+        "goals": 0,
+        "avg_rating": 7.131,
+        "form_score": 72,
+        "last_match_date": "2026-06-05",
+        "log": [
+          {
+            "date": "2026-06-05",
+            "opp": "Rep. Of Ireland",
+            "min": 12,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 59,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779743392555_304280",
@@ -388,7 +482,7 @@
       "pressure_rating": 69,
       "h2h_vs_top10": 68,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 50788,
       "ea_fc": {
         "overall": 70,
         "is_gk": false,
@@ -431,7 +525,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:36:25.420Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1605.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1605.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392555_121405",
@@ -458,7 +572,7 @@
       "pressure_rating": 74,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 35570,
       "ea_fc": {
         "overall": 76,
         "is_gk": false,
@@ -501,7 +615,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:36:25.420Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1605.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1605.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 57,
+        "goals": 0,
+        "avg_rating": 6.858,
+        "form_score": 58,
+        "last_match_date": "2026-06-05",
+        "log": [
+          {
+            "date": "2026-06-05",
+            "opp": "Rep. Of Ireland",
+            "min": 12,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392555_592567",
@@ -573,7 +714,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:38:38.694Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/488.png"
+      "club_logo": "https://media.api-sports.io/football/teams/488.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 57,
+        "goals": 0,
+        "avg_rating": 6.937,
+        "form_score": 62,
+        "last_match_date": "2026-06-05",
+        "log": [
+          {
+            "date": "2026-06-05",
+            "opp": "Rep. Of Ireland",
+            "min": 12,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392557_781373",
@@ -645,7 +813,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:42:30.572Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/41.png"
+      "club_logo": "https://media.api-sports.io/football/teams/41.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 57,
+        "goals": 0,
+        "avg_rating": 6.263,
+        "form_score": 45,
+        "last_match_date": "2026-06-05",
+        "log": [
+          {
+            "date": "2026-06-05",
+            "opp": "Rep. Of Ireland",
+            "min": 12,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 45,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392557_856905",
@@ -718,7 +913,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:38:54.487Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/496.png"
+      "club_logo": "https://media.api-sports.io/football/teams/496.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 82,
+        "goals": 0,
+        "avg_rating": 6.927,
+        "form_score": 61,
+        "last_match_date": "2026-06-05",
+        "log": [
+          {
+            "date": "2026-06-05",
+            "opp": "Rep. Of Ireland",
+            "min": 12,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 70,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779743392555_217554",
@@ -791,7 +1013,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:42:38.879Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/64.png"
+      "club_logo": "https://media.api-sports.io/football/teams/64.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 57,
+        "goals": 0,
+        "avg_rating": 7.137,
+        "form_score": 72,
+        "last_match_date": "2026-06-05",
+        "log": [
+          {
+            "date": "2026-06-05",
+            "opp": "Rep. Of Ireland",
+            "min": 12,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392557_596101",
@@ -863,7 +1112,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:36:33.737Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/533.png"
+      "club_logo": "https://media.api-sports.io/football/teams/533.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392555_361497",
@@ -935,7 +1204,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:53:02.434Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/257.png"
+      "club_logo": "https://media.api-sports.io/football/teams/257.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 82,
+        "goals": 0,
+        "avg_rating": 7.241,
+        "form_score": 77,
+        "last_match_date": "2026-06-05",
+        "log": [
+          {
+            "date": "2026-06-05",
+            "opp": "Rep. Of Ireland",
+            "min": 12,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 70,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779743392555_787346",
@@ -1032,7 +1328,7 @@
       "pressure_rating": 73,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 407017,
       "ea_fc": {
         "overall": 67,
         "is_gk": false,
@@ -1075,7 +1371,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:39:03.180Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/84.png"
+      "club_logo": "https://media.api-sports.io/football/teams/84.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 31,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 31,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392555_805596",
@@ -1102,7 +1418,7 @@
       "pressure_rating": 70,
       "h2h_vs_top10": 69,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 51274,
       "ea_fc": {
         "overall": 73,
         "is_gk": true,
@@ -1144,7 +1460,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:42:46.437Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1598.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1598.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 57,
+        "goals": 0,
+        "avg_rating": 6.989,
+        "form_score": 64,
+        "last_match_date": "2026-06-05",
+        "log": [
+          {
+            "date": "2026-06-05",
+            "opp": "Rep. Of Ireland",
+            "min": 12,
+            "rating": 6.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392555_175795",
@@ -1217,7 +1560,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:36:33.737Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/533.png"
+      "club_logo": "https://media.api-sports.io/football/teams/533.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 57,
+        "goals": 0,
+        "avg_rating": 6.774,
+        "form_score": 54,
+        "last_match_date": "2026-06-05",
+        "log": [
+          {
+            "date": "2026-06-05",
+            "opp": "Rep. Of Ireland",
+            "min": 12,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392555_605919",
@@ -1506,7 +1876,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:39:11.540Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1601.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1601.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 1,
+        "avg_rating": 7.6,
+        "form_score": 95,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 45,
+            "rating": 7.6,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392555_557391",
@@ -1580,7 +1970,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:39:11.540Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1601.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1601.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 44,
+        "goals": 0,
+        "avg_rating": 6.736,
+        "form_score": 52,
+        "last_match_date": "2026-06-05",
+        "log": [
+          {
+            "date": "2026-06-05",
+            "opp": "Rep. Of Ireland",
+            "min": 12,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 32,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392555_837324",
@@ -1654,7 +2071,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:53:19.034Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/608.png"
+      "club_logo": "https://media.api-sports.io/football/teams/608.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 58,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 58,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392557_52516",
@@ -1724,7 +2161,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:43:01.556Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/265.png"
+      "club_logo": "https://media.api-sports.io/football/teams/265.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 20,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 20,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392557_167021",
@@ -1793,7 +2250,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:39:19.863Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/554.png"
+      "club_logo": "https://media.api-sports.io/football/teams/554.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-02",
+        "log": [
+          {
+            "date": "2026-06-02",
+            "opp": "Uzbekistan",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.207Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

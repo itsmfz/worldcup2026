@@ -75,7 +75,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:17:27.909Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1609.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1609.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673487_756367",
@@ -149,7 +169,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:36:09.588Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/197.png"
+      "club_logo": "https://media.api-sports.io/football/teams/197.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 117,
+        "goals": 1,
+        "avg_rating": 6.554,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 72,
+            "rating": 5.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 45,
+            "rating": 7.6,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_590932",
@@ -297,7 +344,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:48:59.580Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/35.png"
+      "club_logo": "https://media.api-sports.io/football/teams/35.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 117,
+        "goals": 0,
+        "avg_rating": 6.731,
+        "form_score": 52,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 72,
+            "rating": 7,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_921761",
@@ -371,7 +445,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:48:04.608Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/36.png"
+      "club_logo": "https://media.api-sports.io/football/teams/36.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 108,
+        "goals": 1,
+        "avg_rating": 7.175,
+        "form_score": 74,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 63,
+            "rating": 7.3,
+            "goals": 1
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_598520",
@@ -444,7 +545,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:42:10.690Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/247.png"
+      "club_logo": "https://media.api-sports.io/football/teams/247.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 76,
+        "goals": 0,
+        "avg_rating": 6.571,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 27,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 49,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_872671",
@@ -517,7 +645,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:37:57.132Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/163.png"
+      "club_logo": "https://media.api-sports.io/football/teams/163.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 73,
+        "goals": 0,
+        "avg_rating": 6.823,
+        "form_score": 56,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 28,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_652358",
@@ -590,7 +745,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:38:54.488Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/496.png"
+      "club_logo": "https://media.api-sports.io/football/teams/496.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 111,
+        "goals": 0,
+        "avg_rating": 6.612,
+        "form_score": 46,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 62,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 49,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_933551",
@@ -664,7 +846,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:36:09.588Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/197.png"
+      "club_logo": "https://media.api-sports.io/football/teams/197.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 63,
+        "goals": 0,
+        "avg_rating": 6.943,
+        "form_score": 62,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 18,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_712921",
@@ -736,7 +945,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:45:03.827Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/489.png"
+      "club_logo": "https://media.api-sports.io/football/teams/489.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 107,
+        "goals": 1,
+        "avg_rating": 7.162,
+        "form_score": 73,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 62,
+            "rating": 5.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 45,
+            "rating": 8.9,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_900719",
@@ -763,7 +999,7 @@
       "pressure_rating": 80,
       "h2h_vs_top10": 79,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 50739,
       "ea_fc": {
         "overall": 73,
         "is_gk": false,
@@ -806,7 +1042,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:17:35.481Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/14430.png"
+      "club_logo": "https://media.api-sports.io/football/teams/14430.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 18,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 18,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673487_256267",
@@ -879,7 +1135,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:17:43.681Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2242.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2242.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 111,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 62,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 49,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_327901",
@@ -906,7 +1189,7 @@
       "pressure_rating": 77,
       "h2h_vs_top10": 75,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 19023,
       "ea_fc": {
         "overall": 73,
         "is_gk": false,
@@ -949,7 +1232,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:17:50.170Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/3991.png"
+      "club_logo": "https://media.api-sports.io/football/teams/3991.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 117,
+        "goals": 0,
+        "avg_rating": 6.315,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 72,
+            "rating": 6.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_605459",
@@ -1023,7 +1333,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:17:57.482Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1603.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1603.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 104,
+        "goals": 0,
+        "avg_rating": 6.527,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 28,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 76,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_442341",
@@ -1097,7 +1434,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:18:04.889Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1595.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1595.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 67,
+        "goals": 0,
+        "avg_rating": 6.281,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 18,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 49,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_620933",
@@ -1166,7 +1530,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:36:33.738Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/533.png"
+      "club_logo": "https://media.api-sports.io/football/teams/533.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 117,
+        "goals": 0,
+        "avg_rating": 6.469,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 72,
+            "rating": 6.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_312844",
@@ -1239,7 +1630,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:52.832Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/168.png"
+      "club_logo": "https://media.api-sports.io/football/teams/168.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 121,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 72,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 49,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_417524",
@@ -1313,7 +1731,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:43:45.936Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1613.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1613.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 67,
+        "goals": 0,
+        "avg_rating": 6.673,
+        "form_score": 49,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 18,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 49,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_933552",
@@ -1457,7 +1902,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:18:13.317Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/91.png"
+      "club_logo": "https://media.api-sports.io/football/teams/91.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 121,
+        "goals": 1,
+        "avg_rating": 7.021,
+        "form_score": 66,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 72,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 49,
+            "rating": 7.2,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_87774",
@@ -1529,7 +2001,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:36:42.053Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/81.png"
+      "club_logo": "https://media.api-sports.io/football/teams/81.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 67,
+        "goals": 0,
+        "avg_rating": 6.566,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 18,
+            "rating": 6.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 49,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_255087",
@@ -1602,7 +2101,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:18:21.572Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/96.png"
+      "club_logo": "https://media.api-sports.io/football/teams/96.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 73,
+        "goals": 0,
+        "avg_rating": 6.53,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 28,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_987971",
@@ -1676,7 +2202,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:37:57.132Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/163.png"
+      "club_logo": "https://media.api-sports.io/football/teams/163.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 67,
+        "goals": 0,
+        "avg_rating": 6.388,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 18,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 49,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673487_126894",
@@ -1749,7 +2302,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:18:29.769Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1604.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1604.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Germany",
+            "min": 90,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673488_803868",
@@ -1822,7 +2395,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:38:46.256Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1607.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1607.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 49,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Senegal",
+            "min": 49,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.238Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673488_338252",

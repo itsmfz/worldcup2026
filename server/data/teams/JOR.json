@@ -31,7 +31,7 @@
       "pressure_rating": 74,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 140607,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -71,7 +71,34 @@
         "matched": false,
         "enriched_at": "2026-05-21T23:58:13.528Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4532.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4532.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 134,
+        "goals": 0,
+        "avg_rating": 6.828,
+        "form_score": 56,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Colombia",
+            "min": 46,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Switzerland",
+            "min": 88,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701818_560012",
@@ -165,7 +192,7 @@
       "pressure_rating": 73,
       "h2h_vs_top10": 70,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 310835,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -186,6 +213,26 @@
         "source": "api-football",
         "matched": false,
         "enriched_at": "2026-05-22T00:00:26.059Z"
+      },
+      "recent_form": {
+        "matches": 1,
+        "minutes": 46,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Colombia",
+            "min": 46,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
       }
     },
     {
@@ -280,7 +327,7 @@
       "pressure_rating": 76,
       "h2h_vs_top10": 73,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 53900,
       "ea_fc": {
         "overall": 62,
         "is_gk": false,
@@ -323,7 +370,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:05:54.722Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2749.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2749.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 134,
+        "goals": 0,
+        "avg_rating": 6.172,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Colombia",
+            "min": 46,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Switzerland",
+            "min": 88,
+            "rating": 6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701818_459248",
@@ -398,7 +472,7 @@
       "pressure_rating": 70,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 72142,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -438,7 +512,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:06:12.855Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/976.png"
+      "club_logo": "https://media.api-sports.io/football/teams/976.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 10,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Switzerland",
+            "min": 10,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701818_626411",
@@ -574,7 +668,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:06:07.126Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2898.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2898.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 91,
+        "goals": 0,
+        "avg_rating": 6.348,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Colombia",
+            "min": 46,
+            "rating": 6.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Switzerland",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701819_842111",
@@ -710,7 +831,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:05:03.416Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1036.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1036.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 89,
+        "goals": 1,
+        "avg_rating": 7.07,
+        "form_score": 68,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Colombia",
+            "min": 46,
+            "rating": 6.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Switzerland",
+            "min": 43,
+            "rating": 8,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701818_786050",
@@ -847,7 +995,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:13.529Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4532.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4532.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Switzerland",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701818_155614",
@@ -944,7 +1112,7 @@
       "pressure_rating": 72,
       "h2h_vs_top10": 69,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 164214,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -984,7 +1152,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:09:09.322Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/17457.png"
+      "club_logo": "https://media.api-sports.io/football/teams/17457.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 43,
+        "goals": 0,
+        "avg_rating": 6,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Switzerland",
+            "min": 43,
+            "rating": 6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701818_566853",
@@ -1011,7 +1199,7 @@
       "pressure_rating": 66,
       "h2h_vs_top10": 64,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 102538,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1051,7 +1239,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:47:22.943Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2508.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2508.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Switzerland",
+            "min": 45,
+            "rating": 6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701818_842505",
@@ -1121,7 +1329,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:13.528Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4532.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4532.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 89,
+        "goals": 0,
+        "avg_rating": 6.958,
+        "form_score": 63,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Colombia",
+            "min": 46,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Switzerland",
+            "min": 43,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701819_310177",
@@ -1287,7 +1522,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 310785,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1327,7 +1562,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:05:59.667Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/8009.png"
+      "club_logo": "https://media.api-sports.io/football/teams/8009.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 124,
+        "goals": 0,
+        "avg_rating": 5.997,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Colombia",
+            "min": 46,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Switzerland",
+            "min": 78,
+            "rating": 5.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701818_493186",
@@ -1511,7 +1773,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:13.528Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4532.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4532.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 123,
+        "goals": 0,
+        "avg_rating": 6.162,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Colombia",
+            "min": 46,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Switzerland",
+            "min": 77,
+            "rating": 5.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701819_916171",
@@ -1693,7 +1982,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:13:20.274Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2930.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2930.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 43,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Switzerland",
+            "min": 43,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.222Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

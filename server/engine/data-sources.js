@@ -48,17 +48,29 @@ function usableRealStats(player) {
   return r;
 }
 
+// Recent international warm-up form, only when there's a real sample. This is
+// the freshest "current form" signal — it outranks the club-season baseline.
+function usableRecentForm(player) {
+  const rf = player.recent_form;
+  if (!rf || rf.trusted === false) return null;
+  if (rf.minutes != null && rf.minutes < 60) return null;
+  if (typeof rf.form_score !== 'number') return null;
+  return rf;
+}
+
 // Returns a normalized stat block for one player, regardless of data source.
 function resolveStats(player) {
   const r = usableRealStats(player) || {};
   const hasReal = Object.keys(r).length > 0;
+  const recent = usableRecentForm(player);
   return {
     rating: pick(r.rating, player.rating, 75),
     // a paid feed's xG/xA is preferred over raw goals when present
     goals_per_90: pick(r.xg_per_90, r.goals_per_90, player.goals_per_90, 0.1),
     assists_per_90: pick(r.xa_per_90, r.assists_per_90, player.assists_per_90, 0.08),
     defensive_actions_per_90: pick(r.defensive_actions_per_90, player.defensive_actions_per_90, 5),
-    form_score: pick(r.form_score, player.form_score, 70),
+    // Form prefers RECENT national-team matches, then club-season, then default.
+    form_score: pick(recent?.form_score, r.form_score, player.form_score, 70),
     pressure_rating: pick(r.pressure_rating, player.pressure_rating, 70),
     set_piece_threat: pick(r.set_piece_threat, player.set_piece_threat, 45),
     big_tournament_performance: pick(r.big_tournament_performance, player.big_tournament_performance, 70),
@@ -72,6 +84,7 @@ function resolveStats(player) {
     conversion: clamp(pick(r.conversion, player.conversion, 0.12), 0, 0.5),
     cards_per_90: clamp(pick(r.cards_per_90, player.cards_per_90, 0.25), 0, 2),
     source: hasReal ? 'paid-api' : 'estimated',
+    form_source: recent ? 'recent-friendlies' : (r.form_score != null ? 'club-season' : 'estimated'),
   };
 }
 

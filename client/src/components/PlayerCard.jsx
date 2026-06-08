@@ -25,8 +25,16 @@ export default function PlayerCard({ player, onEdit, onDelete }) {
   // engine's usability guard, so we only trust it when that flag is set —
   // otherwise the top-level estimate (e.g. form 70) is the honest number.
   const real = player.real_stats?.matched ? player.real_stats : null;
-  const form = typeof real?.form_score === 'number' ? real.form_score : (player.form_score || 0);
   const goalsP90 = typeof real?.goals_per_90 === 'number' ? real.goals_per_90 : (player.goals_per_90 || 0);
+
+  // Form priority: recent national-team warm-ups > club-season baseline > seed default.
+  const recent = player.recent_form?.trusted ? player.recent_form : null;
+  const form = recent ? recent.form_score
+    : (typeof real?.form_score === 'number' ? real.form_score : (player.form_score || 0));
+  const formTitle = recent
+    ? `Current form — ${recent.matches} recent warm-up${recent.matches > 1 ? 's' : ''}: `
+      + recent.log.map(l => `${l.opp} ${l.rating}${l.goals ? ` (${l.goals}g)` : ''}`).join(' · ')
+    : (real ? 'Form from 2022-25 club seasons' : 'Estimated — no recent or enriched data');
 
   return (
     <div className="card card-hover">
@@ -52,8 +60,10 @@ export default function PlayerCard({ player, onEdit, onDelete }) {
                 ? `Ability estimate (engine value). Real 2022-25 avg match rating: ${Number(real.avg_rating).toFixed(2)}/10`
                 : 'Ability estimate from caps + international goals'} />
             <Stat value={Number(goalsP90).toFixed(2)} label="Goals / match" title="Goals per 90 minutes" />
-            <Stat value={form} label="Form" title={real ? 'Recent form from API-Football (2022-25 avg match rating)' : 'Estimated — no enriched data for this player'} />
-            {player.real_stats?.matched && <Stat value="✓" label="2022-25 data" title="Enriched from API-Football" />}
+            <Stat value={form} label={recent ? 'Form ●' : 'Form'} title={formTitle} accent={!!recent} />
+            {recent
+              ? <Stat value={`${recent.matches}`} label="warm-ups" title={formTitle} />
+              : player.real_stats?.matched && <Stat value="✓" label="2022-25 data" title="Enriched from API-Football" />}
           </div>
         </div>
         <div className="flex flex-col gap-1 shrink-0">
@@ -85,10 +95,10 @@ export default function PlayerCard({ player, onEdit, onDelete }) {
   );
 }
 
-function Stat({ value, label, title }) {
+function Stat({ value, label, title, accent }) {
   return (
     <span className="flex flex-col leading-tight" title={title}>
-      <span className="text-sm font-semibold">{value}</span>
+      <span className="text-sm font-semibold" style={accent ? { color: 'var(--accent)' } : undefined}>{value}</span>
       <span className="label" style={{ fontSize: 9 }}>{label}</span>
     </span>
   );

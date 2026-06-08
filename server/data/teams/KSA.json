@@ -220,7 +220,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:30.483Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2932.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2932.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_149852",
@@ -293,7 +313,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:38.754Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2939.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2939.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_754448",
@@ -364,7 +404,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:30.483Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2932.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2932.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 5.9,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 90,
+            "rating": 5.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779743392577_88312",
@@ -438,7 +498,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:30.484Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2932.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2932.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_368576",
@@ -465,7 +545,7 @@
       "pressure_rating": 69,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 306380,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -486,6 +566,26 @@
         "source": "api-football",
         "matched": false,
         "enriched_at": "2026-06-01T06:35:31.354Z"
+      },
+      "recent_form": {
+        "matches": 1,
+        "minutes": 73,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 73,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
       }
     },
     {
@@ -587,7 +687,7 @@
       "pressure_rating": 74,
       "h2h_vs_top10": 71,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 44324,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -627,7 +727,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:36:01.204Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2870.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2870.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 74,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 74,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779743392577_245054",
@@ -701,7 +821,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:30.483Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2932.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2932.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_742066",
@@ -917,7 +1057,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:38.754Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2939.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2939.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 90,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779743392577_346825",
@@ -944,7 +1104,7 @@
       "pressure_rating": 67,
       "h2h_vs_top10": 65,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 44335,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -984,7 +1144,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:36:17.865Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1572.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1572.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 12,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 12,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_33846",
@@ -1058,7 +1238,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:38.754Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2939.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2939.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_413334",
@@ -1201,7 +1401,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:47:57.324Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2934.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2934.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 16,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 16,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_696871",
@@ -1228,7 +1448,7 @@
       "pressure_rating": 64,
       "h2h_vs_top10": 63,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 43953,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1268,7 +1488,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:07:34.562Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/10513.png"
+      "club_logo": "https://media.api-sports.io/football/teams/10513.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 17,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 17,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_381291",
@@ -1340,7 +1580,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:38.755Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2939.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2939.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 16,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 16,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392577_712770",
@@ -1412,7 +1672,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:30.484Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2932.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2932.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 28,
+        "goals": 1,
+        "avg_rating": 8,
+        "form_score": 99,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 28,
+            "rating": 8,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779743392576_446679",
@@ -1439,7 +1719,7 @@
       "pressure_rating": 73,
       "h2h_vs_top10": 70,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 44411,
       "ea_fc": {
         "overall": 69,
         "is_gk": true,
@@ -1481,7 +1761,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:07:20.523Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/26357.png"
+      "club_logo": "https://media.api-sports.io/football/teams/26357.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 7.7,
+        "form_score": 99,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 90,
+            "rating": 7.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779743392577_645635",
@@ -1602,7 +1902,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:30.483Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2932.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2932.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 73,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 73,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779743392577_979857",
@@ -1673,7 +1993,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:30.483Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2932.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2932.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 84,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 84,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779743392577_827643",
@@ -1748,7 +2088,7 @@
       "pressure_rating": 65,
       "h2h_vs_top10": 63,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 403087,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1769,6 +2109,26 @@
         "source": "api-football",
         "matched": false,
         "enriched_at": "2026-06-01T06:35:31.354Z"
+      },
+      "recent_form": {
+        "matches": 1,
+        "minutes": 62,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Ecuador",
+            "min": 62,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
       }
     }
   ],

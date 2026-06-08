@@ -75,7 +75,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:03:21.772Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/65.png"
+      "club_logo": "https://media.api-sports.io/football/teams/65.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 90,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701806_384068",
@@ -148,7 +168,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:11:07.955Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/55.png"
+      "club_logo": "https://media.api-sports.io/football/teams/55.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 107,
+        "goals": 0,
+        "avg_rating": 6.942,
+        "form_score": 62,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 62,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701806_287975",
@@ -219,7 +266,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:08.575Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/40.png"
+      "club_logo": "https://media.api-sports.io/football/teams/40.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 122,
+        "goals": 0,
+        "avg_rating": 6.942,
+        "form_score": 62,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 77,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701806_934862",
@@ -292,7 +366,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:06:55.706Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/492.png"
+      "club_logo": "https://media.api-sports.io/football/teams/492.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 70,
+        "goals": 1,
+        "avg_rating": 8.5,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 70,
+            "rating": 8.5,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701806_667808",
@@ -364,7 +458,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:14:11.756Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/249.png"
+      "club_logo": "https://media.api-sports.io/football/teams/249.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 125,
+        "goals": 0,
+        "avg_rating": 7.072,
+        "form_score": 69,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 80,
+            "rating": 7,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701806_939011",
@@ -436,7 +557,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:48.626Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/247.png"
+      "club_logo": "https://media.api-sports.io/football/teams/247.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701806_637309",
@@ -510,7 +651,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:37.551Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/66.png"
+      "club_logo": "https://media.api-sports.io/football/teams/66.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673483_653924",
@@ -579,7 +740,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:37:34.895Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/33.png"
+      "club_logo": "https://media.api-sports.io/football/teams/33.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 55,
+        "goals": 0,
+        "avg_rating": 6.545,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 10,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701806_354608",
@@ -606,7 +794,7 @@
       "pressure_rating": 79,
       "h2h_vs_top10": 78,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 45307,
       "ea_fc": {
         "overall": 69,
         "is_gk": false,
@@ -649,7 +837,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:14:16.641Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/15402.png"
+      "club_logo": "https://media.api-sports.io/football/teams/15402.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701806_834878",
@@ -721,7 +929,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:12:27.844Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/503.png"
+      "club_logo": "https://media.api-sports.io/football/teams/503.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 62,
+        "goals": 2,
+        "avg_rating": 9.2,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 62,
+            "rating": 9.2,
+            "goals": 2
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701806_19878",
@@ -795,7 +1023,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:05:53.511Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/35.png"
+      "club_logo": "https://media.api-sports.io/football/teams/35.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 135,
+        "goals": 1,
+        "avg_rating": 7.767,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 90,
+            "rating": 8.2,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_100349",
@@ -866,7 +1121,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:07:04.050Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/257.png"
+      "club_logo": "https://media.api-sports.io/football/teams/257.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 13,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 13,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701806_12051",
@@ -940,7 +1215,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:47:57.324Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2934.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2934.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 80,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 80,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701806_956059",
@@ -1014,7 +1309,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:42:30.572Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/41.png"
+      "club_logo": "https://media.api-sports.io/football/teams/41.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 28,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 28,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701806_387110",
@@ -1088,7 +1403,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:07:04.050Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/257.png"
+      "club_logo": "https://media.api-sports.io/football/teams/257.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 55,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 10,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701806_87908",
@@ -1160,7 +1502,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:49:23.773Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1837.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1837.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 55,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 10,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701806_906353",
@@ -1229,7 +1598,34 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:05:53.511Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/35.png"
+      "club_logo": "https://media.api-sports.io/football/teams/35.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 107,
+        "goals": 0,
+        "avg_rating": 6.995,
+        "form_score": 65,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 62,
+            "rating": 7.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701806_183694",
@@ -1256,7 +1652,7 @@
       "pressure_rating": 73,
       "h2h_vs_top10": 73,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 8794,
       "ea_fc": {
         "overall": 71,
         "is_gk": false,
@@ -1299,7 +1695,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:14:20.748Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/15422.png"
+      "club_logo": "https://media.api-sports.io/football/teams/15422.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 73,
+        "goals": 0,
+        "avg_rating": 6.423,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 28,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.233Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701806_819797",
@@ -1373,7 +1796,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:21.622Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/500.png"
+      "club_logo": "https://media.api-sports.io/football/teams/500.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 80,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 80,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.233Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701806_589574",
@@ -1447,7 +1890,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:38:30.409Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/254.png"
+      "club_logo": "https://media.api-sports.io/football/teams/254.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 139,
+        "goals": 3,
+        "avg_rating": 8.454,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 62,
+            "rating": 7.9,
+            "goals": 1
+          },
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 77,
+            "rating": 8.9,
+            "goals": 2
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.233Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_666044",
@@ -1520,7 +1990,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:38:30.408Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/254.png"
+      "club_logo": "https://media.api-sports.io/football/teams/254.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 77,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 77,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.233Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701806_453844",
@@ -1594,7 +2084,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:14:58.333Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/45.png"
+      "club_logo": "https://media.api-sports.io/football/teams/45.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.233Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701806_586922",
@@ -1621,7 +2131,7 @@
       "pressure_rating": 80,
       "h2h_vs_top10": 79,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 19077,
       "ea_fc": {
         "overall": 72,
         "is_gk": false,
@@ -1664,7 +2174,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:35:45.341Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7200.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7200.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 110,
+        "goals": 0,
+        "avg_rating": 7.609,
+        "form_score": 95,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 20,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 90,
+            "rating": 7.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.233Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701806_245057",
@@ -1738,7 +2275,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:48.626Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/247.png"
+      "club_logo": "https://media.api-sports.io/football/teams/247.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 41,
+        "goals": 0,
+        "avg_rating": 6.968,
+        "form_score": 63,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 28,
+            "rating": 7,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 13,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.233Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701806_205446",
@@ -1807,7 +2371,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:17:19.181Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/250.png"
+      "club_logo": "https://media.api-sports.io/football/teams/250.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 76,
+        "goals": 1,
+        "avg_rating": 7.911,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Bolivia",
+            "min": 28,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 48,
+            "rating": 8.5,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.233Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701806_897480",
@@ -1879,7 +2470,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:43:54.112Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/620.png"
+      "club_logo": "https://media.api-sports.io/football/teams/620.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-30",
+        "log": [
+          {
+            "date": "2026-05-30",
+            "opp": "Curaçao",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.233Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

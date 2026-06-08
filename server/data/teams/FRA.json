@@ -150,7 +150,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:03:13.316Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/49.png"
+      "club_logo": "https://media.api-sports.io/football/teams/49.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 24,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 24,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701814_699246",
@@ -224,7 +244,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:37.550Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/66.png"
+      "club_logo": "https://media.api-sports.io/football/teams/66.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701815_681175",
@@ -298,7 +338,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:56:54.776Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/157.png"
+      "club_logo": "https://media.api-sports.io/football/teams/157.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701814_522087",
@@ -372,7 +432,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:11:00.201Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/529.png"
+      "club_logo": "https://media.api-sports.io/football/teams/529.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 66,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 66,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701815_748755",
@@ -441,7 +521,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:03:38.904Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/497.png"
+      "club_logo": "https://media.api-sports.io/football/teams/497.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 23,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 23,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701815_445627",
@@ -589,7 +689,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:10.603Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/541.png"
+      "club_logo": "https://media.api-sports.io/football/teams/541.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701815_511168",
@@ -616,7 +736,7 @@
       "pressure_rating": 82,
       "h2h_vs_top10": 82,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 21509,
       "ea_fc": {
         "overall": 83,
         "is_gk": false,
@@ -659,7 +779,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:01:13.077Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7533.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7533.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 89,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 89,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701815_462837",
@@ -732,7 +872,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:10.603Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/541.png"
+      "club_logo": "https://media.api-sports.io/football/teams/541.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701815_394408",
@@ -804,7 +964,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:56:54.776Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/157.png"
+      "club_logo": "https://media.api-sports.io/football/teams/157.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701815_392624",
@@ -950,7 +1130,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:36.361Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/611.png"
+      "club_logo": "https://media.api-sports.io/football/teams/611.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701815_946884",
@@ -1019,7 +1219,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:25.396Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/489.png"
+      "club_logo": "https://media.api-sports.io/football/teams/489.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 67,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 67,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701815_968153",
@@ -1093,7 +1313,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:08.574Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/40.png"
+      "club_logo": "https://media.api-sports.io/football/teams/40.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 67,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 67,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701814_541143",
@@ -1166,7 +1406,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:25.395Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/489.png"
+      "club_logo": "https://media.api-sports.io/football/teams/489.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 90,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701815_647412",
@@ -1314,7 +1574,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:02.992Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/85.png"
+      "club_logo": "https://media.api-sports.io/football/teams/85.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 12,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 12,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701814_973193",
@@ -1386,7 +1666,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:08:47.235Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2932.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2932.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701815_279752",
@@ -1533,7 +1833,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:02.992Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/85.png"
+      "club_logo": "https://media.api-sports.io/football/teams/85.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 23,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 23,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701815_488314",
@@ -1607,7 +1927,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:52.150Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/52.png"
+      "club_logo": "https://media.api-sports.io/football/teams/52.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701814_883567",
@@ -1750,7 +2090,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:28.134Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 78,
+        "goals": 1,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 78,
+            "rating": 7.3,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701815_672124",
@@ -1824,7 +2184,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:39.364Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/91.png"
+      "club_logo": "https://media.api-sports.io/football/teams/91.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701815_684726",
@@ -1897,7 +2277,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:52.150Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/52.png"
+      "club_logo": "https://media.api-sports.io/football/teams/52.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "Ivory Coast",
+            "min": 45,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.218Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

@@ -149,7 +149,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:52.150Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/52.png"
+      "club_logo": "https://media.api-sports.io/football/teams/52.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 46,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Jordan",
+            "min": 46,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701819_911565",
@@ -223,7 +243,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:21.621Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/500.png"
+      "club_logo": "https://media.api-sports.io/football/teams/500.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 46,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Jordan",
+            "min": 46,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701819_514194",
@@ -250,7 +290,7 @@
       "pressure_rating": 75,
       "h2h_vs_top10": 73,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 30,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -290,7 +330,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:17:47.349Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/453.png"
+      "club_logo": "https://media.api-sports.io/football/teams/453.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 48,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Costa Rica",
+            "min": 48,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701820_555069",
@@ -429,7 +489,27 @@
         "matched": false,
         "enriched_at": "2026-05-21T23:59:02.504Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/211.png"
+      "club_logo": "https://media.api-sports.io/football/teams/211.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 48,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Costa Rica",
+            "min": 48,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701820_891796",
@@ -501,7 +581,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:56:54.776Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/157.png"
+      "club_logo": "https://media.api-sports.io/football/teams/157.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 94,
+        "goals": 1,
+        "avg_rating": 7.781,
+        "form_score": 99,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Jordan",
+            "min": 46,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Costa Rica",
+            "min": 48,
+            "rating": 9.2,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701820_701598",
@@ -528,7 +635,7 @@
       "pressure_rating": 70,
       "h2h_vs_top10": 69,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 5994,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -568,7 +675,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:04:31.041Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/127.png"
+      "club_logo": "https://media.api-sports.io/football/teams/127.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 48,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Costa Rica",
+            "min": 48,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701820_587849",
@@ -666,7 +793,7 @@
       "pressure_rating": 83,
       "h2h_vs_top10": 80,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 517,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -706,7 +833,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:18:12.245Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1612.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1612.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 46,
+        "goals": 0,
+        "avg_rating": 7.5,
+        "form_score": 90,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Jordan",
+            "min": 46,
+            "rating": 7.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701820_209913",
@@ -733,7 +880,7 @@
       "pressure_rating": 72,
       "h2h_vs_top10": 71,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 13708,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -773,7 +920,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:00:47.870Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/121.png"
+      "club_logo": "https://media.api-sports.io/football/teams/121.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 46,
+        "goals": 1,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Jordan",
+            "min": 46,
+            "rating": 7.3,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701819_345966",
@@ -800,7 +967,7 @@
       "pressure_rating": 72,
       "h2h_vs_top10": 70,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 2482,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -840,7 +1007,34 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:17:30.846Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1937.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1937.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 94,
+        "goals": 0,
+        "avg_rating": 6.402,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Jordan",
+            "min": 46,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Costa Rica",
+            "min": 48,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701819_376978",
@@ -986,7 +1180,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:55:01.974Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4665.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4665.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 94,
+        "goals": 0,
+        "avg_rating": 6.704,
+        "form_score": 50,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Jordan",
+            "min": 46,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Costa Rica",
+            "min": 48,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701820_618638",
@@ -1127,7 +1348,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:52.150Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/52.png"
+      "club_logo": "https://media.api-sports.io/football/teams/52.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 46,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Jordan",
+            "min": 46,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701819_305053",
@@ -1201,7 +1442,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:17:54.842Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/798.png"
+      "club_logo": "https://media.api-sports.io/football/teams/798.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 94,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Jordan",
+            "min": 46,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Costa Rica",
+            "min": 48,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701819_830479",
@@ -1272,7 +1540,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:05:11.576Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2295.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2295.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 48,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Costa Rica",
+            "min": 48,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701821_51070",
@@ -1345,7 +1633,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:05.562Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/543.png"
+      "club_logo": "https://media.api-sports.io/football/teams/543.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 48,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Costa Rica",
+            "min": 48,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701820_758046",
@@ -1636,7 +1944,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:19.704Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/645.png"
+      "club_logo": "https://media.api-sports.io/football/teams/645.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 94,
+        "goals": 1,
+        "avg_rating": 7.46,
+        "form_score": 88,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Jordan",
+            "min": 46,
+            "rating": 7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Costa Rica",
+            "min": 48,
+            "rating": 7.9,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701819_185941",
@@ -1778,7 +2113,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:52.571Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/228.png"
+      "club_logo": "https://media.api-sports.io/football/teams/228.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 46,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-07",
+        "log": [
+          {
+            "date": "2026-06-07",
+            "opp": "Jordan",
+            "min": 46,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701821_877928",
@@ -1805,7 +2160,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 345748,
       "ea_fc": {
         "overall": 70,
         "is_gk": false,
@@ -1848,7 +2203,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:11:48.483Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/133.png"
+      "club_logo": "https://media.api-sports.io/football/teams/133.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 48,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Costa Rica",
+            "min": 48,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.210Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

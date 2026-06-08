@@ -77,7 +77,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:02:17.411Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1305.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1305.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 95,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 95,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054379_898480",
@@ -150,7 +170,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:02:34.788Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/77.png"
+      "club_logo": "https://media.api-sports.io/football/teams/77.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 60,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 60,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054379_621750",
@@ -288,7 +328,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:40:01.519Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1158.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1158.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 60,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 60,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054379_296719",
@@ -360,7 +420,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:46:48.261Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/606.png"
+      "club_logo": "https://media.api-sports.io/football/teams/606.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 95,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 95,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054379_128543",
@@ -567,7 +647,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:02:41.413Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/102.png"
+      "club_logo": "https://media.api-sports.io/football/teams/102.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 60,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 60,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054379_845365",
@@ -594,7 +694,7 @@
       "pressure_rating": 75,
       "h2h_vs_top10": 72,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 45020,
       "ea_fc": {
         "overall": 68,
         "is_gk": false,
@@ -637,7 +737,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:02:44.026Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2712.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2712.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 34,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 34,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054379_608862",
@@ -664,7 +784,7 @@
       "pressure_rating": 73,
       "h2h_vs_top10": 73,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 20665,
       "ea_fc": {
         "overall": 75,
         "is_gk": false,
@@ -707,7 +827,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:00:14.546Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/15433.png"
+      "club_logo": "https://media.api-sports.io/football/teams/15433.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 95,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 95,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054380_947685",
@@ -776,7 +916,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:39:28.197Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1597.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1597.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 60,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 60,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054379_839456",
@@ -870,7 +1030,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 102505,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -910,7 +1070,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:02:53.460Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4042.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4042.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 35,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 35,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054379_222414",
@@ -1052,7 +1232,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:03:27.392Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/419.png"
+      "club_logo": "https://media.api-sports.io/football/teams/419.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 60,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 60,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054380_321590",
@@ -1125,7 +1325,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:03:35.619Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/651.png"
+      "club_logo": "https://media.api-sports.io/football/teams/651.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 35,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 35,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054379_884096",
@@ -1198,7 +1418,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:47:02.194Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1599.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1599.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 85,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 85,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054380_451042",
@@ -1268,7 +1508,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:55.796Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/746.png"
+      "club_logo": "https://media.api-sports.io/football/teams/746.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 60,
+        "goals": 1,
+        "avg_rating": 7.7,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 60,
+            "rating": 7.7,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054380_364105",
@@ -1406,7 +1666,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:11:16.173Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1007.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1007.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 61,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 61,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054380_164373",
@@ -1478,7 +1758,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:16:30.137Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/108.png"
+      "club_logo": "https://media.api-sports.io/football/teams/108.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 35,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 35,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054379_629670",
@@ -1550,7 +1850,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:02:50.223Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/631.png"
+      "club_logo": "https://media.api-sports.io/football/teams/631.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 35,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 35,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054379_578275",
@@ -1687,7 +2007,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:03:00.860Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/600.png"
+      "club_logo": "https://media.api-sports.io/football/teams/600.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 35,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 35,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054379_361804",
@@ -1756,7 +2096,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:03:19.935Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/10550.png"
+      "club_logo": "https://media.api-sports.io/football/teams/10550.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 35,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Peru",
+            "min": 35,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.221Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054379_450671",

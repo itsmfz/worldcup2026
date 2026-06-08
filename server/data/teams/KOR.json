@@ -75,7 +75,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:47:34.437Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/292.png"
+      "club_logo": "https://media.api-sports.io/football/teams/292.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701801_617637",
@@ -149,7 +169,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:08:02.750Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/397.png"
+      "club_logo": "https://media.api-sports.io/football/teams/397.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 107,
+        "goals": 0,
+        "avg_rating": 7.074,
+        "form_score": 69,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Trinidad and Tobago",
+            "min": 62,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780464500380_44923",
@@ -267,7 +314,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:56:54.778Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/157.png"
+      "club_logo": "https://media.api-sports.io/football/teams/157.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 94,
+        "goals": 0,
+        "avg_rating": 7.098,
+        "form_score": 70,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 62,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Trinidad and Tobago",
+            "min": 32,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701801_184393",
@@ -406,7 +480,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:13:36.973Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/209.png"
+      "club_logo": "https://media.api-sports.io/football/teams/209.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 94,
+        "goals": 0,
+        "avg_rating": 7.37,
+        "form_score": 84,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 62,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Trinidad and Tobago",
+            "min": 32,
+            "rating": 7.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701801_486436",
@@ -433,7 +534,7 @@
       "pressure_rating": 84,
       "h2h_vs_top10": 81,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 186,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -473,7 +574,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:36:25.420Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1605.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1605.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 89,
+        "goals": 2,
+        "avg_rating": 7.806,
+        "form_score": 99,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 27,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Trinidad and Tobago",
+            "min": 62,
+            "rating": 8.2,
+            "goals": 2
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701801_492217",
@@ -616,7 +744,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:08:02.750Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/397.png"
+      "club_logo": "https://media.api-sports.io/football/teams/397.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 96,
+        "goals": 2,
+        "avg_rating": 7.188,
+        "form_score": 74,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 63,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Trinidad and Tobago",
+            "min": 33,
+            "rating": 8.5,
+            "goals": 2
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701801_656305",
@@ -690,7 +845,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:35.897Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/164.png"
+      "club_logo": "https://media.api-sports.io/football/teams/164.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 112,
+        "goals": 0,
+        "avg_rating": 7.087,
+        "form_score": 69,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 63,
+            "rating": 7,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Trinidad and Tobago",
+            "min": 49,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701801_376599",
@@ -717,7 +899,7 @@
       "pressure_rating": 83,
       "h2h_vs_top10": 82,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 24888,
       "ea_fc": {
         "overall": 78,
         "is_gk": false,
@@ -760,7 +942,34 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:00:14.546Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/15433.png"
+      "club_logo": "https://media.api-sports.io/football/teams/15433.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 96,
+        "goals": 1,
+        "avg_rating": 6.703,
+        "form_score": 50,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 63,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Trinidad and Tobago",
+            "min": 33,
+            "rating": 6.9,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701801_621070",
@@ -787,7 +996,7 @@
       "pressure_rating": 65,
       "h2h_vs_top10": 64,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 34374,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -827,7 +1036,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:40:58.817Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2762.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2762.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701801_51959",
@@ -854,7 +1083,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 237220,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -894,7 +1123,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:06:59.769Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1766.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1766.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 7.7,
+        "form_score": 99,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 90,
+            "rating": 7.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673478_583709",
@@ -1034,7 +1283,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:06:53.208Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2750.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2750.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 61,
+        "goals": 0,
+        "avg_rating": 7.9,
+        "form_score": 99,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Trinidad and Tobago",
+            "min": 61,
+            "rating": 7.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701801_712692",
@@ -1178,7 +1447,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:13:45.208Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/75.png"
+      "club_logo": "https://media.api-sports.io/football/teams/75.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 62,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Trinidad and Tobago",
+            "min": 62,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701801_63296",
@@ -1250,7 +1539,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:07:27.625Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/549.png"
+      "club_logo": "https://media.api-sports.io/football/teams/549.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 27,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 27,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701801_264212",
@@ -1324,7 +1633,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:02.993Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/85.png"
+      "club_logo": "https://media.api-sports.io/football/teams/85.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 27,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 27,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701801_396416",
@@ -1398,7 +1727,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:48.624Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/247.png"
+      "club_logo": "https://media.api-sports.io/football/teams/247.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 27,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 27,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701801_69173",
@@ -1471,7 +1820,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:47:49.196Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2767.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2767.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 94,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Trinidad and Tobago",
+            "min": 94,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701801_398103",
@@ -1592,7 +1961,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:37:57.132Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/163.png"
+      "club_logo": "https://media.api-sports.io/football/teams/163.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 89,
+        "goals": 0,
+        "avg_rating": 6.763,
+        "form_score": 53,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 28,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Trinidad and Tobago",
+            "min": 61,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701801_53713",
@@ -1662,7 +2058,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:40:58.818Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2762.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2762.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 73,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 28,
+            "rating": 7,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Trinidad and Tobago",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701801_111637",
@@ -1803,7 +2226,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:47:49.197Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2767.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2767.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 157,
+        "goals": 1,
+        "avg_rating": 7.56,
+        "form_score": 93,
+        "last_match_date": "2026-06-04",
+        "log": [
+          {
+            "date": "2026-06-04",
+            "opp": "El Salvador",
+            "min": 63,
+            "rating": 7.5,
+            "goals": 1
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Trinidad and Tobago",
+            "min": 94,
+            "rating": 7.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.224Z",
+        "trusted": true
+      }
     }
   ],
   "meta": {

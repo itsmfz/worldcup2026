@@ -73,7 +73,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:09:40.169Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2897.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2897.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 180,
+        "goals": 0,
+        "avg_rating": 7.1,
+        "form_score": 70,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 90,
+            "rating": 7.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 90,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701802_362606",
@@ -144,7 +171,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:02:52.358Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2895.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2895.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 180,
+        "goals": 0,
+        "avg_rating": 7.7,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 90,
+            "rating": 7.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 90,
+            "rating": 7.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701802_589612",
@@ -215,7 +269,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:08:38.896Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2900.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2900.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 12,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-28",
+        "log": [
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 12,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701802_952954",
@@ -285,7 +359,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:14:50.940Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2905.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2905.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 157,
+        "goals": 0,
+        "avg_rating": 7.051,
+        "form_score": 68,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 79,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 78,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701802_748657",
@@ -355,7 +456,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:09:40.170Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2897.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2897.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 137,
+        "goals": 0,
+        "avg_rating": 6.542,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 79,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 58,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701802_279417",
@@ -453,7 +581,7 @@
       "pressure_rating": 73,
       "h2h_vs_top10": 71,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 2542,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -493,7 +621,34 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:09:40.170Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2897.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2897.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 63,
+        "goals": 0,
+        "avg_rating": 6.697,
+        "form_score": 50,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 31,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 32,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701803_864711",
@@ -563,7 +718,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:00:09.246Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2904.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2904.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 136,
+        "goals": 0,
+        "avg_rating": 6.816,
+        "form_score": 56,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 78,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 58,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701803_805379",
@@ -705,7 +887,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:02:52.358Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2895.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2895.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 12,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 12,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701802_589791",
@@ -776,7 +978,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:02:52.358Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2895.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2895.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 136,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 78,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 58,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701802_387905",
@@ -847,7 +1076,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:00:09.245Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2904.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2904.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 77,
+        "goals": 0,
+        "avg_rating": 6.792,
+        "form_score": 55,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 32,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701802_184354",
@@ -918,7 +1174,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:09:48.345Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2903.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2903.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 123,
+        "goals": 0,
+        "avg_rating": 6.156,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 78,
+            "rating": 5.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701802_450077",
@@ -987,7 +1270,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:13:29.594Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/725.png"
+      "club_logo": "https://media.api-sports.io/football/teams/725.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 166,
+        "goals": 0,
+        "avg_rating": 6.806,
+        "form_score": 55,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 88,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 78,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701803_294430",
@@ -1057,7 +1367,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:08:38.897Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2900.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2900.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 137,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 59,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 78,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701802_9944",
@@ -1128,7 +1465,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:02:52.357Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2895.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2895.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 149,
+        "goals": 0,
+        "avg_rating": 6.821,
+        "form_score": 56,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 90,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 59,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701803_985475",
@@ -1226,7 +1590,7 @@
       "pressure_rating": 66,
       "h2h_vs_top10": 64,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 42060,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1266,7 +1630,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:00:09.245Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2904.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2904.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 8,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 8,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701802_283647",
@@ -1337,7 +1721,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:00:09.246Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2904.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2904.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 20,
+        "goals": 0,
+        "avg_rating": 5.9,
+        "form_score": 45,
+        "last_match_date": "2026-05-28",
+        "log": [
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 20,
+            "rating": 5.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701802_614003",
@@ -1614,7 +2018,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:08:38.896Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2900.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2900.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 76,
+        "goals": 0,
+        "avg_rating": 7.078,
+        "form_score": 69,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 31,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701802_747770",
@@ -1685,7 +2116,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:00:09.246Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2904.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2904.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 24,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 12,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 12,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701802_520110",
@@ -1754,7 +2212,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:14:50.940Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2905.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2905.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 23,
+        "goals": 0,
+        "avg_rating": 6.796,
+        "form_score": 55,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "El Salvador",
+            "min": 11,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-28",
+            "opp": "Rep. Of Ireland",
+            "min": 12,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.231Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780464500382_657381",

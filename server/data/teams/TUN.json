@@ -144,7 +144,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:47.509Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/84.png"
+      "club_logo": "https://media.api-sports.io/football/teams/84.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 94,
+        "goals": 0,
+        "avg_rating": 6.2,
+        "form_score": 45,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 94,
+            "rating": 6.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701810_281504",
@@ -218,7 +238,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:15:06.090Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/97.png"
+      "club_logo": "https://media.api-sports.io/football/teams/97.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 188,
+        "goals": 0,
+        "avg_rating": 6.55,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Belgium",
+            "min": 94,
+            "rating": 6.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 94,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701811_140434",
@@ -290,7 +337,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:16:36.723Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/552.png"
+      "club_logo": "https://media.api-sports.io/football/teams/552.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 188,
+        "goals": 0,
+        "avg_rating": 7.45,
+        "form_score": 87,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Belgium",
+            "min": 94,
+            "rating": 7.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 94,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701811_210510",
@@ -359,7 +433,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:15:14.572Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1004.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1004.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 79,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Belgium",
+            "min": 79,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701810_500653",
@@ -506,7 +600,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:12:11.110Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/400.png"
+      "club_logo": "https://media.api-sports.io/football/teams/400.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 66,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Belgium",
+            "min": 66,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701811_106087",
@@ -578,7 +692,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:50:26.634Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/166.png"
+      "club_logo": "https://media.api-sports.io/football/teams/166.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 12,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 12,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701811_481117",
@@ -605,7 +739,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 344862,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -645,7 +779,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:16:08.526Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/21853.png"
+      "club_logo": "https://media.api-sports.io/football/teams/21853.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Belgium",
+            "min": 45,
+            "rating": 6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701811_113521",
@@ -716,7 +870,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:02:23.530Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/44.png"
+      "club_logo": "https://media.api-sports.io/football/teams/44.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 78,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 78,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701811_73393",
@@ -788,7 +962,34 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:06:24.982Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/170.png"
+      "club_logo": "https://media.api-sports.io/football/teams/170.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 124,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Belgium",
+            "min": 62,
+            "rating": 5.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 62,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701811_660182",
@@ -862,7 +1063,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:15:14.572Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1004.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1004.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 28,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Belgium",
+            "min": 28,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701811_216022",
@@ -936,7 +1157,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:16:02.084Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/182.png"
+      "club_logo": "https://media.api-sports.io/football/teams/182.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 82,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 82,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701811_331752",
@@ -963,7 +1204,7 @@
       "pressure_rating": 76,
       "h2h_vs_top10": 77,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 533295,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1003,7 +1244,34 @@
         "matched": false,
         "enriched_at": "2026-05-21T23:57:02.994Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/85.png"
+      "club_logo": "https://media.api-sports.io/football/teams/85.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 77,
+        "goals": 0,
+        "avg_rating": 6.583,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Belgium",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 32,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701811_204966",
@@ -1074,7 +1342,34 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:46:48.262Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/606.png"
+      "club_logo": "https://media.api-sports.io/football/teams/606.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 110,
+        "goals": 0,
+        "avg_rating": 6.073,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Belgium",
+            "min": 94,
+            "rating": 6,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 16,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701810_496812",
@@ -1217,7 +1512,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:01:44.375Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/169.png"
+      "club_logo": "https://media.api-sports.io/football/teams/169.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 188,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Belgium",
+            "min": 94,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 94,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701811_366314",
@@ -1286,7 +1608,34 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:11:56.094Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1603.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1603.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 47,
+        "goals": 0,
+        "avg_rating": 6.436,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Belgium",
+            "min": 15,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 32,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701811_992172",
@@ -1313,7 +1662,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 2962,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1353,7 +1702,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:50:32.417Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/988.png"
+      "club_logo": "https://media.api-sports.io/football/teams/988.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 111,
+        "goals": 0,
+        "avg_rating": 6.523,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Belgium",
+            "min": 49,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 62,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701810_699229",
@@ -1425,7 +1801,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:08:55.331Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/565.png"
+      "club_logo": "https://media.api-sports.io/football/teams/565.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 94,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-01",
+        "log": [
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 94,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701811_490892",
@@ -1729,7 +2125,7 @@
       "pressure_rating": 78,
       "h2h_vs_top10": 77,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 199310,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1769,7 +2165,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:35:45.342Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7200.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7200.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.362,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Belgium",
+            "min": 28,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 62,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701811_499284",
@@ -1841,7 +2264,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:48.626Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/247.png"
+      "club_logo": "https://media.api-sports.io/football/teams/247.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 81,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Belgium",
+            "min": 49,
+            "rating": 6.7,
+            "goals": 0
+          },
+          {
+            "date": "2026-06-01",
+            "opp": "Austria",
+            "min": 32,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.236Z",
+        "trusted": true
+      }
     }
   ],
   "meta": {

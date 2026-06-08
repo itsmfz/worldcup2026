@@ -145,7 +145,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:13:57.611Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2693.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2693.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 97,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 97,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054371_540197",
@@ -355,7 +375,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:29.340Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2700.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2700.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 67,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 67,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054371_30631",
@@ -497,7 +537,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:29.340Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2700.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2700.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 52,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 52,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054373_273780",
@@ -568,7 +628,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:29.340Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2700.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2700.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054372_422971",
@@ -642,7 +722,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:02:23.529Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/44.png"
+      "club_logo": "https://media.api-sports.io/football/teams/44.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054373_160497",
@@ -713,7 +813,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:29.340Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2700.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2700.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 52,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 52,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054372_439785",
@@ -784,7 +904,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:21.818Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2699.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2699.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054373_551127",
@@ -811,7 +951,7 @@
       "pressure_rating": 65,
       "h2h_vs_top10": 64,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 354831,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -851,7 +991,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:48:36.384Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/602.png"
+      "club_logo": "https://media.api-sports.io/football/teams/602.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 52,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 52,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054372_968960",
@@ -924,7 +1084,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:14:03.379Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/218.png"
+      "club_logo": "https://media.api-sports.io/football/teams/218.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 97,
+        "goals": 0,
+        "avg_rating": 7.9,
+        "form_score": 99,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 97,
+            "rating": 7.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054371_562673",
@@ -1062,7 +1242,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:21.818Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2699.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2699.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 52,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 52,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054371_261977",
@@ -1133,7 +1333,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:29.340Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2700.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2700.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 52,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 52,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054372_682176",
@@ -1273,7 +1493,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:13:50.172Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/329.png"
+      "club_logo": "https://media.api-sports.io/football/teams/329.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 67,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 67,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054371_439831",
@@ -1344,7 +1584,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:29.340Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2700.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2700.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 30,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 30,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054371_44691",
@@ -1483,7 +1743,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:50:26.634Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/166.png"
+      "club_logo": "https://media.api-sports.io/football/teams/166.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 67,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 67,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054371_257311",
@@ -1552,7 +1832,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:13:41.912Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/26299.png"
+      "club_logo": "https://media.api-sports.io/football/teams/26299.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054372_306906",
@@ -1623,7 +1923,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:21.818Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2699.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2699.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 30,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 30,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054372_450073",
@@ -1695,7 +2015,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:47:02.194Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1599.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1599.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 97,
+        "goals": 0,
+        "avg_rating": 7.9,
+        "form_score": 99,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 97,
+            "rating": 7.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779407054373_581574",
@@ -1764,7 +2104,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:29.341Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2700.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2700.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779407054372_116036",
@@ -1835,7 +2195,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:09:55.857Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2691.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2691.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 30,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-29",
+        "log": [
+          {
+            "date": "2026-05-29",
+            "opp": "Nicaragua",
+            "min": 30,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.232Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

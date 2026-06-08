@@ -31,7 +31,7 @@
       "pressure_rating": 83,
       "h2h_vs_top10": 82,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 2932,
       "ea_fc": {
         "overall": 83,
         "is_gk": true,
@@ -50,7 +50,27 @@
       "shirt_number": 1,
       "caps": 82,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/45.png"
+      "club_logo": "https://media.api-sports.io/football/teams/45.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_919258",
@@ -124,7 +144,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:14:13.755Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/66.png"
+      "club_logo": "https://media.api-sports.io/football/teams/66.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_652218",
@@ -194,7 +234,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:12.222Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_643305",
@@ -342,7 +402,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:12.221Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_912444",
@@ -414,7 +494,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:12.222Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_109732",
@@ -515,7 +615,7 @@
       "pressure_rating": 73,
       "h2h_vs_top10": 73,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 138908,
       "ea_fc": {
         "overall": 75,
         "is_gk": false,
@@ -535,7 +635,27 @@
       "shirt_number": 8,
       "caps": 7,
       "international_goals": 0,
-      "club_logo": "https://media.api-sports.io/football/teams/65.png"
+      "club_logo": "https://media.api-sports.io/football/teams/65.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_354293",
@@ -608,7 +728,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:16:37.965Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/157.png"
+      "club_logo": "https://media.api-sports.io/football/teams/157.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 1,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 7.3,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_891035",
@@ -682,7 +822,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:14:29.163Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/541.png"
+      "club_logo": "https://media.api-sports.io/football/teams/541.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_910090",
@@ -754,7 +914,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:04.067Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/529.png"
+      "club_logo": "https://media.api-sports.io/football/teams/529.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_749611",
@@ -781,7 +961,7 @@
       "pressure_rating": 79,
       "h2h_vs_top10": 80,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 158694,
       "ea_fc": {
         "overall": 78,
         "is_gk": false,
@@ -824,7 +1004,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:14:21.006Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7199.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7199.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_45206",
@@ -969,7 +1169,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:19:32.745Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/55.png"
+      "club_logo": "https://media.api-sports.io/football/teams/55.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_502719",
@@ -996,7 +1216,7 @@
       "pressure_rating": 79,
       "h2h_vs_top10": 80,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 18961,
       "ea_fc": {
         "overall": 78,
         "is_gk": false,
@@ -1039,7 +1259,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:14:21.006Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7199.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7199.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_125323",
@@ -1113,7 +1353,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:11:27.761Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/33.png"
+      "club_logo": "https://media.api-sports.io/football/teams/33.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_244712",
@@ -1187,7 +1447,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:14:13.755Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/66.png"
+      "club_logo": "https://media.api-sports.io/football/teams/66.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_701396",
@@ -1214,7 +1494,7 @@
       "pressure_rating": 80,
       "h2h_vs_top10": 81,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 138787,
       "ea_fc": {
         "overall": 82,
         "is_gk": false,
@@ -1257,7 +1537,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:14:21.006Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7199.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7199.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_449084",
@@ -1331,7 +1631,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:14:13.755Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/66.png"
+      "club_logo": "https://media.api-sports.io/football/teams/66.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_334799",
@@ -1502,7 +1822,7 @@
       "pressure_rating": 65,
       "h2h_vs_top10": 63,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 19974,
       "ea_fc": {
         "overall": 80,
         "is_gk": false,
@@ -1545,7 +1865,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T07:09:58.407Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2870.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2870.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_333530",
@@ -1616,7 +1956,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:12.221Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_292064",
@@ -1690,7 +2050,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:11:06.792Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/49.png"
+      "club_logo": "https://media.api-sports.io/football/teams/49.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_897163",
@@ -1764,7 +2144,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:11:19.638Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/4899.png"
+      "club_logo": "https://media.api-sports.io/football/teams/4899.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.5,
+        "form_score": 90,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 7.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779517809671_836602",
@@ -1837,7 +2237,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T07:09:50.277Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/168.png"
+      "club_logo": "https://media.api-sports.io/football/teams/168.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "New Zealand",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.217Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

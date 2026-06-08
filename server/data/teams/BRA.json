@@ -77,7 +77,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:08.574Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/40.png"
+      "club_logo": "https://media.api-sports.io/football/teams/40.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 90,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 45,
+            "rating": 6.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_37221",
@@ -146,7 +173,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:03:38.903Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/497.png"
+      "club_logo": "https://media.api-sports.io/football/teams/497.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 62,
+        "goals": 0,
+        "avg_rating": 6.445,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 17,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_338419",
@@ -291,7 +345,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:02.992Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/85.png"
+      "club_logo": "https://media.api-sports.io/football/teams/85.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 5.9,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 45,
+            "rating": 5.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701805_351483",
@@ -365,7 +439,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:00.274Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/33.png"
+      "club_logo": "https://media.api-sports.io/football/teams/33.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 90,
+        "goals": 1,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 45,
+            "rating": 8.3,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_982474",
@@ -438,7 +539,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:31.040Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/127.png"
+      "club_logo": "https://media.api-sports.io/football/teams/127.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 63,
+        "goals": 0,
+        "avg_rating": 6.386,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 18,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_850428",
@@ -509,7 +637,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:10.602Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/541.png"
+      "club_logo": "https://media.api-sports.io/football/teams/541.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 90,
+        "goals": 1,
+        "avg_rating": 7.6,
+        "form_score": 95,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 45,
+            "rating": 8.3,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_380859",
@@ -536,7 +691,7 @@
       "pressure_rating": 84,
       "h2h_vs_top10": 84,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 10135,
       "ea_fc": {
         "overall": 85,
         "is_gk": false,
@@ -579,7 +734,34 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:02:16.074Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/7199.png"
+      "club_logo": "https://media.api-sports.io/football/teams/7199.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 90,
+        "goals": 1,
+        "avg_rating": 7.4,
+        "form_score": 85,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 45,
+            "rating": 8.2,
+            "goals": 1
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 45,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_597646",
@@ -653,7 +835,34 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:58:00.275Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/33.png"
+      "club_logo": "https://media.api-sports.io/football/teams/33.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 89,
+        "goals": 0,
+        "avg_rating": 6.394,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 44,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 45,
+            "rating": 5.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_933447",
@@ -796,7 +1005,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:11:00.201Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/529.png"
+      "club_logo": "https://media.api-sports.io/football/teams/529.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 116,
+        "goals": 0,
+        "avg_rating": 6.533,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 71,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_1600",
@@ -823,7 +1059,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 2410,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -863,7 +1099,27 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:10:52.669Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/130.png"
+      "club_logo": "https://media.api-sports.io/football/teams/130.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 44,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 44,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701805_535146",
@@ -1007,7 +1263,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:02:08.620Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/496.png"
+      "club_logo": "https://media.api-sports.io/football/teams/496.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 89,
+        "goals": 0,
+        "avg_rating": 6.549,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 44,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_533973",
@@ -1078,7 +1361,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:04:31.040Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/127.png"
+      "club_logo": "https://media.api-sports.io/football/teams/127.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 138,
+        "goals": 0,
+        "avg_rating": 6.587,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 44,
+            "rating": 7.2,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 94,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_935435",
@@ -1105,7 +1415,7 @@
       "pressure_rating": 67,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 24866,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1145,7 +1455,34 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:07:19.145Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/6840.png"
+      "club_logo": "https://media.api-sports.io/football/teams/6840.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 120,
+        "goals": 0,
+        "avg_rating": 6.763,
+        "form_score": 53,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 71,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 49,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_355395",
@@ -1172,7 +1509,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 66,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 299,
       "ea_fc": {
         "overall": 82,
         "is_gk": false,
@@ -1215,7 +1552,34 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:36:17.865Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1572.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1572.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 93,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 44,
+            "rating": 6.6,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 49,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_786266",
@@ -1357,7 +1721,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:05:45.846Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/80.png"
+      "club_logo": "https://media.api-sports.io/football/teams/80.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 93,
+        "goals": 1,
+        "avg_rating": 6.568,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 44,
+            "rating": 7.2,
+            "goals": 1
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 49,
+            "rating": 6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_809968",
@@ -1384,7 +1775,7 @@
       "pressure_rating": 76,
       "h2h_vs_top10": 74,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 1646,
       "ea_fc": {
         "overall": 82,
         "is_gk": false,
@@ -1427,7 +1818,34 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:04:31.041Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/127.png"
+      "club_logo": "https://media.api-sports.io/football/teams/127.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 94,
+        "goals": 1,
+        "avg_rating": 7.751,
+        "form_score": 99,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 45,
+            "rating": 6.5,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 49,
+            "rating": 8.9,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_300684",
@@ -1454,7 +1872,7 @@
       "pressure_rating": 68,
       "h2h_vs_top10": 67,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 265785,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1494,7 +1912,34 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:07:19.146Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/6840.png"
+      "club_logo": "https://media.api-sports.io/football/teams/6840.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 89,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 44,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_817601",
@@ -1568,7 +2013,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:59:33.887Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/42.png"
+      "club_logo": "https://media.api-sports.io/football/teams/42.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 18,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 18,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701805_132281",
@@ -1639,7 +2104,27 @@
         "matched": true,
         "enriched_at": "2026-05-21T23:57:36.361Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/611.png"
+      "club_logo": "https://media.api-sports.io/football/teams/611.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 49,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 49,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1779275701805_367208",
@@ -1666,7 +2151,7 @@
       "pressure_rating": 65,
       "h2h_vs_top10": 63,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 30424,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -1706,7 +2191,34 @@
         "matched": false,
         "enriched_at": "2026-05-22T00:07:12.481Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2870.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2870.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 94,
+        "goals": 0,
+        "avg_rating": 6.744,
+        "form_score": 52,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 49,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_831170",
@@ -1779,7 +2291,34 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:11:07.955Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/55.png"
+      "club_logo": "https://media.api-sports.io/football/teams/55.png",
+      "recent_form": {
+        "matches": 2,
+        "minutes": 94,
+        "goals": 1,
+        "avg_rating": 7.134,
+        "form_score": 72,
+        "last_match_date": "2026-06-06",
+        "log": [
+          {
+            "date": "2026-06-06",
+            "opp": "Egypt",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          },
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 49,
+            "rating": 7.9,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1779275701805_303119",
@@ -1848,7 +2387,27 @@
         "matched": true,
         "enriched_at": "2026-05-22T00:05:53.511Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/35.png"
+      "club_logo": "https://media.api-sports.io/football/teams/35.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 49,
+        "goals": 1,
+        "avg_rating": 7.9,
+        "form_score": 99,
+        "last_match_date": "2026-05-31",
+        "log": [
+          {
+            "date": "2026-05-31",
+            "opp": "Panama",
+            "min": 49,
+            "rating": 7.9,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.206Z",
+        "trusted": false
+      }
     }
   ],
   "meta": {

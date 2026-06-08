@@ -146,7 +146,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:39:36.477Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/79.png"
+      "club_logo": "https://media.api-sports.io/football/teams/79.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673497_213117",
@@ -173,7 +193,7 @@
       "pressure_rating": 65,
       "h2h_vs_top10": 63,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 342740,
       "ea_fc": {
         "overall": null,
         "pace": null,
@@ -213,7 +233,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:44:19.094Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/910.png"
+      "club_logo": "https://media.api-sports.io/football/teams/910.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 45,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673497_979846",
@@ -352,7 +392,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:59:09.567Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/918.png"
+      "club_logo": "https://media.api-sports.io/football/teams/918.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 94,
+        "goals": 0,
+        "avg_rating": 7.3,
+        "form_score": 80,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 94,
+            "rating": 7.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673497_175044",
@@ -424,7 +484,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:59:15.370Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/415.png"
+      "club_logo": "https://media.api-sports.io/football/teams/415.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7,
+        "form_score": 65,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 45,
+            "rating": 7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673497_62393",
@@ -451,7 +531,7 @@
       "pressure_rating": 80,
       "h2h_vs_top10": 76,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 635,
       "ea_fc": {
         "overall": 85,
         "is_gk": false,
@@ -494,7 +574,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:36:01.202Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2870.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2870.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 45,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673497_570961",
@@ -521,7 +621,7 @@
       "pressure_rating": 67,
       "h2h_vs_top10": 65,
       "balldontlie_id": null,
-      "api_football_id": null,
+      "api_football_id": 658,
       "ea_fc": {
         "overall": 75,
         "is_gk": false,
@@ -564,7 +664,27 @@
         "matched": false,
         "enriched_at": "2026-06-01T06:36:17.865Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/1572.png"
+      "club_logo": "https://media.api-sports.io/football/teams/1572.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 45,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673497_353439",
@@ -637,7 +757,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:36:42.051Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/81.png"
+      "club_logo": "https://media.api-sports.io/football/teams/81.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 63,
+        "goals": 0,
+        "avg_rating": 6.5,
+        "form_score": 45,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 63,
+            "rating": 6.5,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673497_626643",
@@ -711,7 +851,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:44:38.741Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/169.png"
+      "club_logo": "https://media.api-sports.io/football/teams/169.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 49,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 49,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673497_743258",
@@ -784,7 +944,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:41:38.122Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/209.png"
+      "club_logo": "https://media.api-sports.io/football/teams/209.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 49,
+        "goals": 1,
+        "avg_rating": 7.9,
+        "form_score": 99,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 49,
+            "rating": 7.9,
+            "goals": 1
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673497_109885",
@@ -856,7 +1036,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:59:39.546Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2402.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2402.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 31,
+        "goals": 0,
+        "avg_rating": 6.3,
+        "form_score": 45,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 31,
+            "rating": 6.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673497_19092",
@@ -930,7 +1130,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:58:53.916Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/565.png"
+      "club_logo": "https://media.api-sports.io/football/teams/565.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 49,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 49,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673497_882003",
@@ -1078,7 +1298,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:13.918Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/50.png"
+      "club_logo": "https://media.api-sports.io/football/teams/50.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 45,
+        "goals": 0,
+        "avg_rating": 7.2,
+        "form_score": 75,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 45,
+            "rating": 7.2,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673497_513343",
@@ -1221,7 +1461,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:59:02.105Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/504.png"
+      "club_logo": "https://media.api-sports.io/football/teams/504.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 49,
+        "goals": 0,
+        "avg_rating": 6.9,
+        "form_score": 60,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 49,
+            "rating": 6.9,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673497_796737",
@@ -1294,7 +1554,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:44:47.082Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/161.png"
+      "club_logo": "https://media.api-sports.io/football/teams/161.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 69,
+        "goals": 0,
+        "avg_rating": 6.7,
+        "form_score": 50,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 69,
+            "rating": 6.7,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673497_485263",
@@ -1368,7 +1648,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:39:36.477Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/79.png"
+      "club_logo": "https://media.api-sports.io/football/teams/79.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 94,
+        "goals": 0,
+        "avg_rating": 7.6,
+        "form_score": 95,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 94,
+            "rating": 7.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673497_526211",
@@ -1437,7 +1737,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:59:32.069Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/2904.png"
+      "club_logo": "https://media.api-sports.io/football/teams/2904.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 25,
+        "goals": 0,
+        "avg_rating": 6,
+        "form_score": 45,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 25,
+            "rating": 6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673497_444292",
@@ -1583,7 +1903,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:35:52.832Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/168.png"
+      "club_logo": "https://media.api-sports.io/football/teams/168.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 49,
+        "goals": 0,
+        "avg_rating": 6.6,
+        "form_score": 45,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 49,
+            "rating": 6.6,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": false
+      }
     },
     {
       "id": "p_1780295673497_69459",
@@ -1655,7 +1995,27 @@
         "matched": true,
         "enriched_at": "2026-06-01T06:58:31.052Z"
       },
-      "club_logo": "https://media.api-sports.io/football/teams/715.png"
+      "club_logo": "https://media.api-sports.io/football/teams/715.png",
+      "recent_form": {
+        "matches": 1,
+        "minutes": 94,
+        "goals": 0,
+        "avg_rating": 9.3,
+        "form_score": 99,
+        "last_match_date": "2026-06-03",
+        "log": [
+          {
+            "date": "2026-06-03",
+            "opp": "Netherlands",
+            "min": 94,
+            "rating": 9.3,
+            "goals": 0
+          }
+        ],
+        "source": "api-football-friendlies",
+        "updated_at": "2026-06-08T04:34:17.214Z",
+        "trusted": true
+      }
     },
     {
       "id": "p_1780295673497_395317",
