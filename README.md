@@ -5,10 +5,25 @@
 <p align="center"><strong>Change a squad, simulate a fixture and follow the winners through a tournament bracket.</strong></p>
 
 <p align="center">
-  <a href="#quick-start">Quick start</a> &nbsp;·&nbsp; <a href="#monte-carlo-engine">Monte Carlo engine</a> &nbsp;·&nbsp; <a href="#pages">Pages</a> &nbsp;·&nbsp; <a href="#api-surface">API surface</a> &nbsp;·&nbsp; <a href="DEPLOY.md">Deployment</a>
+  <a href="#predicted-the-champion">Predicted the champion</a> &nbsp;·&nbsp; <a href="#quick-start">Quick start</a> &nbsp;·&nbsp; <a href="#monte-carlo-engine">Monte Carlo engine</a> &nbsp;·&nbsp; <a href="#pages">Pages</a> &nbsp;·&nbsp; <a href="#api-surface">API surface</a> &nbsp;·&nbsp; <a href="DEPLOY.md">Deployment</a>
 </p>
 
 ---
+
+## Predicted the champion
+
+**The model's #1 pick before kickoff was Spain, and Spain won the 2026 World Cup.**
+On June 4, 2026, a week before the opening match, 3,000 simulated tournaments
+ranked Spain first at 18.1% to win. The bracket the app played out that morning
+also ended with Spain lifting the trophy. Spain beat Argentina 1-0 in the July 19 final.
+
+<p align="center">
+  <a href="predictions/"><img src="predictions/bracket_2026-06-04.png" alt="Predicted 2026 knockout bracket, simulated June 4, 2026: Spain champion" width="85%"></a>
+</p>
+
+See [predictions/](predictions/) for the original forecast files, the full odds,
+a predicted-vs-actual comparison, and how to rerun the model on the June 7
+pre-tournament data yourself.
 
 ## Quick start
 
