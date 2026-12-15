@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title">
+<title id="title">World Cup 2026 — Match prediction lab</title>
+<defs><linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#061420"/><stop offset="1" stop-color="#112e40"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#c0f474" opacity=".09" fill="none"/></pattern></defs>
+<rect width="1280" height="320" rx="22" fill="url(#bg)"/><rect x="864" width="416" height="320" rx="22" fill="url(#grid)"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif"><path d="M66 80h42" stroke="#c0f474" stroke-width="6"/><text x="126" y="87" fill="#c0f474" font-weight="700" font-size="22" letter-spacing="3">MATCH PREDICTION LAB</text>
+<text x="62" y="187.6" font-weight="700" fill="#f6fafc" font-size="80" letter-spacing="-1.5">World Cup 2026</text>
+<text x="67" y="251" fill="#b1cad8" font-size="25" letter-spacing="1">Node.js   /   React   /   Monte Carlo</text></g>
+<g transform="translate(930 70)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M24 7h56" stroke="#f4fbff" stroke-width="4" opacity="1"/><path d="M24 51h56" stroke="#f4fbff" stroke-width="4" opacity="1"/><path d="M24 95h56" stroke="#f4fbff" stroke-width="4" opacity="1"/><path d="M24 139h56" stroke="#f4fbff" stroke-width="4" opacity="1"/><path d="M80 7V51M80 95V139M80 29H147V117H80M147 73H231M24 173H231V73" stroke="#c0f474" stroke-width="4" opacity="1"/><circle cx="147" cy="73" r="6" fill="#c0f474" stroke="#c0f474" stroke-width="3" opacity="1"/><circle cx="231" cy="73" r="17" fill="#0c2131" stroke="#c0f474" stroke-width="3" opacity="1"/><circle cx="231" cy="73" r="5" fill="#f4fbff" stroke="#f4fbff" stroke-width="3" opacity="1"/></g>
+</svg>

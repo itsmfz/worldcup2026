@@ -1,14 +1,33 @@
-# FIFA World Cup 2026 — Match Prediction Lab
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="World Cup 2026 — Match prediction lab · Node.js · React · Monte Carlo" width="100%">
+</p>
 
-Full-stack match prediction system: 48-nation squad manager, Monte Carlo simulator with venue + H2H modifiers, full tournament bracket runner, and squad-image OCR ingestion. Dark, football-themed UI. **Zero paid APIs, zero credit cards.**
+<p align="center"><strong>Change a squad, simulate a fixture and follow the winners through a tournament bracket.</strong></p>
+
+<p align="center">
+  <a href="#quick-start">Quick start</a> &nbsp;·&nbsp; <a href="#monte-carlo-engine">Monte Carlo engine</a> &nbsp;·&nbsp; <a href="#pages">Pages</a> &nbsp;·&nbsp; <a href="#api-surface">API surface</a> &nbsp;·&nbsp; <a href="DEPLOY.md">Deployment</a>
+</p>
+
+---
+
+## Quick start
+
+Follow the [installation steps](#install--run) to seed the tournament and start the local server. For a first simulation, choose two teams, keep the lineups fixed and change only the venue. Compare the outcome probabilities and scoreline heatmaps.
+
+| Workspace | Behind the screen |
+| --- | --- |
+| Squad manager | Edit lineups or parse a squad announcement using OCR. Inspect the [formation logic](server/engine/formations.js). |
+| Simulation lab | Combine [venue effects](server/engine/venue-modifiers.js) with [head-to-head weights](server/engine/h2h-weights.js) and [match simulations](server/engine/monte-carlo.js). |
+| Tournament bracket | Advance teams from group play into knockouts with the [tournament runner](server/engine/tournament.js). |
+| Model review | Use `npm run elo:test` to run the [Elo evaluation](server/elo-lab/run-elo.js). |
 
 ## Stack
 - **Backend** — Node.js + Express. Pure-JS Monte Carlo engine (no deps).
 - **Frontend** — React (Vite) + Tailwind + Recharts + Tesseract.js.
 - **Data** — [openfootball/worldcup.json](https://github.com/openfootball/worldcup.json) (no key) + API-Football + BALLDONTLIE free tiers.
 
-## Free registrations (no card required)
-1. **API-Football** — [dashboard.api-football.com](https://dashboard.api-football.com) → free tier, permanent.
+## Optional data providers
+1. **API-Football** — [dashboard.api-football.com](https://dashboard.api-football.com) → fixture and roster data.
 2. **BALLDONTLIE** — [balldontlie.io](https://balldontlie.io) → free account.
 
 Copy `.env.example` → `.env` and drop the keys in.
@@ -101,11 +120,11 @@ For each of N iterations (default 1000):
 - **Dashboard** — kickoff countdown, live fixtures widget, group standings, recent simulations.
 - **Squad Manager** — 48-nation grid → click into any container, add/edit/delete players against the full bio schema. *Sync from BALLDONTLIE* pulls the official roster; *Parse Image* runs Tesseract.js OCR on a squad announcement and pre-fills the player list. Injury risk is color-coded (green/amber/red).
 - **Simulation Lab** — pick Team A, Team B, venue, stage, iterations → run. Results panel: outcome bar, xG bar chart, top-5 scorelines, 8×8 heatmap, H2H summary, key player impact.
-- **Bracket** — *Simulate entire tournament* runs all 72 group matches → standings → 32 knockout rounds end-to-end, rendered as a horizontal bracket.
+- **Bracket** — *Simulate entire tournament* runs all 72 group matches → standings → a 32-team knockout stage end-to-end, rendered as a horizontal bracket.
 - **Venue Explorer** — 16 stadium cards with surface, altitude, temp, capacity, roof status, and a per-venue impact summary.
 
 ## Notes
-- Group assignments in `server/scripts/team-data.js` are placeholders until the official 2026 draw — they're structurally valid so the bracket runs today.
+- Check the seeded groups before interpreting a bracket. Sample assignments can differ from the tournament draw.
 - The openfootball 2026 JSON is fetched at seed time. Re-run `npm run seed` to refresh.
 - Simulation history is written to `server/data/simulations/` as plain JSON — ignore in git.
 - Engine is pure JS with no external deps so it runs identically in Node and in the browser preview (`client/src/engine/monte-carlo.js`).
