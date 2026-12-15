@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 // Renders the June 4, 2026 bracket run as PNGs that look like the app's
 // Bracket page: the same markup as client/src/pages/Bracket.jsx and the
-// app's own built CSS, filled from predictions/bracket_2026-06-04.json.
+// app's own built CSS, filled from each bracket_<run>.json listed in RUNS.
 //
-// Outputs:
-//   predictions/bracket_2026-06-04.png  knockout bracket
-//   predictions/groups_2026-06-04.png   group stage
+// Outputs, per run:
+//   predictions/bracket_<run>.png  knockout bracket
+//   predictions/groups_<run>.png   group stage
 //
 // Winners and standings follow the app's rules (Bracket.jsx): the side ahead
 // in the most likely score wins, a most-likely draw goes to the higher win
@@ -22,7 +22,6 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
-const SOURCE = path.join(__dirname, 'bracket_2026-06-04.json');
 const TEAMS = require(path.join(ROOT, 'server', 'scripts', 'team-data'));
 const { resolveCode } = require(path.join(ROOT, 'server', 'utils', 'team-names'));
 
@@ -30,7 +29,10 @@ const KO_STAGES = [
   ['r32', 'Round of 32'], ['r16', 'Round of 16'], ['qf', 'Quarter-finals'],
   ['sf', 'Semi-finals'], ['final', 'Final'],
 ];
-const RUN_LABEL = 'Simulated 4 June 2026, 08:05 UTC — one week before kickoff';
+const RUNS = [
+  { id: '2026-06-04', label: 'Simulated 4 June 2026, 08:05 UTC — one week before kickoff' },
+  { id: '2026-06-07-data_rerun', label: 'Rerun in December 2026 on the 7 June 2026 pre-tournament data — not a pre-tournament record' },
+];
 const PAGE_WIDTH = 1320;
 const BROWSERS = [
   'C:/Program Files/Google/Chrome/Application/chrome.exe',
@@ -99,8 +101,8 @@ function checkRun(groups, rounds) {
   }
 }
 
-function loadRun() {
-  const { matches } = JSON.parse(fs.readFileSync(SOURCE, 'utf8'));
+function loadRun(id) {
+  const { matches } = JSON.parse(fs.readFileSync(path.join(__dirname, `bracket_${id}.json`), 'utf8'));
   const groupOf = {};
   for (const t of TEAMS) groupOf[t.code] = t.group;
   const groupMatches = matches.filter(m => m.stage === 'group').map(({ sim }) => ({
@@ -169,7 +171,7 @@ function section(num, title, body) {
     <span class="hairline flex-1"></span><span class="label">${title}</span></div>${body}</section>`;
 }
 
-function page(css, body) {
+function page(css, label, body) {
   return `<!doctype html><html lang="en"><head><meta charset="UTF-8">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Expanded:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>${css}</style></head><body><div class="theme-dark shell">
@@ -178,7 +180,7 @@ function page(css, body) {
   <div class="space-y-12">
     <header><div class="flex items-center gap-3 mb-6"><span class="label">Bracket</span><span class="hairline flex-1"></span><span class="label">End-to-End Simulation</span></div>
       <h1 class="display text-6xl lg:text-8xl">The<br>Bracket</h1>
-      <p class="text-dim mt-4">${RUN_LABEL}</p></header>
+      <p class="text-dim mt-4">${esc(label)}</p></header>
     ${body}
   </div></div></div></body></html>`;
 }
@@ -211,11 +213,13 @@ function screenshot(html, outFile, height) {
 }
 
 function main() {
-  const run = loadRun();
   const css = loadCss();
-  screenshot(page(css, knockout(run)), path.join(__dirname, 'bracket_2026-06-04.png'), 1830);
-  screenshot(page(css, groupStage(run)), path.join(__dirname, 'groups_2026-06-04.png'), 2090);
-  console.log(`Rendered bracket and group stage: champion ${run.champion}`);
+  for (const { id, label } of RUNS) {
+    const run = loadRun(id);
+    screenshot(page(css, label, knockout(run)), path.join(__dirname, `bracket_${id}.png`), 1830);
+    screenshot(page(css, label, groupStage(run)), path.join(__dirname, `groups_${id}.png`), 2090);
+    console.log(`Rendered ${id}: champion ${run.champion}`);
+  }
 }
 
 try {

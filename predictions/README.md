@@ -86,6 +86,31 @@ reruns of 3,000 tournaments each, **Spain finished #1 every time**, at 16.2–17
 with Argentina and England next at about 12–14%. One run is saved in
 [`forecast_2026-06-07-data_rerun.json`](forecast_2026-06-07-data_rerun.json).
 
+### A bracket on the June 7 data (rerun)
+
+No bracket was played out on June 7, so
+[`run-bracket.js`](run-bracket.js) plays one now with the Bracket page's own
+rules, against commit `7614b7e`. It was run **once**, and this is that
+run. Nobody picked it from several attempts. It also ends with Spain as
+champion, beating Argentina in the quarter-finals and Norway in the final.
+
+![Bracket rerun on the June 7, 2026 data](bracket_2026-06-07-data_rerun.png)
+
+<details>
+<summary>Group stage from the same rerun</summary>
+
+![Group stage rerun on the June 7, 2026 data](groups_2026-06-07-data_rerun.png)
+
+</details>
+
+```bash
+node predictions/run-bracket.js ../wc-2026-06-07 --out my-bracket.json
+```
+
+Each run is a fresh random sample, so yours will differ. The match
+simulations are in
+[`bracket_2026-06-07-data_rerun.json`](bracket_2026-06-07-data_rerun.json).
+
 ## How much this proves
 
 - The June 4 files were created before the tournament on the author's
