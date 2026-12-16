@@ -10,3 +10,4 @@ server/data/simulations/*.json
 !server/data/simulations/.gitkeep
 server/data/forecast.json
 *.log
+.claude/
